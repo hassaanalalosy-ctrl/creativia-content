@@ -1,11 +1,8 @@
 [
-  {"name": "bf-portrait", "url": "https://biennialfoundation.org/wp-content/uploads/2026/11/Hoor-Al-Qasimi.jpg"},
-  {"name": "ap-venice", "url": "https://i.abcnewsfe.com/a/c2c06530-e414-46c6-bcbc-1b887c12da25/wirestory_4c5329d8fb4513ac10291406054f8215_16x9.jpg?w=1600"},
-  {"name": "hoor", "search": "Hoor Al Qasimi", "site": "commons.wikimedia.org", "n": 4},
-  {"name": "saf", "search": "Sharjah Art Foundation", "site": "commons.wikimedia.org", "n": 5},
-  {"name": "sb", "search": "Sharjah Biennial", "site": "commons.wikimedia.org", "n": 5},
-  {"name": "pc", "search": "Padiglione Centrale Giardini Biennale Venezia", "site": "commons.wikimedia.org", "n": 4},
-  {"name": "ars", "search": "Arsenale Biennale Venezia", "site": "commons.wikimedia.org", "n": 3},
-  {"name": "kalba", "search": "Kalba Ice Factory", "site": "commons.wikimedia.org", "n": 2},
-  {"name": "flying", "search": "Flying Saucer Sharjah", "site": "commons.wikimedia.org", "n": 2}
+  {"name": "m-sb15", "file": "File:Sharjah Biennal.jpg", "site": "commons.wikimedia.org"},
+  {"name": "m-tigers", "file": "File:Firoz Mahmud HalcyonTarp Sharjah Bien 9.jpg", "site": "commons.wikimedia.org"},
+  {"name": "m-square", "file": "File:Section of Al Mureijah Square, a part of the Sharjah Art Foundation.jpg", "site": "commons.wikimedia.org"},
+  {"name": "m-saf3", "file": "File:Sharjah Art Foundation 3.jpg", "site": "commons.wikimedia.org"},
+  {"name": "m-sb2023", "file": "File:Sharjah Biennial 2023.jpg", "site": "commons.wikimedia.org"},
+  {"name": "ven", "search": "Venice Biennale Giardini", "site": "commons.wikimedia.org", "n": 5}
 ]

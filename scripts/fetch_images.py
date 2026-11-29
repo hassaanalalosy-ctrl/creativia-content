@@ -7,7 +7,9 @@ Reads posts/<id>/images.json: a list of entries, each with "name" and one of
 Writes posts/<id>/img/index.json with what was saved and where it came from.
 Usage: python3 scripts/fetch_images.py <post-id>
 """
-import json, os, sys, urllib.parse, urllib.request
+import json, os, re, sys, urllib.parse, urllib.request
+
+LAST_META = {}
 
 UA = {"User-Agent": "CreativiaBot/1.0 (https://instagram.com/creativia.mag)"}
 
@@ -26,10 +28,16 @@ def api(site, **params):
 
 
 def file_url(site, title):
-    q = api(site, action="query", titles=title, prop="imageinfo", iiprop="url|size")
+    q = api(site, action="query", titles=title, prop="imageinfo", iiprop="url|size|extmetadata")
     pages = q.get("query", {}).get("pages", [])
     if pages and pages[0].get("imageinfo"):
-        return pages[0]["imageinfo"][0]["url"]
+        info = pages[0]["imageinfo"][0]
+        meta = info.get("extmetadata") or {}
+        LAST_META.clear()
+        for k in ("Artist", "LicenseShortName", "DateTimeOriginal", "ImageDescription"):
+            if k in meta:
+                LAST_META[k] = re.sub(r"<[^>]+>", "", str(meta[k].get("value", ""))).strip()[:300]
+        return info["url"]
     return None
 
 
@@ -41,7 +49,11 @@ def save(out, name, url, index, src):
     fn = name + ext
     with open(os.path.join(out, fn), "wb") as f:
         f.write(data)
-    index.append({"name": name, "file": fn, "url": url, "source": src, "bytes": len(data)})
+    entry = {"name": name, "file": fn, "url": url, "source": src, "bytes": len(data)}
+    if LAST_META and "url" not in src[:0]:
+        entry["meta"] = dict(LAST_META)
+    LAST_META.clear()
+    index.append(entry)
     print("saved", fn, len(data), url)
 
 

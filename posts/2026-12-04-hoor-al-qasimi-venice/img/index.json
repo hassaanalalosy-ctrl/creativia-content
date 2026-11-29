@@ -1,107 +1,132 @@
 [
   {
-    "name": "bf-portrait",
-    "file": "bf-portrait.jpg",
-    "url": "https://biennialfoundation.org/wp-content/uploads/2026/11/Hoor-Al-Qasimi.jpg",
-    "source": "https://biennialfoundation.org/wp-content/uploads/2026/11/Hoor-Al-Qasimi.jpg",
-    "bytes": 35635
-  },
-  {
-    "name": "ap-venice",
-    "file": "ap-venice.jpg",
-    "url": "https://i.abcnewsfe.com/a/c2c06530-e414-46c6-bcbc-1b887c12da25/wirestory_4c5329d8fb4513ac10291406054f8215_16x9.jpg?w=1600",
-    "source": "https://i.abcnewsfe.com/a/c2c06530-e414-46c6-bcbc-1b887c12da25/wirestory_4c5329d8fb4513ac10291406054f8215_16x9.jpg?w=1600",
-    "bytes": 195690
-  },
-  {
-    "name": "hoor-1",
-    "file": "hoor-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sharjah_Ruler_opens_Sharjah_Biennial_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Ruler opens Sharjah Biennial 14.jpg",
-    "bytes": 216923
-  },
-  {
-    "name": "saf-1",
-    "file": "saf-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sharjah_Art_Foundation_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Art Foundation 3.jpg",
-    "bytes": 152048
-  },
-  {
-    "name": "saf-2",
-    "file": "saf-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Photograph_of_the_area_of_the_Sharjah_Art_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Photograph of the area of the Sharjah Art Foundation.jpg",
-    "bytes": 1524801
-  },
-  {
-    "name": "saf-3",
-    "file": "saf-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Section_of_Al_Mureijah_Square%2C_a_part_of_the_Sharjah_Art_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Section of Al Mureijah Square, a part of the Sharjah Art Foundation.jpg",
-    "bytes": 5421466
-  },
-  {
-    "name": "saf-4",
-    "file": "saf-4.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Sharjah_Art_Foundation_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Art Foundation 4.jpg",
-    "bytes": 55696
-  },
-  {
-    "name": "saf-5",
-    "file": "saf-5.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sharjah_Art_Foundation_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Art Foundation 2.jpg",
-    "bytes": 230895
-  },
-  {
-    "name": "sb-1",
-    "file": "sb-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sharjah_Biennial_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Biennial 2023.jpg",
-    "bytes": 1968974
-  },
-  {
-    "name": "sb-2",
-    "file": "sb-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Firoz_Mahmud_HalcyonTarp_Sharjah_Bien_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Firoz Mahmud HalcyonTarp Sharjah Bien 9.jpg",
-    "bytes": 3700033
-  },
-  {
-    "name": "sb-3",
-    "file": "sb-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sharjah_Ruler_opens_Sharjah_Biennial_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Ruler opens Sharjah Biennial 14.jpg",
-    "bytes": 216923
-  },
-  {
-    "name": "sb-4",
-    "file": "sb-4.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Sharjah_Biennial_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Biennial 2.jpg",
-    "bytes": 2190116
-  },
-  {
-    "name": "sb-5",
-    "file": "sb-5.jpg",
+    "name": "m-sb15",
+    "file": "m-sb15.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sharjah_Biennal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "source": "https://commons.wikimedia.org/wiki/File:Sharjah Biennal.jpg",
-    "bytes": 1642789
+    "bytes": 1642789,
+    "meta": {
+      "Artist": "Eazazkv",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "10 February 2023 (according to Exif data)",
+      "ImageDescription": "Sharjah Biennale"
+    }
   },
   {
-    "name": "pc-1",
-    "file": "pc-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Catalogo_%28IA_catalogo7190bien%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Catalogo (IA catalogo7190bien).pdf",
-    "bytes": 11195702
+    "name": "m-tigers",
+    "file": "m-tigers.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Firoz_Mahmud_HalcyonTarp_Sharjah_Bien_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Firoz Mahmud HalcyonTarp Sharjah Bien 9.jpg",
+    "bytes": 3700033,
+    "meta": {
+      "Artist": "Bikar786",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2009-03-17 11:31:54",
+      "ImageDescription": "Installation view of `Halcyon Tarp` art project at Sharjah Biennial, UAE"
+    }
   },
   {
-    "name": "pc-2",
-    "file": "pc-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Le_pavillon_de_la_R%C3%A9publique_de_Cor%C3%A9e_%28Venise%29_%284980281949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Le pavillon de la République de Corée (Venise) (4980281949).jpg",
-    "bytes": 1277173
+    "name": "m-square",
+    "file": "m-square.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Section_of_Al_Mureijah_Square%2C_a_part_of_the_Sharjah_Art_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Section of Al Mureijah Square, a part of the Sharjah Art Foundation.jpg",
+    "bytes": 5421466,
+    "meta": {
+      "Artist": "M.Ahmadani",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2018-10-16 19:08:58",
+      "ImageDescription": "It is a photograph of a section of Al Mureijah Square which is a part of the Sharjah Art Foundation. In the photograph, you can also see the Fen Cafe logo."
+    }
+  },
+  {
+    "name": "m-saf3",
+    "file": "m-saf3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sharjah_Art_Foundation_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Art Foundation 3.jpg",
+    "bytes": 152048,
+    "meta": {
+      "Artist": "Tachs",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2019-04-08",
+      "ImageDescription": "Sharjah Art Foundation"
+    }
+  },
+  {
+    "name": "m-sb2023",
+    "file": "m-sb2023.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sharjah_Biennial_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharjah Biennial 2023.jpg",
+    "bytes": 1968974,
+    "meta": {
+      "Artist": "Akbarali",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "7 February 2023 (according to Exif data)",
+      "ImageDescription": "Sharjah Biennial 2023"
+    }
+  },
+  {
+    "name": "ven-1",
+    "file": "ven-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Venice%2C_Castello%2C_Giardini_della_Biennale_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice, Castello, Giardini della Biennale 08.jpg",
+    "bytes": 9605761,
+    "meta": {
+      "Artist": "Armin Kleiner",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2019-08-14 12:23:02",
+      "ImageDescription": "Venice, Castello, Giardini della Biennale, 58th Venice Biennale"
+    }
+  },
+  {
+    "name": "ven-2",
+    "file": "ven-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Venice%2C_Castello%2C_Giardini_della_Biennale_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice, Castello, Giardini della Biennale 07.jpg",
+    "bytes": 6448602,
+    "meta": {
+      "Artist": "Armin Kleiner",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2019-08-14 12:20:35",
+      "ImageDescription": "Venice, Castello, Giardini della Biennale, 58th Venice Biennale (Germany)"
+    }
+  },
+  {
+    "name": "ven-3",
+    "file": "ven-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Venice%2C_Castello%2C_Giardini_della_Biennale_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice, Castello, Giardini della Biennale 04.jpg",
+    "bytes": 11518887,
+    "meta": {
+      "Artist": "Armin Kleiner",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2019-08-14 11:58:09",
+      "ImageDescription": "Venice, Castello, Giardini della Biennale, 58th Venice Biennale, Korea"
+    }
+  },
+  {
+    "name": "ven-4",
+    "file": "ven-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Venice%2C_Castello%2C_Giardini_della_Biennale_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice, Castello, Giardini della Biennale 10.jpg",
+    "bytes": 10092063,
+    "meta": {
+      "Artist": "Armin Kleiner",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2019-08-14 13:18:14",
+      "ImageDescription": "Venice, Castello, Giardini della Biennale, 58th Venice Biennale, Rio dei Giardini from Australia"
+    }
+  },
+  {
+    "name": "ven-5",
+    "file": "ven-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Venice%2C_Castello%2C_Giardini_della_Biennale_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice, Castello, Giardini della Biennale 05.jpg",
+    "bytes": 11907176,
+    "meta": {
+      "Artist": "Armin Kleiner",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2019-08-14 11:59:23",
+      "ImageDescription": "Venice, Castello, Giardini della Biennale, 58th Venice Biennale, trees"
+    }
   }
 ]

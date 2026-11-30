@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-05-coke-bottle-cocoa",
+ "topic": "Why the Coca-Cola contour bottle has ribs: 1915 brief (recognizable in the dark or broken), imitators Koke/Toka-Cola/Koka-Nola, Root Glass Company (Terre Haute, Indiana) sent Earl R. Dean and Clyde Edwards to the library to look up coca and kola, found a cocoa pod illustration, Dean sketched it and made the mould overnight, the first prototype was too wide in the middle for the conveyor so it was slimmed, patent 16 Nov 1915 (Samuelson), shape registered as a trademark in 1961",
+ "category": "تصميم منتجات · هوية بصرية",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "تصميم · قصة قنينة",
+ "music": "assets/music/atlasaudio-upbeat-swing-625742.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.6,
+ "sources": [
+  "https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle",
+  "https://en.wikipedia.org/wiki/Earl_R._Dean",
+  "https://en.wikipedia.org/wiki/The_Root_Glass_Company",
+  "https://snopes.com/cokelore/bottle.asp"
+ ],
+ "images": {
+  "coke": "posts/2026-12-05-coke-bottle-cocoa/img/coke.jpg",
+  "patent": "posts/2026-12-05-coke-bottle-cocoa/img/patent.jpg",
+  "pod": "posts/2026-12-05-coke-bottle-cocoa/img/pod.jpg",
+  "podtree": "posts/2026-12-05-coke-bottle-cocoa/img/podtree.jpg",
+  "proto": "posts/2026-12-05-coke-bottle-cocoa/img/proto.jpg",
+  "prod": "posts/2026-12-05-coke-bottle-cocoa/img/prod.jpg",
+  "sketch": "posts/2026-12-05-coke-bottle-cocoa/img/sketch.jpg",
+  "brit": "posts/2026-12-05-coke-bottle-cocoa/img/brit.jpg",
+  "logo": "posts/2026-12-05-coke-bottle-cocoa/img/cocalogo.svg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت الخطوط على قنينة كوكاكولا؟ أصلها مو من الكولا أبد.",
+   "dur": 3,
+   "voice": "لاحَظِت الخُطوط عَلى قَنّينة كوكاكولا؟ أصِلها مو مِن الكولا أبَد."
+  },
+  {
+   "say": "سنة ألف وتسعمية وخمسطعش، الكل كانوا يقلدون كوكاكولا.",
+   "dur": 3,
+   "voice": "سَنة ألف وتِسعمية وخَمُسطَعَش، الكُل كانوا يقَلّدون كوكاكولا."
+  },
+  {
+   "say": "كوك، وتوكا كولا، وكوكا نولا، وكل القناني نفس الشكل.",
+   "dur": 3,
+   "voice": "كوك، وتوكا كولا، وكوكا نولا، وكُل القَناني نَفس الشَّكِل."
+  },
+  {
+   "say": "فطلبت قنينة تعرفها باللمس بالظلمة، وحتى لو مكسورة على الأرض.",
+   "dur": 3,
+   "voice": "فطِلبَت قَنّينة تِعرُفها باللَّمِس بالظَّلمة، وحَتّى لو مَكسورة عَلى الأرض."
+  },
+  {
+   "say": "شركة زجاج صغيرة بإنديانا، دزت اثنين من موظفيها للمكتبة.",
+   "dur": 3,
+   "voice": "شَرِكة زُجاج صغَيّرة بإنديانا، دَزَّت اثنين مِن مُوَظَّفيها للمَكتَبة."
+  },
+  {
+   "say": "دوروا على الكوكا والكولا بالموسوعة، حتى يرسمون شكلهم.",
+   "dur": 3,
+   "voice": "دَوّروا عَلى الكوكا والكولا بالمَوسوعة، حَتّى يِرسمون شَكِلهُم."
+  },
+  {
+   "say": "بس لكوا صورة ثانية: ثمرة الكاكاو.",
+   "dur": 3,
+   "voice": "بَس لِقَوا صورة ثانية: ثَمَرة الكاكاو."
+  },
+  {
+   "say": "والكاكاو ما إله أي علاقة بكوكاكولا.",
+   "dur": 3,
+   "voice": "والكاكاو ما إلَه أي عَلاقة بكوكاكولا."
+  },
+  {
+   "say": "بس عجبهم شكلها: منحنية، وعليها خطوط طويلة.",
+   "dur": 3,
+   "voice": "بَس عِجَبهُم شَكِلها: مُنحَنية، وعَليها خُطوط طَويلة."
+  },
+  {
+   "say": "المصمم إيرل دين رسمها، وسهر الليل كله يسوي القالب.",
+   "dur": 3,
+   "voice": "المُصَمِّم إيرل دين رِسَمها، وسِهَر اللَّيل كُلَّه يسَوّي القالِب."
+  },
+  {
+   "say": "بس النسخة الأولى كان وسطها عريض، وما تثبت على خط الإنتاج.",
+   "dur": 3,
+   "voice": "بَس النُّسخة الأولى كان وَسَطها عَريض، وما تِثبُت عَلى خَط الإنتاج."
+  },
+  {
+   "say": "فنحفوها شوية، وبنوفمبر ألف وتسعمية وخمسطعش سجلوها براءة اختراع.",
+   "dur": 3,
+   "voice": "فنَحَّفوها شوَيّة، وبنوفَمبَر ألف وتِسعمية وخَمُسطَعَش سَجّلوها بَراءة اختِراع."
+  },
+  {
+   "say": "وسنة ألف وتسعمية وواحد وستين، صار شكلها نفسه علامة تجارية.",
+   "dur": 3,
+   "voice": "وسَنة ألف وتِسعمية وواحِد وسِتّين، صار شَكِلها نَفسَه عَلامة تِجارية."
+  },
+  {
+   "say": "يعني أشهر قنينة بالعالم، أصلها صورة كاكاو بموسوعة.",
+   "dur": 3,
+   "voice": "يَعني أشهَر قَنّينة بالعالَم، أصِلها صورة كاكاو بمَوسوعة."
+  },
+  {
+   "say": "كنت تعرف هالقصة؟ إي لو لا؟",
+   "dur": 3,
+   "voice": "كُنِت تِعرُف هالقِصّة؟ إي لو لا؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "لاحظت الخطوط على قنينة كوكاكولا؟ أصلها ثمرة كاكاو ✦\n\nسنة 1915 كانت Coca-Cola غرقانة بالتقليد: Koke و Toka-Cola و Koka-Nola، وكل القناني المستقيمة تشبه بعضها. فطلبت من شركات الزجاج قنينة «تعرفها باللمس بالظلمة، وحتى لو مكسورة على الأرض».\n\nبشركة The Root Glass Company بمدينة تير هوت بإنديانا، راحوا Earl R. Dean و Clyde Edwards للمكتبة يدورون على شكل الكوكا والكولا، ولكوا بالموسوعة رسمة ثمرة الكاكاو: منحنية وعليها خطوط طويلة. والكاكاو ما إله أي علاقة بالمشروب! دين رسم القنينة وسهر الليل يسوي القالب، بس النسخة الأولى وسطها عريض وما تثبت على خط الإنتاج، فنحّفوها.\n\nبراءة الاختراع انسجلت بـ16 نوفمبر 1915 (باسم Alexander Samuelson)، وسنة 1961 صار شكل القنينة نفسه علامة تجارية مسجلة.\n\nالدرس: الإلهام ممكن يجي من مكان ما تتوقعه، حتى من صفحة غلط بموسوعة.\n\nكنت تعرف هالقصة؟ 👍 لو 👎؟\n\nالقنينة: The Coca-Cola Company @cocacola · التصميم: Earl R. Dean (The Root Glass Company) · براءة الاختراع: Alexander Samuelson\nالصور: Wikimedia Commons (براءة الاختراع US D48,160، رسمة إيرل دين ونموذج 1915، قنينة 1915 تصوير nagualdesign، رسمة الكاكاو من Köhler's Medizinal-Pflanzen، إعلان Encyclopaedia Britannica 1913، ثمرة الكاكاو تصوير sarahemcc)\nالمصادر: The Coca-Cola Company · Wikipedia · Snopes\n\n#كريتيفيا #تصميم #تصميم_منتجات #هوية_بصرية #تغليف #كوكاكولا #CocaCola #PackagingDesign #DesignHistory"
+}

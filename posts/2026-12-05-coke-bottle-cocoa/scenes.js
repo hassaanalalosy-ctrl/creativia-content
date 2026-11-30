@@ -176,7 +176,8 @@ const LOGO_H = r => Math.round(r * 192.94 / 615.08);
   camTo(f, W(k, 2).s - 0.2, { x: 0.83, y: 0.12, z: 2.6, cy: 280 }, 0.9, 'expo.inOut'); cue(W(k, 2).s - 0.15, 'whoosh', 0.4);
   ringIn(f, 0, 88, 26, W(k, 5).s, { width: 3, color: '#0F7A3A' });
   sayN(k, 0, 1, { y: 420, size: 28, bg: true, hero: { 0: 34 }, out: W(k, 2).s - 0.3 });
-  say(k, 2, 8, { y: 400, size: 22, bg: true, hero: { 7: 28, 8: 28 } });
+  say(k, 2, 5, { y: 420, size: 22, bg: true, out: W(k, 6).s - 0.3 });
+  say(k, 6, 8, { y: 420, size: 24, bg: true, hero: { 7: 30, 8: 30 }, out: T1(k) - 0.45 });
   fadeOut(f.L, T1(k) - 0.1, 0.3); flash(T1(k) - 0.1);
 }
 

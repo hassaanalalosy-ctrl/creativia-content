@@ -1,0 +1,272 @@
+[
+  {
+    "name": "wdean",
+    "file": "wdean.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/US_Design_Patent_for_a_Bottle_or_Similar_Article_USD48160_%28the_original_Coca-Cola_bottle%29.pdf?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "source": "https://en.wikipedia.org/wiki/Earl_R._Dean",
+    "bytes": 58530
+  },
+  {
+    "name": "wcoke",
+    "file": "wcoke.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Coca_Cola_Flasche_-_Original_Taste.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "source": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "bytes": 5515416
+  },
+  {
+    "name": "patent-1",
+    "file": "patent-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/US_Design_Patent_for_a_Bottle_or_Similar_Article_USD48160_%28the_original_Coca-Cola_bottle%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:US Design Patent for a Bottle or Similar Article USD48160 (the original Coca-Cola bottle).pdf",
+    "bytes": 58530,
+    "meta": {
+      "Artist": "ALEXANDER SAMUELSON",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1915-11-16",
+      "ImageDescription": "UNITED STATES PATENT OFFICE. \nALEXANDER SAMUELSON, OF TERRE HAUTE, INDIANA, ASSIGNOR TO ROOT GLASS COMPANY, OF TERRE HAUTE, INDIANA. \nDESIGN FOR A BOTTLE OR SIMILAR ARTICLE. \n48,160. Specification for Design. Patented Nov. 16, 1915. \n\nApplication filed August 18, 1915. Serial No. 46,196. Term of pat"
+    }
+  },
+  {
+    "name": "patent-2",
+    "file": "patent-2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Coke_bottle_patent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Coke bottle patent.png",
+    "bytes": 29915,
+    "meta": {
+      "Artist": "ALEXANDER SAMUELSON",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1915-11-16",
+      "ImageDescription": "Page from US design patent 48,160, Nov. 16 1915"
+    }
+  },
+  {
+    "name": "patent-3",
+    "file": "patent-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Coke_bottle_patent.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Coke bottle patent.JPG",
+    "bytes": 18572,
+    "meta": {
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1915-11-16",
+      "ImageDescription": "Page from US design patent 48,160, Nov. 16 1915"
+    }
+  },
+  {
+    "name": "patent-4",
+    "file": "patent-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Trade_marks%2C_trade_names_and_unfair_competition_in_trade_%28IA_trademarkstraden00munn%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Trade marks, trade names and unfair competition in trade (IA trademarkstraden00munn).pdf",
+    "bytes": 5367102,
+    "meta": {
+      "Artist": "Munn &amp; Co. (New York, N.Y.)\nMunn, Orson D. (Orson Desaix), b. 1883",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Subjects: Trademarks"
+    }
+  },
+  {
+    "name": "proto-1",
+    "file": "proto-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Spoken_Word_II-_Recollections_of_Dryden_History%2C_Beyond_the_Sky_-_NASA_Monographs_in_Aerospace_History%2C_No._42_%282011%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:The Spoken Word II- Recollections of Dryden History, Beyond the Sky - NASA Monographs in Aerospace History, No. 42 (2011).pdf",
+    "bytes": 8950318,
+    "meta": {
+      "Artist": "NASA/Curtis Peebles",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2011",
+      "ImageDescription": "Curtis Peebles (ed.) (2011)       The Spoken Word II: Recollections of Dryden History, Beyond the Sky, Monographs in Aerospace History, No. 42, NASA  SP-2011-4542"
+    }
+  },
+  {
+    "name": "contour-1",
+    "file": "contour-1.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/1915_contour_Coca-Cola_contour_bottle_prototype.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:1915 contour Coca-Cola contour bottle prototype.png",
+    "bytes": 179545,
+    "meta": {
+      "Artist": "Gavinmacqueen (talk)",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2011-02-12",
+      "ImageDescription": "Earl R. Dean's 1915 contour Coca-Cola prototype bottle"
+    }
+  },
+  {
+    "name": "contour-2",
+    "file": "contour-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Coca-Cola_1915_Contour_bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Coca-Cola 1915 Contour bottle.jpg",
+    "bytes": 227103,
+    "meta": {
+      "Artist": "nagualdesign",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "2015-06-02",
+      "ImageDescription": "1915 Coca-Cola Contour bottle, production version."
+    }
+  },
+  {
+    "name": "contour-3",
+    "file": "contour-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Rita_Ora_Celebrates_100_Years_of_the_Coca-Cola_at_Contour_Centenary_Bar_in_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Rita Ora Celebrates 100 Years of the Coca-Cola at Contour Centenary Bar in 2015.jpg",
+    "bytes": 1020662,
+    "meta": {
+      "Artist": "See Li",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2015-03-19 09:07:00",
+      "ImageDescription": "Rita Ora kicked off celebrations to mark the 100th anniversary of the iconic Coca-Cola Bottle at the opening of the Contour Centenary Bar in London, UK on March 19, 2015."
+    }
+  },
+  {
+    "name": "contour-4",
+    "file": "contour-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/ContourBottleConceptSketch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:ContourBottleConceptSketch.jpg",
+    "bytes": 43856,
+    "meta": {
+      "Artist": "Earl R. Dean\n\nUploaded by Gavinmacqueen at en.wikipedia",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "Composed 1915",
+      "ImageDescription": "Earl R. Dean's original 1915 contour Coca-Cola bottle concept sketch"
+    }
+  },
+  {
+    "name": "contour-5",
+    "file": "contour-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/1915_proto_hiRes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:1915 proto hiRes.jpg",
+    "bytes": 282777,
+    "meta": {
+      "Artist": "Gavinmacqueen at English Wikipedia",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "A picture of an original 1915 contour Coca-Cola prototype bottle designed by Earl R. Dean. There are only two of these original prototypes in existence. The one pictured here belongs to the Dean family. The other one is on display at the World of Coca-Cola in Atlanta."
+    }
+  },
+  {
+    "name": "contour-6",
+    "file": "contour-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Earl_R._Dean_%281890-1972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Earl R. Dean (1890-1972).jpg",
+    "bytes": 21685,
+    "meta": {
+      "Artist": "AnonymousUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "circa 1920date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902",
+      "ImageDescription": "Photograph of Earl R. Dean, the man who designed the contour Coca-Cola bottle."
+    }
+  },
+  {
+    "name": "hutch-1",
+    "file": "hutch-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Watson%27s_magazine_%28serial%29_%28IA_watsonsmagazines221wats%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Watson's magazine (serial) (IA watsonsmagazines221wats).pdf",
+    "bytes": 6171576,
+    "meta": {
+      "Artist": "Watson, Thomas E. (Thomas Edward), 1856-1922, ed",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Description based on: v. 18, no. 1 (Nov. 1913); title from cover\nEditor: - , T. E. Watson\nSubjects:"
+    }
+  },
+  {
+    "name": "hutch-2",
+    "file": "hutch-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Chanticleer_1976.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Chanticleer 1976.pdf",
+    "bytes": 14880165,
+    "meta": {
+      "Artist": "Duke University",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1976",
+      "ImageDescription": "A scanned copy of the 1976 edition of the Chanticleer, the yearbook of Duke University"
+    }
+  },
+  {
+    "name": "cacao-1",
+    "file": "cacao-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dried_Cacao_Pod_Held_in_Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Dried Cacao Pod Held in Hand.jpg",
+    "bytes": 3782543,
+    "meta": {
+      "Artist": "Siarhei Besarab",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2025-03-24 14:34:00",
+      "ImageDescription": "A close-up photograph showing a person's hand holding a whole, dried cacao pod. The pod has a rough, deeply wrinkled, dark brown and reddish husk, characteristic of the Theobroma cacao fruit after it has been dried. The image provides a clear view of the pod's texture and football-like shape"
+    }
+  },
+  {
+    "name": "cacao-2",
+    "file": "cacao-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Theobroma_cacao_Fruit_Linne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Theobroma cacao Fruit Linne.jpg",
+    "bytes": 1022667,
+    "meta": {
+      "Artist": "sarahemcc",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2006-10-13 08:22",
+      "ImageDescription": "Theobroma cacao Semiliki NP is primarily second-growth forest, particularly along the borders where the old growth rainforest has been disrupted by years of cultivation. Cocoa trees were in abundance."
+    }
+  },
+  {
+    "name": "cacaoill-1",
+    "file": "cacaoill-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Theobroma_cacao_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-136.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Theobroma cacao - Köhler–s Medizinal-Pflanzen-136.jpg",
+    "bytes": 162063,
+    "meta": {
+      "Artist": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1897",
+      "ImageDescription": "Kakaobaum. A blühender Ast nat. Gr. 1 Blüthe, vergrössert; 2 dieselbe im Längsschnitt, desgl.; 3 Kronenblatt, desgl.; 4 Blüthe ohne Kronenblätter; 5, 6, 7 Staubgefässe, desgl.; 8 Stempel, desgl.; 9, 10 Fruchtknoten im Längs- und Querschnitt, desgl."
+    }
+  },
+  {
+    "name": "cacaoill-2",
+    "file": "cacaoill-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Theobroma_cacao_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Theobroma cacao - Köhler–s Medizinal-Pflanzen-137.jpg",
+    "bytes": 511703,
+    "meta": {
+      "Artist": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1897",
+      "ImageDescription": "Kakaobaum. B Frucht, nat. Grösse; 11 dieselbe im Längschnitt, desgl.; 12 dieselbe im Querschnitt, desgl.; 13, 14 Same, desgl ; 15, 16 derselbe im Längs- und Querschnitt, desgl.; 17 Same ohne Samenschale, desgl."
+    }
+  },
+  {
+    "name": "britannica-1",
+    "file": "britannica-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ad_Encyclopaedia-Britannica_05-1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Ad Encyclopaedia-Britannica 05-1913.jpg",
+    "bytes": 36252,
+    "meta": {
+      "Artist": "Encyclopædia Britannica",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1913",
+      "ImageDescription": "Ad for Encyclopædia Britannica (11th edition, 1911) published May 1913 in National Geographic."
+    }
+  },
+  {
+    "name": "cocaleaf-1",
+    "file": "cocaleaf-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mate_de_coca_Peru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Mate de coca Peru.jpg",
+    "bytes": 58032,
+    "meta": {
+      "Artist": "Anikó",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2005-07-07",
+      "ImageDescription": "Cups of coca tea (mate de coca) in Peru."
+    }
+  },
+  {
+    "name": "cocalogo",
+    "file": "cocalogo.svg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Coca-Cola_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Coca-Cola logo.svg",
+    "bytes": 5169,
+    "meta": {
+      "Artist": "The Coca-Cola Company",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "August 1946 (minor fixes afterwards – see file history below)",
+      "ImageDescription": "Wordmark of Coca-Cola, trademarked by The Coca-Cola Company, but because the logo is simply \"Coca-Cola\", there is no proof as to who originally wrote it. Master Penman Louis Madarasz (1859–1910) was said to have told one of his students that the work was his own. When the work was created, Madarasz "
+    }
+  }
+]

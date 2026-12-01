@@ -1,18 +1,10 @@
 [
- {"name": "wjuve", "wiki": "Juventus_FC"},
- {"name": "wsavage", "wiki": "John_Savage_(English_footballer)"},
- {"name": "wnotts", "wiki": "Notts_County_F.C."},
- {"name": "wstadium", "wiki": "Juventus_Stadium"},
- {"name": "team1898", "search": "Juventus 1898", "site": "commons.wikimedia.org", "n": 5},
- {"name": "team1900", "search": "Juventus 1900 team photograph", "site": "commons.wikimedia.org", "n": 5},
- {"name": "early", "search": "Juventus 1903 squadra", "site": "commons.wikimedia.org", "n": 5},
- {"name": "pinkkit", "search": "Juventus pink shirt maglia rosa", "site": "commons.wikimedia.org", "n": 5},
- {"name": "notts", "search": "Notts County black white shirt", "site": "commons.wikimedia.org", "n": 5},
- {"name": "nottsold", "search": "Notts County 1890s team", "site": "commons.wikimedia.org", "n": 4},
- {"name": "stadium", "search": "Juventus Stadium Turin", "site": "commons.wikimedia.org", "n": 5},
- {"name": "jstripes", "search": "Juventus players black and white stripes match", "site": "commons.wikimedia.org", "n": 6},
- {"name": "dazeglio", "search": "Liceo Massimo d'Azeglio Torino", "site": "commons.wikimedia.org", "n": 3},
- {"name": "nottingham", "search": "Nottingham Old Market Square 1900", "site": "commons.wikimedia.org", "n": 3},
- {"name": "turin", "search": "Torino 1900 Piazza Castello", "site": "commons.wikimedia.org", "n": 3},
- {"name": "nottsfriendly", "search": "Juventus Notts County 2011", "site": "commons.wikimedia.org", "n": 4}
+ {"name": "nc", "search": "Notts County", "site": "commons.wikimedia.org", "n": 8},
+ {"name": "meadow", "search": "Meadow Lane stadium Notts County", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "pinkaway", "search": "Juventus away kit pink", "site": "commons.wikimedia.org", "n": 5},
+ {"name": "pink2", "search": "Juventus maglia rosa trasferta", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "crest", "file": "File:Juventus FC 2017 icon (black).svg", "site": "commons.wikimedia.org"},
+ {"name": "crest2", "file": "File:Juventus FC - logo black (Italy, 2020).svg", "site": "commons.wikimedia.org"},
+ {"name": "juvestripes", "search": "Juventus players 2010s match Stadium", "site": "commons.wikimedia.org", "n": 5},
+ {"name": "nottingham", "search": "Nottingham Council House Old Market Square", "site": "commons.wikimedia.org", "n": 3}
 ]

@@ -9,7 +9,7 @@
  "music": "assets/music/sub_clair-upbeat-587078.mp3",
  "musicStart": 0,
  "voice": true,
- "coverAt": 2.6,
+ "coverAt": 3.3,
  "sources": [
   "https://www.juventus.com/en/news/articles/black-and-white-brothers-unite-in-the-name-of-tom-savage",
   "https://www.juventus.com/en/news/articles/the-elegance-of-the-old-lady",
@@ -19,7 +19,15 @@
   "https://www.nssmag.com/en/sports/32978/pink-juventus-jerseys",
   "https://outsidewrite.co.uk/clubs-got-colours-juventus"
  ],
- "images": {},
+ "images": {
+  "pink": "posts/2026-12-06-juventus-pink-shirts/img/pink.jpg",
+  "pink1900": "posts/2026-12-06-juventus-pink-shirts/img/pink1900.jpg",
+  "nottingham": "posts/2026-12-06-juventus-pink-shirts/img/nottingham.jpg",
+  "notts": "posts/2026-12-06-juventus-pink-shirts/img/notts.jpg",
+  "s1903": "posts/2026-12-06-juventus-pink-shirts/img/s1903.png",
+  "stadium": "posts/2026-12-06-juventus-pink-shirts/img/stadium.jpg",
+  "crest": "posts/2026-12-06-juventus-pink-shirts/img/crest.svg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {
@@ -107,5 +115,5 @@
    "dur": 3
   }
  ],
- "caption": ""
+ "caption": "تدري إن يوفنتوس بالبداية كان يلعب بقميص وردي؟ ✦\n\nسنة 1897 أسسوا النادي طلاب مدرسة Liceo Massimo D'Azeglio بتورينو، ولبسوا قمصان وردية وياها ربطة سودة صغيرة. بس الوردي كان يبهت ويا كل غسلة، ولحد ما صارت القمصان باهتة لدرجة محرجة.\n\nفسألوا لاعب إنكليزي بالفريق من مدينة نوتنغهام، اسمه Tom Gordon Savage (بمصادر ثانية John Savage)، يجيب قمصان جديدة. ووصلت القمصان من نوتنغهام مخططة أسود وأبيض، نفس ألوان فريق مدينته Notts County (حوالي 1901 إلى 1903 حسب المصادر). يوفنتوس ما رجع للوردي، ومن هنا جا لقبه «البيانكونيري»: الأبيض والأسود.\n\nوبـ8 سبتمبر 2011، بافتتاح ملعبه الجديد Juventus Stadium، عزم يوفنتوس نوتس كاونتي، والمباراة خلصت 1-1. وللحين الوردي يرجع كل كم سنة بقميص ثاني.\n\nالدرس: أحياناً الهوية الأشهر تولد من مشكلة عملية، مو من فكرة تصميم.\n\nتحب الوردي لو الأسود والأبيض؟ 🩷 لو 🖤🤍\n\nالنادي: @juventus · الصور: Wikimedia Commons (يوفنتوس 1899 و1900 ملوّنة، يوفنتوس 1903، نوتس كاونتي 1894، كلها ملكية عامة؛ ملعب يوفنتوس تصوير Валерий Дед CC BY 3.0؛ نوتنغهام تصوير Bryn Holmes CC BY-SA 2.0)\nالمصادر: Juventus.com · Wikipedia · LeftLion · Goal · NSS Magazine\n\n#كريتيفيا #تصميم #أزياء #هوية_بصرية #كرة_القدم #يوفنتوس #Juventus #KitDesign #FootballHistory"
 }

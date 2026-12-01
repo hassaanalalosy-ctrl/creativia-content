@@ -6,7 +6,7 @@ Period reviewed: 16 → 30 Nov (20 published: 12 feed incl. 3 GTA extras at 15:0
 - Followers: 20 (16 Nov) → **43** (29 Nov), **+23** (doubled); jump +15 on 22 Nov and +2 on 23 Nov around the GTA cover reel. Gained/lost and 30 Nov value unavailable.
 - Reach: reels 28,573 of 28,678 (**99.6%**). Reels avg 3,572 (median ~1,050); feed avg **8.8** (range 2–14), same as last period (9.4).
 - Interactions: reels 1,281 (974 likes, 29 comments, 173 saves, 109 shares); feed **4** (2 likes, 2 saves, 0 comments).
-- Engine 6 reels: view rate 71–78%, avg watch 18–45 s (3 of 3). Engine 2/4 reels: 40–53%, 8–31 s (5 of 5).
+- View rate: engine 6 reels 71–78% (3 of 3) vs engines 2/4 40–53% (5 of 5).
 - Stories 2/day: reach unavailable. Best time: no data (all 0). Follows per feed post: 0.
 - Facebook: reels 70,804 views (GTA cover 51,912 — 2.4× Instagram; PlayStation 16,795); page followers **2 → 192** (+190, +58 on 30 Nov). Feed albums reach 0–9, except GTA logo 34. FB reel reach unavailable.
 
@@ -24,7 +24,6 @@ Period reviewed: 16 → 30 Nov (20 published: 12 feed incl. 3 GTA extras at 15:0
 - Classic Cannes ad case studies are the weakest reels: 110–211 reach (3 of 3, 2 periods).
 - Trend rundown/compilation reels (GTA hype 1,091; GTA glitches 1,021) land mid: ~1,000 reach, glitches only 43% view rate.
 - Feed reach is flat at ~9 for 3 periods even though followers doubled; GTA feed extras (9–13) did not lift it.
-- Comments now come only on reels (29); feed captions still 0 comments (2 periods).
 
 ## Do more
 - Reels: one "ليش…؟ / لاحظت…؟" hidden-detail origin story per reel from worlds Arabs love (games, football, cartoons, daily brands); the hook names the object and shows the detail in the first second (REELS.md updated).

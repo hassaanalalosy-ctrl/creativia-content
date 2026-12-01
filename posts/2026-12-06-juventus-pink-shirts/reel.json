@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-06-juventus-pink-shirts",
+ "topic": "Why Juventus plays in black and white: founded 1897 by Turin high-school students (Liceo D'Azeglio), first shirts pink with a small black tie, the pink faded in the wash, English player Tom (John) Savage from Nottingham got new shirts from Nottingham in Notts County's black-and-white stripes (1901-1903), nickname Bianconeri, Notts County invited to open Juventus Stadium 8 Sept 2011 (1-1), pink returns as away/third kits",
+ "category": "أزياء · هوية بصرية · كرة قدم",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة قميص",
+ "music": "assets/music/sub_clair-upbeat-587078.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.6,
+ "sources": [
+  "https://www.juventus.com/en/news/articles/black-and-white-brothers-unite-in-the-name-of-tom-savage",
+  "https://www.juventus.com/en/news/articles/the-elegance-of-the-old-lady",
+  "https://en.wikipedia.org/wiki/John_Savage_(English_footballer)",
+  "https://leftlion.co.uk/features/2021/09/tom-gordon-savage-notts-county-juventus/",
+  "https://www.goal.com/en/news/why-do-juventus-play-in-black-and-white/szdt01w6llqh1k5ni7lycylqb",
+  "https://www.nssmag.com/en/sports/32978/pink-juventus-jerseys",
+  "https://outsidewrite.co.uk/clubs-got-colours-juventus"
+ ],
+ "images": {},
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "تدري إن يوفنتوس بالبداية كان يلبس وردي؟ مو أسود وأبيض.",
+   "dur": 3,
+   "voice": "تِدري إنّ يوفَنتوس بالبِداية كان يِلبَس وَردي؟ مو أسوَد وأبيَض."
+  },
+  {
+   "say": "سنة ألف وثمنمية وسبعة وتسعين، طلاب مدرسة بتورينو أسسوا النادي.",
+   "dur": 3,
+   "voice": "سَنة ألف وثمَنمية وسَبعة وتِسعين، طُلّاب مَدرَسة بتورينو أسَّسوا النّادي."
+  },
+  {
+   "say": "ولبسوا قمصان وردية، وياها ربطة سودة صغيرة.",
+   "dur": 3,
+   "voice": "ولِبسوا قُمصان وَردية، وَيّاها رَبطة سودة صغَيّرة."
+  },
+  {
+   "say": "بس المشكلة؟ الوردي كان يبهت ويا كل غسلة.",
+   "dur": 3,
+   "voice": "بَس المُشكِلة؟ الوَردي كان يِبهَت وِيّا كُل غَسلة."
+  },
+  {
+   "say": "وبعد كم سنة، صارت القمصان باهتة لدرجة محرجة.",
+   "dur": 3,
+   "voice": "وبَعد كَم سَنة، صارَت القُمصان باهتة لدَرَجة مُحرِجة."
+  },
+  {
+   "say": "فسألوا لاعب إنكليزي بالفريق، اسمه توم سافج.",
+   "dur": 3,
+   "voice": "فسِألوا لاعِب إنكليزي بالفَريق، اسمَه توم سافِج."
+  },
+  {
+   "say": "سافج من مدينة نوتنغهام، وجاب قمصان جديدة من هناك.",
+   "dur": 3,
+   "voice": "سافِج مِن مَدينة نوتِنغهام، وجاب قُمصان جِديدة مِن هناك."
+  },
+  {
+   "say": "ووصلت القمصان: مخططة، أسود وأبيض.",
+   "dur": 3,
+   "voice": "ووِصلَت القُمصان: مخَطَّطة، أسوَد وأبيَض."
+  },
+  {
+   "say": "نفس ألوان فريق مدينته: نوتس كاونتي.",
+   "dur": 3,
+   "voice": "نَفس ألوان فَريق مَدينتَه: نوتس كاونتي."
+  },
+  {
+   "say": "يوفنتوس عجبه الشكل، وما رجع للوردي بعدها.",
+   "dur": 3,
+   "voice": "يوفَنتوس عِجبَه الشَّكِل، وما رِجَع للوَردي بَعدها."
+  },
+  {
+   "say": "ومن هالقمصان جا لقبه: البيانكونيري، يعني الأبيض والأسود.",
+   "dur": 3,
+   "voice": "ومِن هالقُمصان إجا لَقَبَه: البيانكونيري، يَعني الأبيَض والأسوَد."
+  },
+  {
+   "say": "وبألفين وحداعش، بافتتاح ملعبه الجديد، عزم نوتس كاونتي.",
+   "dur": 3,
+   "voice": "وبألفين وحِدَعَش، بافتِتاح مَلعَبَه الجِديد، عِزَم نوتس كاونتي."
+  },
+  {
+   "say": "والمباراة خلصت تعادل، واحد واحد.",
+   "dur": 3,
+   "voice": "والمُباراة خِلصَت تَعادُل، واحِد واحِد."
+  },
+  {
+   "say": "وللحين، الوردي يرجع كل كم سنة بقميص ثاني.",
+   "dur": 3,
+   "voice": "ولِلحين، الوَردي يِرجَع كُل كَم سَنة بقَميص ثاني."
+  },
+  {
+   "say": "يعني أشهر قميص مخطط بإيطاليا، أصله غسيل خربان.",
+   "dur": 3,
+   "voice": "يَعني أشهَر قَميص مخَطَّط بإيطاليا، أصلَه غَسيل خَربان."
+  },
+  {
+   "say": "تحب الوردي لو الأسود والأبيض؟",
+   "dur": 3,
+   "voice": "تحِب الوَردي لو الأسوَد والأبيَض؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": ""
+}

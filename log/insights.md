@@ -1,14 +1,13 @@
 # Insights — 2026-12-01
 
-Period reviewed: 16 → 30 Nov (20 published: 12 feed incl. 3 GTA extras at 15:00, 8 reels incl. 1 extra at 15:00; stories 2/day). Raw data: `log/analytics/2026-12-01.json`.
-The 1 Dec reel (Mario) was not live yet; the 30 Nov carousel is only ~1 day old.
+Period reviewed: 16 → 30 Nov (20 published: 12 feed incl. 3 GTA extras at 15:00, 8 reels incl. 1 extra at 15:00; stories 2/day). Raw data: `log/analytics/2026-12-01.json` (1 Dec reel not live yet).
 
 ## Key numbers (Instagram)
 - Followers: 20 (16 Nov) → **43** (29 Nov), **+23** (doubled); jump +15 on 22 Nov and +2 on 23 Nov around the GTA cover reel. Gained/lost and 30 Nov value unavailable.
 - Reach: reels 28,573 of 28,678 (**99.6%**). Reels avg 3,572 (median ~1,050); feed avg **8.8** (range 2–14), same as last period (9.4).
 - Interactions: reels 1,281 (974 likes, 29 comments, 173 saves, 109 shares); feed **4** (2 likes, 2 saves, 0 comments).
 - Engine 6 reels: view rate 71–78%, avg watch 18–45 s (3 of 3). Engine 2/4 reels: 40–53%, 8–31 s (5 of 5).
-- Stories: 2/day, reach unavailable. Best time to post: no data (all 0). Follows per post: 0 on every feed post.
+- Stories 2/day: reach unavailable. Best time: no data (all 0). Follows per feed post: 0.
 - Facebook: reels 70,804 views (GTA cover 51,912 — 2.4× Instagram; PlayStation 16,795); page followers **2 → 192** (+190, +58 on 30 Nov). Feed albums reach 0–9, except GTA logo 34. FB reel reach unavailable.
 
 ## Top 3 (engagement rate = likes+comments+saves+shares / reach)
@@ -18,8 +17,7 @@ The 1 Dec reel (Mario) was not live yet; the 30 Nov carousel is only ~1 day old.
 
 ## Bottom 3
 1. Reel KFC «FCK» (19 Nov, engine 2) — reach 110, 40% view rate, 7.7 s watch.
-2. Reel Moldy Whopper (16 Nov, engine 2) — 194, ER 0.5%. 3. Reel Heinz «Draw Ketchup» (22 Nov) — 211, ER 0.9%.
-Feed low: Christmas ads 30 Nov (2, only 1 day), Frieze Abu Dhabi (5). Feed posts differ by a few people: no format or category wins.
+2. Reel Moldy Whopper (16 Nov) — 194, ER 0.5%. 3. Reel Heinz «Draw Ketchup» (22 Nov) — 211, ER 0.9%. Feed: no format/category wins (2–14).
 
 ## Patterns (≥2 examples)
 - "Why" hidden-detail stories from a fandom (GTA covers, PlayStation buttons) beat everything: 18,075 and 6,653 reach, 72–78% view rate.
@@ -30,7 +28,6 @@ Feed low: Christmas ads 30 Nov (2, only 1 day), Frieze Abu Dhabi (5). Feed posts
 
 ## Do more
 - Reels: one "ليش…؟ / لاحظت…؟" hidden-detail origin story per reel from worlds Arabs love (games, football, cartoons, daily brands); the hook names the object and shows the detail in the first second (REELS.md updated).
-- Engine 6 for every reel (already the rule; data confirms it).
 - On a trend, make the reel a "why" story about the trend's design, not a news rundown.
 - Keep tagging creators/brands with confirmed @username and one-word choice questions in captions.
 
@@ -46,7 +43,7 @@ Feed low: Christmas ads 30 Nov (2, only 1 day), Frieze Abu Dhabi (5). Feed posts
 - 25 Nov: 22 reels + 8 posts per month from 1 Dec, all at 21:00; topics must be great and exciting (REELS.md).
 - Every reel on engine 6 (directed), final problem-only review, text never touches anything, no underlines under Arabic.
 - «خبر منتشر» format and news-image rules as in CONTENT_GUIDE.md.
-- Keep posting feed albums to Facebook too. Stories stay on (2/day). Collab posts: max 2 per month.
+- Keep feed albums on Facebook; stories stay on (2/day); Collab posts max 2/month.
 
 ## Suggestions waiting for the owner
 - Feed posts reach ~9 vs reels ~3,600: keep 8 posts/month as they are, or post each carousel topic also as a short reel?

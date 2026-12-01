@@ -15,6 +15,7 @@ Why the GTA cover reel won, and the recipe to copy:
 3. **A real story with a twist and a villain/pressure** (9/11, a deadline, a lawsuit, a leak, a mistake) that explains the detail — the answer arrives only at the end.
 4. **Timing: ride what is trending now** (GTA 6 week). A big release/event in a fandom = make reels about its hidden design stories.
 5. Engine 6 directed visuals: zooms into the real detail, full-bleed pictures.
+**Review 1 Dec 2026 (16–30 Nov) confirms it:** PlayStation buttons «لاحظت زر الإكس…؟» (29 Nov) 6,653 reach · 29 s · 72% · 39 saves · 23 shares (+16,795 views on Facebook) = 2nd "why" fandom reel in the top 2. Trend rundowns/compilations land mid (GTA hype 1,091; GTA glitches 1,021, view rate only 43%): on a trend, tell ONE "why" story about its design, not a news rundown. Engine 6 reels 71–78% view rate (3 of 3) vs engines 2/4 40–53% (5 of 5).
 Topic scoring now adds **fandom** (1–5: how many Arabs care and argue about this world?) — a reel topic needs 4+ on fandom AND surprise. Famous-but-old Cannes case studies (Heinz, KFC, Whopper type) only if the hook is a hidden detail in something people use every day.
 Idea bank in this spirit: hidden details in logos people see daily (game consoles, car brands, apps), why game/film posters look the way they do, design secrets in GTA 6 / FIFA / PlayStation / Marvel / Pixar, why a famous character or icon was redesigned, leaked or banned designs, "the mistake that became the identity".
 

@@ -13,7 +13,7 @@
    "type": "coverImage",
    "badge": "أخبار الكريتف",
    "image": "https://cdn.mos.cms.futurecdn.net/usWn5P6TCsaaaVdwD9z7ak.jpg",
-   "title": "لون سنة 2027 من بانتون: Aqua Splash",
+   "title": "بانتون: لون 2027 هو Aqua Splash",
    "credit": "الصورة: Pantone",
    "chips": [
     {
@@ -25,7 +25,8 @@
      "label": "جديد اليوم"
     }
    ],
-   "kreti": false
+   "kreti": false,
+   "titleSize": 20
   },
   {
    "type": "inner",

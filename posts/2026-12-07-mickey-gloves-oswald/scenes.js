@@ -15,7 +15,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 
 // ================= 0 · HOOK — the white gloves (When the Cat's Away title card, 1929) =================
 {
-  const k = 0, sv = svgLayer(group(0, T1(k)));
+  const k = 0, sv = svgLayer(group(0, T1(k), fx));
   tg(k, 0.0);
   const f = full('catsaway', 0, T1(k) + 0.3, { x: 0.2, y: 0.66, z: 1.7, cx: 180, cy: 330, shade: 0.35, free: true });
   camTo(f, 0, { z: 1.8 }, W(k, 7).s - 0.3, 'none');
@@ -148,7 +148,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 
 // ================= 8 · But look at Mickey in his first film… NO GLOVES (zoom into the bare black hand on the wheel) =================
 {
-  const k = 8, sv = svgLayer(group(T0(k), T1(k)));
+  const k = 8, sv = svgLayer(group(T0(k), T1(k), fx));
   tg(k);
   const f = full('sw3', T0(k) - 0.2, T1(k) + 0.3, { x: 0.5, y: 0.5, z: 1.0, cx: 180, cy: 300, shade: 0.4 });
   clipIn(f, T0(k) - 0.2, [40, 200, 280, 240, 16], 0.7);

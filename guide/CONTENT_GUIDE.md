@@ -61,6 +61,19 @@ Avoid: politics, religion debates, war imagery, nudity, gossip, and AI-generated
 - **All numbers are written with English digits** (2026, 5000, 1 / 7).
 - Names of creators, studios and photographers: write them in Arabic in slide text when natural, and in their original Latin spelling in the caption credits.
 
+## Feed posts plan (owner, 2 Dec 2026)
+Owner: the 8 posts a month stay — they add variety and build the profile for the future — but they need a plan. Data (review 1 Dec): feed reach ~9 for 3 periods while reels reach ~3,600; people now arrive at the profile FROM the reels.
+**Job of a post:** be the library a reel viewer finds on the profile → makes them save it and follow. Judge posts by saves, shares and follows, not reach.
+1. **Topic: same bar as reels** (REELS.md "WHAT WORKS": fandom 4+ and surprise 4+). Each post day is one of these, rotating:
+   - **Reel companion:** goes deeper on a reel of the last 10 days that passed 1,000 reach (the full set of pictures, the other examples, "and also…"). E.g. after the PlayStation buttons reel → the symbols of other consoles and what they mean.
+   - **Hidden-details list:** «5 تفاصيل مخفية بـ…» in things people see every day (logos, game covers, posters, packaging, kits) — one detail per slide, save-worthy.
+   - **Trend of the week from a design angle** (Trends first rule).
+   - **Iraqi / Arab creative** (owner decision, tagged) — at least 1 per month.
+2. **Cover = reel-style hook:** a question «لاحظت…؟ / ليش…؟ / تعرف شنو…؟» over a big zoomed picture of the detail; the answer only inside. No neutral news-headline covers.
+3. **A save slide:** the slide before `end` sums the post up as a list worth keeping (note: «احفظها!»).
+4. **Format follows the type:** lessons/list or gallery for most posts; profile carousel max 1 per month; `single` only for one striking image. The N mod 5 rotation below is only the tiebreak; never the same format twice in a row.
+5. Caption ends with a one-word choice question about that world (comments come where the fandom is). The 21:15 story alert title is the same question teaser.
+
 ## Format rotation (keeps the feed varied)
 Pick the format from the number of entries already in `log/schedule.json` (call it N), then N mod 5:
 - **0 · Story carousel** — `cover` (Kreti) → `inner` slides → one `text` slide with the key idea → `end`. For news, projects, prizes.

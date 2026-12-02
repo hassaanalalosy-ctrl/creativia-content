@@ -43,11 +43,10 @@ Period reviewed: 16 → 30 Nov (20 published: 12 feed incl. 3 GTA extras at 15:0
 - Every reel on engine 6 (directed), final problem-only review, text never touches anything, no underlines under Arabic.
 - «خبر منتشر» format and news-image rules as in CONTENT_GUIDE.md.
 - Keep feed albums on Facebook; stories stay on (2/day); Collab posts max 2/month.
+- 2 Dec: 8 posts/month stay, following «Feed posts plan» (CONTENT_GUIDE.md); posting time stays, topic is what matters; one plan for Facebook + Instagram.
 
 ## Suggestions waiting for the owner
-- Feed posts reach ~9 vs reels ~3,600: keep 8 posts/month as they are, or post each carousel topic also as a short reel?
-- Both 15:00 reels did well (GTA cover, GTA hype) but the topic explains it; test 1 reel/week at 15:00? (time = owner's call)
-- Facebook now grows faster than Instagram (192 vs 43): any Facebook-specific plan?
+- None open. (Answered 2 Dec: keep 8 posts with a new plan; time does not matter, topic does; same plan for Facebook and Instagram.)
 
 ## History
 | Period | Posts | Avg reach | Interactions | Followers (end) | Best post |

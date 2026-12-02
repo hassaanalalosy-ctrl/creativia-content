@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-07-mickey-gloves-oswald",
+ "topic": "Why Mickey Mouse wears white gloves: Walt Disney lost Oswald the Lucky Rabbit to Universal/Charles Mintz in early 1928 (pay cut, animators hired away), created Mickey with Ub Iwerks; in Steamboat Willie (Nov 1928) no gloves, black hands vanished on the black body in b/w film; white gloves from The Opry House (1929); Walt: 'we didn't want him to have mouse hands, because he was supposed to be more human'; Oswald returned to Disney in Feb 2006 when Disney released sportscaster Al Michaels to NBC",
+ "category": "رسوم متحركة · تصميم شخصيات",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شخصية",
+ "music": "assets/music/kulakovka-upbeat-funk-614901.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.5,
+ "sources": [
+  "https://d23.com/ask-dave/marie-serris-france/",
+  "https://waltdisney.org/blog/evolution-mickey-mouse",
+  "https://thewaltdisneycompany.com/oswald-the-lucky-rabbit-anniversary-disney/",
+  "https://www.espn.com/espn/wire/_/section/nfl/id/2325512",
+  "https://en.wikipedia.org/wiki/Oswald_the_Lucky_Rabbit",
+  "https://www.creativebloq.com/art/character-design/i-just-learned-why-disney-characters-wear-white-gloves-and-my-childhood-is-ruined"
+ ],
+ "images": {
+  "steamboat": "posts/2026-12-07-mickey-gloves-oswald/img/steamboat.png",
+  "oswald": "posts/2026-12-07-mickey-gloves-oswald/img/oswald.svg",
+  "opry": "posts/2026-12-07-mickey-gloves-oswald/img/opry.jpg",
+  "catsaway": "posts/2026-12-07-mickey-gloves-oswald/img/catsaway.jpg",
+  "trolley": "posts/2026-12-07-mickey-gloves-oswald/img/trolley.jpg",
+  "sw3": "posts/2026-12-07-mickey-gloves-oswald/img/sw3.jpg",
+  "sw4": "posts/2026-12-07-mickey-gloves-oswald/img/sw4.jpg",
+  "uw29": "posts/2026-12-07-mickey-gloves-oswald/img/uw29.jpg",
+  "fd28": "posts/2026-12-07-mickey-gloves-oswald/img/fd28.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت ميكي ماوس دايماً لابس كفوف بيض؟ ليش؟",
+   "dur": 3,
+   "voice": "لاحَظِت ميكي ماوس دايماً لابِس كفوف بيض؟ ليش؟"
+  },
+  {
+   "say": "القصة تبدي سنة ألف وتسعمية وسبعة وعشرين، بأرنب مو بفار.",
+   "dur": 3,
+   "voice": "القِصّة تِبدي سَنة ألف وتِسعِمية وسَبعة وعِشرين، بأرنَب مو بفار."
+  },
+  {
+   "say": "والت ديزني رسم أرنب اسمه أوزوالد، وصار نجم.",
+   "dur": 3,
+   "voice": "والت ديزني رِسَم أرنَب اسمَه أوزوالد، وصار نَجِم."
+  },
+  {
+   "say": "وبداية ثمنية وعشرين، راح لنيويورك يجدد العقد.",
+   "dur": 3,
+   "voice": "وبِداية ثمَنية وعِشرين، راح لنيويورك يجَدِّد العَقِد."
+  },
+  {
+   "say": "بس الموزع طلب منه يقبل بفلوس أقل.",
+   "dur": 3,
+   "voice": "بَس المُوَزِّع طِلَب مِنَّه يِقبَل بفلوس أقَل."
+  },
+  {
+   "say": "وسحب أغلب رساميه، وطلع الأرنب ملك يونيفرسال.",
+   "dur": 3,
+   "voice": "وسِحَب أغلَب رَسّاميه، وطِلَع الأرنَب مُلك يونيفَرسال."
+  },
+  {
+   "say": "خسر نجمه وفريقه، ورجع بالقطار يدور على بطل جديد.",
+   "dur": 3,
+   "voice": "خِسَر نَجمَه وفَريقَه، ورِجَع بالقِطار يدَوِّر على بَطَل جِديد."
+  },
+  {
+   "say": "وويا صاحبه أب آيوركس، رسموا فار جديد: ميكي.",
+   "dur": 3,
+   "voice": "ووِيّا صاحبَه أب آيوَركس، رِسموا فار جِديد: ميكي."
+  },
+  {
+   "say": "بس شوف ميكي بأول فلم إله... بدون كفوف!",
+   "dur": 3,
+   "voice": "بَس شوف ميكي بأوَّل فِلِم إلَه... بدون كفوف!"
+  },
+  {
+   "say": "الأفلام أبيض وأسود، والإيد السودة تضيع على الجسم الأسود.",
+   "dur": 3,
+   "voice": "الأفلام أبيَض وأسوَد، والإيد السّودة تضيع على الجِسِم الأسوَد."
+  },
+  {
+   "say": "فبعدها بكم شهر لبسوه كفوف بيض، وصارت إيديه تبين.",
+   "dur": 3,
+   "voice": "فبَعدها بكَم شَهر لِبسوه كفوف بيض، وصارَت إيديه تبَيِّن."
+  },
+  {
+   "say": "ووالت قال: ما ردناه بإيدين فار، ردناه أقرب للإنسان.",
+   "dur": 3,
+   "voice": "ووالت قال: ما رِدناه بإيدين فار، رِدناه أقرَب للإنسان."
+  },
+  {
+   "say": "وأوزوالد؟ ضل غايب ثمنية وسبعين سنة.",
+   "dur": 3,
+   "voice": "وأوزوالد؟ ظَلّ غايِب ثمَنية وسَبعين سَنة."
+  },
+  {
+   "say": "لحد ما ديزني رجعته سنة ألفين وستة، بصفقة غريبة.",
+   "dur": 3,
+   "voice": "لحَدّ ما ديزني رَجّعَته سَنة ألفين وسِتّة، بصَفقة غَريبة."
+  },
+  {
+   "say": "بدّلته بمذيع رياضي، اسمه آل مايكلز!",
+   "dur": 3,
+   "voice": "بَدّلَته بمُذيع رِياضي، اسمَه آل مايكِلز!"
+  },
+  {
+   "say": "يعني خسارة أرنب، صنعت أشهر فار بالعالم.",
+   "dur": 3,
+   "voice": "يَعني خَسارة أرنَب، صِنعَت أشهَر فار بالعالَم."
+  },
+  {
+   "say": "تحب ميكي لو أوزوالد؟",
+   "dur": 3,
+   "voice": "تحِب ميكي لو أوزوالد؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "لاحظت ميكي ماوس دايماً لابس كفوف بيض؟ القصة تبدي بأرنب ✦\n\nسنة 1927 رسم والت ديزني ويا Ub Iwerks أرنب اسمه أوزوالد (Oswald the Lucky Rabbit) لأفلام يونيفرسال، وصار أول نجم كبير للاستوديو. ببداية 1928 راح والت لنيويورك يجدد العقد ويا الموزّع Charles Mintz، بس مينتز طلب منه يقبل بفلوس أقل، وكان ساحب أغلب رسامينه، وطلعت الشخصية ملك يونيفرسال مو ملك ديزني.\n\nرجع والت بالقطار يدور على بطل جديد يملكه هو، وويا آيوركس طلعوا ميكي. بفلم Steamboat Willie (نوفمبر 1928) ميكي كان بدون كفوف، وإيديه السودة تضيع على جسمه الأسود بأفلام الأبيض والأسود. بـ1929 لبس الكفوف البيض بفلم The Opry House وبعدها صارت جزء منه. ووالت قال: «ما ردناه بإيدين فار، لأن لازم يكون أقرب للإنسان».\n\nوالتويست: بفبراير 2006 رجّعت ديزني أوزوالد بعد 78 سنة، بصفقة سمحت بيها للمذيع الرياضي Al Michaels ينتقل لقناة NBC مقابل حقوق الأرنب.\n\nالدرس: أحياناً الخسارة هي اللي تولّد فكرتك الأشهر.\n\nتحب ميكي لو أوزوالد؟ 🐭 لو 🐰\n\n@disney · الصور: ملصقات ولقطات من أفلام 1927–1929 (Trolley Troubles، Steamboat Willie، The Opry House، When the Cat's Away) وإعلانات Universal و The Film Daily، كلها ملكية عامة عبر Wikimedia Commons\nالمصادر: D23 · Walt Disney Family Museum · The Walt Disney Company · ESPN · Wikipedia\n\n#كريتيفيا #تصميم_شخصيات #رسوم_متحركة #ديزني #ميكي_ماوس #MickeyMouse #Disney #CharacterDesign #Animation"
+}

@@ -1,0 +1,15 @@
+[
+ {"name": "steamboat", "wiki": "Steamboat_Willie"},
+ {"name": "oswald", "wiki": "Oswald_the_Lucky_Rabbit"},
+ {"name": "opry", "wiki": "The_Opry_House"},
+ {"name": "catsaway", "wiki": "When_the_Cat's_Away_(1929_film)"},
+ {"name": "walt", "wiki": "Walt_Disney"},
+ {"name": "iwerks", "wiki": "Ub_Iwerks"},
+ {"name": "michaels", "wiki": "Al_Michaels"},
+ {"name": "trolley", "wiki": "Trolley_Troubles"},
+ {"name": "sw", "search": "Steamboat Willie Mickey", "site": "commons.wikimedia.org", "n": 6},
+ {"name": "osw", "search": "Oswald the Lucky Rabbit", "site": "commons.wikimedia.org", "n": 6},
+ {"name": "mk29", "search": "Mickey Mouse 1929 gloves", "site": "commons.wikimedia.org", "n": 6},
+ {"name": "wd", "search": "Walt Disney 1920s studio animators", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "train", "search": "Santa Fe Chief train 1920s", "site": "commons.wikimedia.org", "n": 3}
+]

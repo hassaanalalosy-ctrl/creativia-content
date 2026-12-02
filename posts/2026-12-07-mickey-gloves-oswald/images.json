@@ -1,15 +1,13 @@
 [
- {"name": "steamboat", "wiki": "Steamboat_Willie"},
- {"name": "oswald", "wiki": "Oswald_the_Lucky_Rabbit"},
- {"name": "opry", "wiki": "The_Opry_House"},
- {"name": "catsaway", "wiki": "When_the_Cat's_Away_(1929_film)"},
- {"name": "walt", "wiki": "Walt_Disney"},
- {"name": "iwerks", "wiki": "Ub_Iwerks"},
- {"name": "michaels", "wiki": "Al_Michaels"},
- {"name": "trolley", "wiki": "Trolley_Troubles"},
- {"name": "sw", "search": "Steamboat Willie Mickey", "site": "commons.wikimedia.org", "n": 6},
- {"name": "osw", "search": "Oswald the Lucky Rabbit", "site": "commons.wikimedia.org", "n": 6},
- {"name": "mk29", "search": "Mickey Mouse 1929 gloves", "site": "commons.wikimedia.org", "n": 6},
- {"name": "wd", "search": "Walt Disney 1920s studio animators", "site": "commons.wikimedia.org", "n": 4},
- {"name": "train", "search": "Santa Fe Chief train 1920s", "site": "commons.wikimedia.org", "n": 3}
+ {"name": "steamboat", "file": "File:Steamboat_Willie_1928_Poster.png", "site": "commons.wikimedia.org"},
+ {"name": "oswald", "file": "File:Oswald_pointing_at_himself_-_Color.svg", "site": "commons.wikimedia.org"},
+ {"name": "opry", "file": "File:5_-_The_Opry_House.jpg", "site": "commons.wikimedia.org"},
+ {"name": "catsaway", "file": "File:6_-_When_The_Cat's_Away.jpg", "site": "commons.wikimedia.org"},
+ {"name": "trolley", "file": "File:Trolley_Troubles_official_poster.jpg", "site": "commons.wikimedia.org"},
+ {"name": "sw3", "file": "File:Mickey_Mouse_-_Steamboat_Willie_(1928).jpg", "site": "commons.wikimedia.org"},
+ {"name": "sw4", "file": "File:Mickey_and_Minnie_Mouse_Steamboat_Willie.jpg", "site": "commons.wikimedia.org"},
+ {"name": "osw28", "file": "File:Oswald_the_Lucky_Rabbit_(1928).svg", "site": "commons.wikimedia.org"},
+ {"name": "uw29", "file": "File:Oswald_the_Lucky_Rabbit_(Universal_Weekly,_December_1929).jpg", "site": "commons.wikimedia.org"},
+ {"name": "fd28", "file": "File:The_Film_Daily_(1928)_featuring_Oswald_the_Lucky_Rabbit_(cropped).jpg", "site": "commons.wikimedia.org"},
+ {"name": "swtitle", "file": "File:Steamboat_Willie_(1928)_Intertitle.jpg", "site": "commons.wikimedia.org"}
 ]

@@ -7,6 +7,8 @@ const fade = (node, t, d) => tl.fromTo(node, { opacity: 0 }, { opacity: 1, durat
 const fadeOut = (node, t, d) => tl.to(node, { opacity: 0, duration: d || 0.3, ease: 'power2.in' }, t);
 const tag = (text, x, y, t, parent, o) => { o = o || {}; const n = el('div', 'tagx', esc(text), 'left:' + x + 'px;top:' + y + 'px;' + (o.css || ''), parent || TX); if (o.ltr) n.setAttribute('dir', 'ltr'); fade(n, t, 0.25); if (o.out != null) fadeOut(n, o.out, 0.2); return n; };
 const sayN = (k, a, b, o) => { const d = say(k, a, b, o); d.style.whiteSpace = 'nowrap'; return d; };
+// every beat's text leaves with a short fade before the cut (frame-diff check: plates vanishing in one frame read as a jump)
+const tg = (k, a, b) => { const g = textGroup(k, a, b); if (k < 16) tl.to(g, { opacity: 0, duration: 0.25, ease: 'power2.in' }, T1(k) - 0.32); return g; };
 const PAPER = '#F2EEE3';
 // a picture on a paper card (for drawings with a transparent background)
 const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, fit: 'contain', css: 'background:' + PAPER + ';padding:0' });
@@ -14,7 +16,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 0 · HOOK — the white gloves (When the Cat's Away title card, 1929) =================
 {
   const k = 0, sv = svgLayer(group(0, T1(k)));
-  textGroup(k, 0.0);
+  tg(k, 0.0);
   const f = full('catsaway', 0, T1(k) + 0.3, { x: 0.2, y: 0.66, z: 1.7, cx: 180, cy: 330, shade: 0.35, free: true });
   camTo(f, 0, { z: 1.8 }, W(k, 7).s - 0.3, 'none');
   scribble(sv, 113, 390, 46, 42, W(k, 5).s - 0.1, { width: 3.5 });
@@ -29,7 +31,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 1 · 1927 — the story starts with a RABBIT, not a mouse =================
 {
   const k = 1, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   ghost('1927', -10, 170, 150, T0(k), T1(k) - 0.3, g);
   const yr = word('1927', 0, 226, 76, W(k, 2).s - 0.05, { ltr: true, css: 'left:0;right:0;text-align:center' });
   count(yr, 1900, 1927, W(k, 2).s - 0.05, 1.3, v => String(Math.round(v)));
@@ -46,7 +48,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 2 · Walt Disney drew a rabbit called Oswald — and he became a star (Trolley Troubles poster, 1927) =================
 {
   const k = 2, g = group(T0(k) - 0.15, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   const p = pic('trolley', 116, 216, 128, g);   // portrait poster, own ratio
   enter(p, T0(k) - 0.1, { x: 120, opacity: 0, rotationY: -25 }, 0.7); cue(T0(k), 'whoosh', 0.35); sweep(p, W(k, 5).s);
   tl.to(p, { scale: 1.05, duration: SC[k].dur, ease: 'none' }, T0(k) + 0.6);
@@ -62,7 +64,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 3 · Early 1928: to New York to renew the contract =================
 {
   const k = 3, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   const cal = el('div', 'cal', '<div class="h">فبراير</div><div class="d" dir="ltr">1928</div><div class="y">نيويورك</div>', 'left:150px;top:194px;width:170px;height:200px', g);
   cal.querySelector('.d').style.fontSize = '54px';
   enter(cal, T0(k) + 0.05, { rotationX: -95, z: -200, opacity: 0, transformOrigin: '50% 0%' }, 1.0, 'back.out(1.3)'); cue(T0(k) + 0.3, 'impact', 0.4);
@@ -78,7 +80,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 4 · The distributor wanted him to take LESS money =================
 {
   const k = 4, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   // three coin stacks that shrink, right → left
   const stacks = [];
   [[214, 6], [164, 5], [114, 4]].forEach(([x, n], j) => {
@@ -96,7 +98,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 5 · He took most of his animators, and the rabbit belonged to Universal =================
 {
   const k = 5, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   // a row of drawn animators (simple figures) walk off to the left; one stays
   const figs = [];
   for (let i = 0; i < 6; i++) {
@@ -118,7 +120,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 6 · He lost his star and his team, and took the train home looking for a new hero =================
 {
   const k = 6, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   path(sv, 'M0 344 H360', T0(k), 0.5, { width: 2 });
   path(sv, 'M0 352 H360', T0(k) + 0.1, 0.5, { width: 1.2, dash: '6 8' });
   // a 1920s locomotive (drawn) crosses right → left
@@ -134,7 +136,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 7 · With his partner Ub Iwerks they drew a new mouse: MICKEY (Steamboat Willie, 1928) =================
 {
   const k = 7;
-  textGroup(k);
+  tg(k);
   const f = full('sw4', T0(k) - 0.25, T1(k) + 0.3, { x: 0.32, y: 0.5, z: 1.0, cx: 180, cy: 310, shade: 0.45 });
   iris(f, T0(k) - 0.25, 180, 300, 0.7);
   camTo(f, T0(k) + 0.4, { x: 0.3, z: 1.12 }, SC[k].dur - 0.4, 'sine.inOut');
@@ -147,7 +149,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 8 · But look at Mickey in his first film… NO GLOVES (zoom into the bare black hand on the wheel) =================
 {
   const k = 8, sv = svgLayer(group(T0(k), T1(k)));
-  textGroup(k);
+  tg(k);
   const f = full('sw3', T0(k) - 0.2, T1(k) + 0.3, { x: 0.5, y: 0.5, z: 1.0, cx: 180, cy: 300, shade: 0.4 });
   clipIn(f, T0(k) - 0.2, [40, 200, 280, 240, 16], 0.7);
   camTo(f, W(k, 1).s, { x: 0.33, y: 0.55, z: 1.3, cx: 110, cy: 300 }, 1.2, 'expo.inOut'); cue(W(k, 1).s + 0.1, 'whoosh', 0.35);
@@ -174,13 +176,13 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
   scribble(sv, 180, 334, 34, 32, W(10, 7).s - 0.1, { width: 3 }); cue(W(10, 7).s, 'shimmer', 0.3);
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(10) - 0.15);
 }
-{ const k = 9; textGroup(k); say(k, 0, 2, { y: 128, size: 26, hero: { 1: 30, 2: 30 } }); say(k, 3, 8, { y: 432, size: 24, hero: { 5: 32 } }); }
-{ const k = 10; textGroup(k); say(k, 0, 5, { y: 124, size: 21, hero: { 4: 27, 5: 27 } }); tag('The Opry House · 1929', 0, 424, W(k, 6).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%)' }); say(k, 6, 8, { y: 460, size: 26, hero: { 8: 32 } }); whip(T1(k) - 0.1); }
+{ const k = 9; tg(k); say(k, 0, 2, { y: 128, size: 26, hero: { 1: 30, 2: 30 } }); say(k, 3, 8, { y: 432, size: 24, hero: { 5: 32 } }); }
+{ const k = 10; tg(k); say(k, 0, 5, { y: 124, size: 21, hero: { 4: 27, 5: 27 } }); tag('The Opry House · 1929', 0, 424, W(k, 6).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%)' }); say(k, 6, 8, { y: 460, size: 26, hero: { 8: 32 } }); whip(T1(k) - 0.1); }
 
 // ================= 11 · Walt: "We didn't want him to have mouse hands — we wanted him more human" =================
 {
   const k = 11, g = group(T0(k) - 0.1, T1(k) + 0.1);
-  textGroup(k);
+  tg(k);
   say(k, 0, 1, { y: 132, size: 26, hero: { 0: 32 } });
   const q = el('div', 'card holder tw', '<div class="twh"><i class="av"></i><div><b>والت ديزني</b><span>عن ميكي ماوس</span></div></div><div class="twf" dir="ltr">Encyclopedia of Walt Disney\'s Animated Characters</div>', 'left:30px;top:200px;width:300px;height:240px', g);
   enter(q, T0(k) + 0.1, { y: 30, scale: 0.92, opacity: 0 }, 0.5);
@@ -192,7 +194,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 12 · And Oswald? Gone for 78 years (Universal's Oswald, 1929) =================
 {
   const k = 12;
-  textGroup(k);
+  tg(k);
   const f = full('uw29', T0(k) - 0.25, T1(k) + 0.3, { x: 0.3, y: 0.86, z: 1.0, cx: 180, cy: 300, shade: 0.82 });
   clipIn(f, T0(k) - 0.25, [104, 186, 152, 202, 12], 0.7);
   camTo(f, T0(k) + 0.4, { z: 1.12 }, SC[k].dur - 0.4, 'none');
@@ -206,7 +208,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 13 · Until Disney brought him back in 2006, with a strange deal =================
 {
   const k = 13, g = group(T0(k) - 0.1, T1(k) + 0.1);
-  textGroup(k);
+  tg(k);
   const cal = el('div', 'cal', '<div class="h">فبراير</div><div class="d" dir="ltr">2006</div><div class="y">ديزني ↔ NBC</div>', 'left:95px;top:184px;width:170px;height:200px', g);
   cal.querySelector('.d').style.fontSize = '54px';
   enter(cal, T0(k) + 0.05, { rotationX: -95, z: -200, opacity: 0, transformOrigin: '50% 0%' }, 1.0, 'back.out(1.3)'); cue(T0(k) + 0.3, 'impact', 0.4);
@@ -219,7 +221,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 14 · Traded for a sportscaster: Al Michaels! (a microphone and the rabbit swap places) =================
 {
   const k = 14, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   const mic = el('div', 'card', '<svg width="96" height="150" viewBox="0 0 96 150"><g fill="none" stroke="#9BFFC2" stroke-width="4" stroke-linecap="round"><rect x="28" y="6" width="40" height="70" rx="20"/><path d="M14 56 C 14 100, 82 100, 82 56 M48 96 V128 M26 132 H70"/><path d="M36 26 H60 M36 40 H60 M36 54 H60" stroke-width="2.4"/></g></svg>', 'left:226px;top:214px;width:96px;height:150px', g);
   enter(mic, T0(k) + 0.05, { y: 30, opacity: 0, rotation: 10 }, 0.6, 'back.out(1.6)');
   const rab = paperPic('oswald', 40, 214, 110, 140, g);
@@ -238,7 +240,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 15 · THE LESSON — losing a rabbit made the most famous mouse in the world =================
 {
   const k = 15, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   const a = paperPic('oswald', 208, 214, 100, 128, g);
   enter(a, T0(k) + 0.05, { x: 60, opacity: 0, rotationY: -20 }, 0.6);
   tl.to(a, { opacity: 0.45, filter: 'grayscale(1)', duration: 0.5 }, W(k, 3).s - 0.1);
@@ -253,7 +255,7 @@ const paperPic = (name, x, y, w, h, parent) => pic(name, x, y, w, parent, { h, f
 // ================= 16 · YOUR CALL — Mickey or Oswald? =================
 {
   const k = 16, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
-  textGroup(k);
+  tg(k);
   const m = pic('sw4', 196, 222, 128, g, { h: 128, fit: 'cover', pos: '22% 50%' });
   enter(m, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
   const o = paperPic('oswald', 36, 222, 128, 128, g);

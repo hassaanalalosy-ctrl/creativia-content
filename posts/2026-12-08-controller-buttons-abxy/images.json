@@ -1,0 +1,11 @@
+[
+ {"name": "nes", "search": "NES controller Evan-Amos", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "sfc", "search": "Super Famicom controller", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "snesus", "search": "SNES controller North America purple Evan-Amos", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "sfclogo", "search": "Super Famicom logo", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "gc", "search": "GameCube controller Evan-Amos", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "xbox", "search": "Xbox controller S Evan-Amos", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "xone", "search": "Xbox One controller", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "switch", "search": "Nintendo Switch Pro Controller", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "megadrive", "search": "Sega Genesis 6 button controller Evan-Amos", "site": "commons.wikimedia.org", "n": 3}
+]

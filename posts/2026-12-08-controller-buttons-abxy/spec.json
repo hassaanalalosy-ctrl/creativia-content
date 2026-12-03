@@ -14,34 +14,104 @@
     "https://www.easysmx.com/blogs/news/why-abxy-buttons-confuse-multi-platform-gamers"
   ],
   "slides": [
-    {"type": "coverImage", "badge": "تفاصيل مخفية", "image": "posts/2026-12-08-controller-buttons-abxy/img/cover-sfc.jpg",
-     "title": "ليش الأزرار X و Y مو C و D؟",
-     "credit": "يد سوبر فاميكوم (1990) · تصوير: Evan-Amos",
-     "chips": [{"icon": "star", "label": "ألعاب"}, {"icon": "box", "label": "تصميم منتجات"}], "kreti": false},
-    {"type": "inner", "image": "posts/2026-12-08-controller-buttons-abxy/img/nes-1.jpg", "fit": "contain",
-     "title": "البداية: حرفين بس",
-     "body": "يد نينتندو بالثمانينات بيها زرين: B يسار و A يمين. وهالترتيب بقى بأغلب أجهزة نينتندو لليوم.",
-     "credit": "يد NES من نينتندو · تصوير: Evan-Amos", "chip": {"icon": "clock", "label": "1983"}, "kreti": false},
-    {"type": "inner", "image": "posts/2026-12-08-controller-buttons-abxy/img/sfc-3.png", "fit": "contain",
-     "title": "ليش X و Y بالذات؟",
-     "body": "سوبر فاميكوم زادت زرين. حسب لانس بار من نينتندو، الحرفين من برامج التصميم CAD: X أفقي و Y عمودي.",
-     "credit": "يد سوبر فاميكوم · تصوير: Evan-Amos", "chip": {"icon": "pen", "label": "1990"}, "kreti": false},
-    {"type": "inner", "image": "posts/2026-12-08-controller-buttons-abxy/img/sfc-2.jpg", "fit": "contain",
-     "title": "بأمريكا شالوا الألوان",
-     "body": "النسخة الأمريكية صارت بنفسجي، و X و Y مقعّرة حتى تفرّقها باللمس بدون ما تباوع على اليد.",
-     "credit": "يد Super NES، تصميم: Lance Barr · تصوير: Evan-Amos", "chip": {"icon": "brush", "label": "اللمس"}, "kreti": false},
-    {"type": "inner", "image": "posts/2026-12-08-controller-buttons-abxy/img/gc-1.jpg", "fit": "contain",
-     "title": "زر A الأخضر الكبير",
-     "body": "بيد الغيمكيوب (2001) خلّى شيغيرو مياموتو زر A أكبر زر وبالنص، حتى تعرف بدون شرح إنه الزر الأساسي.",
-     "credit": "غيمكيوب من نينتندو · تصوير: Evan-Amos", "chip": {"icon": "star", "label": "2001"}, "kreti": false},
-    {"type": "inner", "image": "posts/2026-12-08-controller-buttons-abxy/img/xb-2.jpg", "fit": "contain",
-     "title": "إكس بوكس قلب المكان",
-     "body": "نفس الحروف، بس A تحت و B يمين. بنينتندو A يمين و B تحت. لهذا تنضغط الزر الغلط من تبدّل الجهاز!",
-     "credit": "يد Xbox 360 من مايكروسوفت · تصوير: Evan-Amos", "chip": {"icon": "spark", "label": "المقلب"}, "kreti": true, "pose": "think"},
-    {"type": "text", "tag": "الخلاصة", "tagIcon": "spark", "title": "A B X Y بثلاث نقاط",
-     "points": ["A و B: الأساس من أيام NES", "X و Y: من برامج الـ CAD، مو C و D", "إكس بوكس: A تحت · نينتندو: A يمين"],
-     "note": "احفظها!"},
-    {"type": "end"}
+    {
+      "type": "coverImage",
+      "badge": "تفاصيل مخفية",
+      "image": "posts/2026-12-08-controller-buttons-abxy/img/cover-sfc.jpg",
+      "title": "ليش الأزرار X و Y مو C و D؟",
+      "credit": "يد سوبر فاميكوم (1990) · تصوير: Evan-Amos",
+      "chips": [
+        {
+          "icon": "star",
+          "label": "ألعاب"
+        },
+        {
+          "icon": "box",
+          "label": "تصميم منتجات"
+        }
+      ],
+      "kreti": false
+    },
+    {
+      "type": "inner",
+      "image": "posts/2026-12-08-controller-buttons-abxy/img/nes-1.jpg",
+      "fit": "contain",
+      "title": "البداية: حرفين بس",
+      "body": "يد نينتندو بالثمانينات بيها زرين: B يسار و A يمين. وهالترتيب بقى بأغلب أجهزة نينتندو لليوم.",
+      "credit": "يد NES من نينتندو · تصوير: Evan-Amos",
+      "chip": {
+        "icon": "clock",
+        "label": "الثمانينات"
+      },
+      "kreti": false
+    },
+    {
+      "type": "inner",
+      "image": "posts/2026-12-08-controller-buttons-abxy/img/sfc-3.png",
+      "fit": "contain",
+      "title": "ليش X و Y بالذات؟",
+      "body": "سوبر فاميكوم زادت زرين. حسب لانس بار من نينتندو، الحرفين مأخوذين من برامج CAD للتصميم، وبيها X أفقي و Y عمودي.",
+      "credit": "يد سوبر فاميكوم · تصوير: Evan-Amos",
+      "chip": {
+        "icon": "pen",
+        "label": "1990"
+      },
+      "kreti": false
+    },
+    {
+      "type": "inner",
+      "image": "posts/2026-12-08-controller-buttons-abxy/img/sfc-2.jpg",
+      "fit": "contain",
+      "title": "بأمريكا شالوا الألوان",
+      "body": "النسخة الأمريكية صارت بنفسجي، و X و Y مقعّرة حتى تفرّقها باللمس بدون ما تباوع على اليد.",
+      "credit": "Super NES · تصميم: Lance Barr",
+      "chip": {
+        "icon": "brush",
+        "label": "اللمس"
+      },
+      "kreti": false
+    },
+    {
+      "type": "inner",
+      "image": "posts/2026-12-08-controller-buttons-abxy/img/gc-1.jpg",
+      "fit": "contain",
+      "title": "زر A الأخضر الكبير",
+      "body": "بيد الغيمكيوب (2001) خلّى شيغيرو مياموتو زر A أكبر زر وبالنص، حتى تعرف بدون شرح إنه الزر الأساسي.",
+      "credit": "غيمكيوب من نينتندو · تصوير: Evan-Amos",
+      "chip": {
+        "icon": "star",
+        "label": "2001"
+      },
+      "kreti": false
+    },
+    {
+      "type": "inner",
+      "image": "posts/2026-12-08-controller-buttons-abxy/img/xb-2.jpg",
+      "fit": "contain",
+      "title": "إكس بوكس قلب المكان",
+      "body": "نفس الحروف، بس A تحت و B يمين. بنينتندو A يمين و B تحت. لهذا تنضغط الزر الغلط من تبدّل الجهاز!",
+      "credit": "يد Xbox 360 · تصوير: Evan-Amos",
+      "chip": {
+        "icon": "spark",
+        "label": "المقلب"
+      },
+      "kreti": false
+    },
+    {
+      "type": "text",
+      "tag": "الخلاصة",
+      "tagIcon": "spark",
+      "title": "A B X Y بثلاث نقاط",
+      "points": [
+        "A و B: الأساس من أيام NES",
+        "X و Y: من برامج الـ CAD، مو C و D",
+        "إكس بوكس: A تحت · نينتندو: A يمين"
+      ],
+      "note": "احفظها!"
+    },
+    {
+      "type": "end"
+    }
   ],
   "caption": "ليش أزرار اليد A B X Y مو A B C D؟ ✦\n\nبعد قصة أزرار البلايستيشن، هاي قصة الحروف. يد NES من نينتندو بدأت بزرين B و A، ولما سوبر فاميكوم (1990) زادت زرين، اختاروا X و Y. حسب لانس بار من نينتندو أمريكا، الحرفين مأخوذين من برامج التصميم CAD: محور X ومحور Y.\n\nبأمريكا الأزرار صارت بنفسجي، و X و Y مقعّرة حتى تعرفها باللمس. وبالغيمكيوب (2001) مياموتو كبّر زر A الأخضر وحطّه بالنص.\n\nوإكس بوكس أخذت نفس الحروف بس بدّلت المكان: A تحت و B يمين، عكس نينتندو. ومن هنا تجي لخبطة اللي يلعب على جهازين 😅\n\nأي ترتيب تحبه: إكس بوكس لو نينتندو؟\n\nتصوير: Evan-Amos (Wikimedia Commons)\nتصميم يد Super NES: Lance Barr (Nintendo of America)\n\n#كريتيفيا #ألعاب #تصميم_منتجات #تصميم #نينتندو #GameDesign #Nintendo #Xbox #ProductDesign"
 }

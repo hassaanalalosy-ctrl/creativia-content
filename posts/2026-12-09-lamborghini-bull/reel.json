@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-09-lamborghini-bull",
+ "topic": "Why Lamborghini's logo is a bull: Ferruccio Lamborghini (b. 28 Apr 1916, Taurus) built tractors from surplus military machines (Lamborghini Trattori 1948), bought a Ferrari 250 GT with a weak clutch, complained to Enzo Ferrari who dismissed him ('keep dealing with tractors'), fixed it with a tractor-part clutch, founded Automobili Lamborghini in 1963 (350 GTV shown Nov 1963); charging bull for his zodiac sign and love of bullfighting; models named from the bull world (Miura after breeder Don Eduardo Miura, Murcielago, Aventador)",
+ "category": "هوية بصرية · سيارات",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شعار",
+ "music": "assets/music/viacheslavstarostin-upbeat-upbeat-music-627648.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.2,
+ "sources": [
+  "https://www.history.com/this-day-in-history/april-28/ferruccio-lamborghini-born",
+  "https://www.goodwood.com/grr/road/news/18-things-you-didnt-know-about-ferruccio-lamborghini/",
+  "https://www.motorvalley.it/en/story/ferruccio-lamborghini-a-dream-challenge/",
+  "https://jalopnik.com/1759745487"
+ ],
+ "images": {
+  "aventador2": "posts/2026-12-09-lamborghini-bull/img/aventador-2.jpg",
+  "f2502": "posts/2026-12-09-lamborghini-bull/img/f250-2.jpg",
+  "ferruccio1": "posts/2026-12-09-lamborghini-bull/img/ferruccio-1.jpg",
+  "gtv1": "posts/2026-12-09-lamborghini-bull/img/gtv-1.jpg",
+  "gtv2": "posts/2026-12-09-lamborghini-bull/img/gtv-2.jpg",
+  "miura1": "posts/2026-12-09-lamborghini-bull/img/miura-1.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "ليش شعار لامبورغيني ثور؟ القصة تبدي بجرار زراعي.",
+   "dur": 3,
+   "voice": "ليش شِعار لامبورغيني ثَور؟ القِصّة تِبدي بجَرّار زِراعي."
+  },
+  {
+   "say": "فيروتشيو لامبورغيني، بعد الحرب، صار يصنع جرارات من مكائن الجيش القديمة.",
+   "dur": 3,
+   "voice": "فيروتشيو لامبورغيني، بَعد الحَرب، صار يِصنَع جَرّارات مِن مَكائن الجَيش القَديمة."
+  },
+  {
+   "say": "وصار غني، واشترى سيارة فيراري.",
+   "dur": 3,
+   "voice": "وصار غَني، واشتَرى سَيّارة فيراري."
+  },
+  {
+   "say": "بس الكلج مالها ضعيف، ويخرب كل شوية.",
+   "dur": 3,
+   "voice": "بَس الكلَج مالها ضَعيف، ويِخرَب كُل شوَية."
+  },
+  {
+   "say": "فراح لإنزو فيراري بنفسه يشتكي.",
+   "dur": 3,
+   "voice": "فراح لإنزو فيراري بنَفسَه يِشتِكي."
+  },
+  {
+   "say": "وإنزو جاوبه: سياراتي ما بيها شي، المشكلة بيك!",
+   "dur": 3,
+   "voice": "وإنزو جاوَبَه: سَيّاراتي ما بيها شي، المُشكِلة بيك!"
+  },
+  {
+   "say": "وكمل: إنت روح اشتغل بالجرارات، وخلي السيارات الرياضية إلي.",
+   "dur": 3,
+   "voice": "وكَمَّل: إنتَ روح اشتِغِل بالجَرّارات، وخَلّي السَّيّارات الرِّياضية إلي."
+  },
+  {
+   "say": "فبدل الكلج بقطعة من جراراته، واشتغلت عدل!",
+   "dur": 3,
+   "voice": "فبَدَّل الكلَج بقِطعة مِن جَرّاراته، واشتِغلَت عِدِل!"
+  },
+  {
+   "say": "وقرر يسوي سيارة رياضية أحسن من فيراري.",
+   "dur": 3,
+   "voice": "وقَرَّر يسَوّي سَيّارة رِياضية أحسَن مِن فيراري."
+  },
+  {
+   "say": "سنة ألف وتسعمية وثلاثة وستين أسس شركته، وأول سيارة طلعت بنفس السنة.",
+   "dur": 3,
+   "voice": "سَنة ألف وتِسعِمية وثلاثة وسِتّين أسَّس شَرِكته، وأوَّل سَيّارة طِلعَت بنَفس السَّنة."
+  },
+  {
+   "say": "والشعار؟ فيروتشيو مواليد برج الثور.",
+   "dur": 3,
+   "voice": "والشِّعار؟ فيروتشيو مَواليد بُرج الثَّور."
+  },
+  {
+   "say": "ويحب مصارعة الثيران، فاختار ثور هاجم، رمز القوة.",
+   "dur": 3,
+   "voice": "ويحِب مُصارَعة الثّيران، فاختار ثَور هاجِم، رَمز القوّة."
+  },
+  {
+   "say": "حتى أسماء سياراته جت من عالم الثيران: ميورا، مورسيلاغو، أفنتادور.",
+   "dur": 3,
+   "voice": "حَتّى أسماء سَيّاراته جَت مِن عالَم الثّيران: ميورا، مورسيلاغو، أفِنتادور."
+  },
+  {
+   "say": "يعني حصان فيراري، صار عنده خصم: ثور.",
+   "dur": 3,
+   "voice": "يَعني حِصان فيراري، صار عِندَه خَصم: ثَور."
+  },
+  {
+   "say": "وكلمة وحدة مستفزة، صنعت أشهر منافس لفيراري.",
+   "dur": 3,
+   "voice": "وكِلمة وَحدة مُستَفِزّة، صِنعَت أشهَر مُنافِس لفيراري."
+  },
+  {
+   "say": "إنت فريق الحصان لو فريق الثور؟",
+   "dur": 3,
+   "voice": "إنتَ فَريق الحِصان لو فَريق الثَّور؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "ليش شعار لامبورغيني ثور؟ القصة تبدي بجرار زراعي وكلمة من إنزو فيراري ✦\n\nبعد الحرب العالمية الثانية، Ferruccio Lamborghini (مواليد 28 أبريل 1916) صار يصنع جرارات من مكائن الجيش الفائضة، وسنة 1948 أسس Lamborghini Trattori وصار غني. اشترى Ferrari 250 GT، بس الكلج مالها ضعيف ويخرب. راح لإنزو فيراري يشتكي، وإنزو ما اهتم، وحسب الرواية المشهورة قاله: «سياراتي تشتغل تمام، المشكلة بيك… خليك بالجرارات وخلّي السيارات الرياضية إلي».\n\nفيروتشيو بدّل الكلج بقطعة من جراراته، وقرر يسوي سيارة أحسن. سنة 1963 أسس Automobili Lamborghini بسانت أغاتا بولونيزي، وبنفس السنة عرض أول سيارة: 350 GTV.\n\nوالشعار: فيروتشيو من برج الثور ويحب مصارعة الثيران، فاختار ثور هاجم رمز للقوة. وحتى أسماء السيارات جت من عالم الثيران: Miura (على اسم مربي الثيران Don Eduardo Miura)، Murciélago، Aventador.\n\nالدرس: أحياناً أقوى دافع لعلامة تجارية هو شخص استهان بيك.\n\nإنت فريق الحصان 🐎 لو فريق الثور 🐂؟\n\n@lamborghini · @ferrari\nالصور: Wikimedia Commons (أسماء المصورين والتراخيص بصفحات الصور)\nالمصادر: HISTORY · Goodwood · Motor Valley (Emilia-Romagna) · Jalopnik\n\n#كريتيفيا #هوية_بصرية #تصميم_شعارات #سيارات #لامبورغيني #Lamborghini #Ferrari #LogoDesign #Branding"
+}

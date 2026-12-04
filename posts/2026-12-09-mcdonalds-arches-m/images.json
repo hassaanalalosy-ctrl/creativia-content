@@ -1,9 +1,6 @@
 [
- {"name": "dsign", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Historic_Downey_McDonalds_Hamburgers_Sign.jpg/1280px-Historic_Downey_McDonalds_Hamburgers_Sign.jpg"},
- {"name": "downey", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/McDonalds_Restaurant%2C_Downey%2C_CA.jpg/1600px-McDonalds_Restaurant%2C_Downey%2C_CA.jpg"},
- {"name": "museum", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Historic_Downey_McDonalds_and_Museum.jpg/1600px-Historic_Downey_McDonalds_and_Museum.jpg"},
- {"name": "downey5", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/DowneyMcdonalds.jpg/1280px-DowneyMcdonalds.jpg"},
- {"name": "oldest", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/The_oldest_operating_McDonald%27s_restaurant_was_the_third_one_built%2C_opening_in_1953._It_is_located_at_10207_Lakewood_Blvd._at_Florence_Ave._in_Downey%2C_California.png/1600px-The_oldest_operating_McDonald%27s_restaurant_was_the_third_one_built%2C_opening_in_1953._It_is_located_at_10207_Lakewood_Blvd._at_Florence_Ave._in_Downey%2C_California.png"},
+ {"name": "dsign", "file": "File:Historic_Downey_McDonalds_Hamburgers_Sign.jpg", "site": "commons.wikimedia.org"},
+ {"name": "downey5", "file": "File:DowneyMcdonalds.jpg", "site": "commons.wikimedia.org"},
  {"name": "logo", "file": "File:McDonald's_Golden_Arches.svg", "site": "commons.wikimedia.org"},
  {"name": "oldlogo", "file": "File:McDonald's_old_logo_(1).svg", "site": "commons.wikimedia.org"},
  {"name": "logo68", "file": "File:McDonald's_(1968-2006).svg", "site": "commons.wikimedia.org"},

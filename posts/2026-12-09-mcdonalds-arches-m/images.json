@@ -1,7 +1,12 @@
 [
- {"name": "downey", "search": "Oldest McDonald's Downey", "site": "commons.wikimedia.org", "n": 5},
- {"name": "arches", "search": "McDonald's golden arches sign 1950s", "site": "commons.wikimedia.org", "n": 4},
- {"name": "logo", "search": "McDonald's Golden Arches logo svg", "site": "commons.wikimedia.org", "n": 4},
- {"name": "speedee", "search": "McDonald's Speedee sign Downey", "site": "commons.wikimedia.org", "n": 3},
- {"name": "sign", "search": "McDonald's sign arches", "site": "commons.wikimedia.org", "n": 4}
+ {"name": "dsign", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Historic_Downey_McDonalds_Hamburgers_Sign.jpg/1280px-Historic_Downey_McDonalds_Hamburgers_Sign.jpg"},
+ {"name": "downey", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/McDonalds_Restaurant%2C_Downey%2C_CA.jpg/1600px-McDonalds_Restaurant%2C_Downey%2C_CA.jpg"},
+ {"name": "museum", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Historic_Downey_McDonalds_and_Museum.jpg/1600px-Historic_Downey_McDonalds_and_Museum.jpg"},
+ {"name": "downey5", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/DowneyMcdonalds.jpg/1280px-DowneyMcdonalds.jpg"},
+ {"name": "oldest", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/The_oldest_operating_McDonald%27s_restaurant_was_the_third_one_built%2C_opening_in_1953._It_is_located_at_10207_Lakewood_Blvd._at_Florence_Ave._in_Downey%2C_California.png/1600px-The_oldest_operating_McDonald%27s_restaurant_was_the_third_one_built%2C_opening_in_1953._It_is_located_at_10207_Lakewood_Blvd._at_Florence_Ave._in_Downey%2C_California.png"},
+ {"name": "logo", "file": "File:McDonald's_Golden_Arches.svg", "site": "commons.wikimedia.org"},
+ {"name": "oldlogo", "file": "File:McDonald's_old_logo_(1).svg", "site": "commons.wikimedia.org"},
+ {"name": "logo68", "file": "File:McDonald's_(1968-2006).svg", "site": "commons.wikimedia.org"},
+ {"name": "sign24", "file": "File:McDonald's_Sign_2024.jpg", "site": "commons.wikimedia.org"},
+ {"name": "dsign22", "file": "File:Downey_McDonalds_Sign_2022.jpg", "site": "commons.wikimedia.org"}
 ]

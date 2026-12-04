@@ -2,16 +2,27 @@
   {
     "name": "dsign",
     "file": "dsign.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Historic_Downey_McDonalds_Hamburgers_Sign.jpg/1280px-Historic_Downey_McDonalds_Hamburgers_Sign.jpg",
-    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Historic_Downey_McDonalds_Hamburgers_Sign.jpg/1280px-Historic_Downey_McDonalds_Hamburgers_Sign.jpg",
-    "bytes": 422901
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Historic_Downey_McDonalds_Hamburgers_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Historic_Downey_McDonalds_Hamburgers_Sign.jpg",
+    "bytes": 2731055,
+    "meta": {
+      "Artist": "Northwalker",
+      "LicenseShortName": "CC0",
+      "ImageDescription": "McDonalds Hamburgers sign, at the Oldest McDonald's restaurant  — located in Downey, California.\nOriginal 1953 style sign, with neon lit \"Speedee\" logo,  in front of the oldest operating McDonald's in the world."
+    }
   },
   {
     "name": "downey5",
     "file": "downey5.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/DowneyMcdonalds.jpg/1280px-DowneyMcdonalds.jpg",
-    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/DowneyMcdonalds.jpg/1280px-DowneyMcdonalds.jpg",
-    "bytes": 185705
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/DowneyMcdonalds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:DowneyMcdonalds.jpg",
+    "bytes": 1296256,
+    "meta": {
+      "Artist": "Photo by Bryan Hong (Brybry26)",
+      "LicenseShortName": "CC BY-SA 2.5",
+      "DateTimeOriginal": "2007-03-20",
+      "ImageDescription": "The oldest operating McDonald's restaurant was the third one built, opening in 1953. It is located at 10207 Lakewood Blvd. at Florence Ave. in Downey, California."
+    }
   },
   {
     "name": "logo",

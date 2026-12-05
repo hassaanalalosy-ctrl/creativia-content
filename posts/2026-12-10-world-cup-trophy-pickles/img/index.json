@@ -1,130 +1,42 @@
 [
-  {
-    "name": "hall-1",
-    "file": "hall-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall_-_1000_piece_jigsaw_puzzle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Palace of Westminster from the dome on Methodist Central Hall - 1000 piece jigsaw puzzle.jpg",
-    "bytes": 7994661,
-    "meta": {
-      "Artist": "Colin",
-      "LicenseShortName": "CC BY-SA 4.0",
-      "DateTimeOriginal": "2022-02-24 14:54:55",
-      "ImageDescription": "A 1000 piece jigsaw puzzle. The photo is of the  Palace of Westminster (Houses of Parliament) from the dome on Methodist Central Hall, which is only open to the public once a year on Open House London weekend. The puzzle is 64 x 48 cm and purchased from puzzleYOU."
-    }
-  },
-  {
-    "name": "hall-2",
-    "file": "hall-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Palace of Westminster from the dome on Methodist Central Hall.jpg",
-    "bytes": 16466035,
-    "meta": {
-      "Artist": "Colin",
-      "LicenseShortName": "CC BY-SA 4.0",
-      "DateTimeOriginal": "2014-09-21 16:12:35",
-      "ImageDescription": "The Palace of Westminster (Houses of Parliament) from the dome on Methodist Central Hall, which is only open to the public once a year on Open House London weekend.\nPhotographer's notes: Each of the 12 frames (2 columns, 6 rows, landscape) was taken with a Sony A77II camera and Sony 16-50 f/2.8 lens"
-    }
-  },
-  {
-    "name": "hall-3",
-    "file": "hall-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Methodist_Central_Hall%2C_Londres%2C_Inglaterra%2C_2022-11-23%2C_DD_61-63_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Methodist Central Hall, Londres, Inglaterra, 2022-11-23, DD 61-63 HDR.jpg",
-    "bytes": 9879876,
-    "meta": {
-      "Artist": "Diego Delso",
-      "LicenseShortName": "CC BY-SA 4.0",
-      "DateTimeOriginal": "2022-11-23 19:07:35",
-      "ImageDescription": "Methodist Central Hall, London, England"
-    }
-  },
-  {
-    "name": "moore-1",
-    "file": "moore-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bobby_Moore_statue%2C_Wembley_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Bobby Moore statue, Wembley (17).jpg",
-    "bytes": 832068,
-    "meta": {
-      "Artist": "User:Ultra7, originally Jon Candy from Cardiff, Wales",
-      "LicenseShortName": "CC BY-SA 2.0",
-      "DateTimeOriginal": "2008-05-17 12:59",
-      "ImageDescription": "Bobby Moore statue at Wembley stadium, London, England"
-    }
-  },
-  {
-    "name": "moore-2",
-    "file": "moore-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/The_Bobby_Moore_statue_..._the_place_to_meet_at_Wembley_Stadium_-_geograph.org.uk_-_1873216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:The Bobby Moore statue ... the place to meet at Wembley Stadium - geograph.org.uk - 1873216.jpg",
-    "bytes": 850360,
-    "meta": {
-      "Artist": "Terry Robinson",
-      "LicenseShortName": "CC BY-SA 2.0",
-      "DateTimeOriginal": "2010-05-22",
-      "ImageDescription": "The Bobby Moore statue ... the place to meet at Wembley Stadium"
-    }
-  },
-  {
-    "name": "moore-3",
-    "file": "moore-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bobby_Moore_statue%2C_Wembley_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Bobby Moore statue, Wembley (9).jpg",
-    "bytes": 789379,
-    "meta": {
-      "Artist": "Ji-Ho Park from Oxford, United Kingdom",
-      "LicenseShortName": "CC BY-SA 2.0",
-      "DateTimeOriginal": "2009-07-26 11:34",
-      "ImageDescription": "Bobby Moore Sculpture @  is.gd/1NjpD [1]"
-    }
-  },
-  {
-    "name": "gazz-1",
-    "file": "gazz-1.webp",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Silvio_Gazzaniga.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Silvio Gazzaniga.webp",
-    "bytes": 25244,
-    "meta": {
-      "Artist": "Unknown authorUnknown author",
-      "LicenseShortName": "CC0",
-      "DateTimeOriginal": "1974-01-01",
-      "ImageDescription": "سیلویو گازانیگا"
-    }
-  },
-  {
-    "name": "gazz-2",
-    "file": "gazz-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Final_of_the_2011%E2%80%9312_Austrian_Cup_%28127%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:Final of the 2011–12 Austrian Cup (127).jpg",
-    "bytes": 867999,
-    "meta": {
-      "Artist": "Steindy (talk) 21:45, 22 May 2012 (UTC)",
-      "LicenseShortName": "CC BY-SA 3.0",
-      "DateTimeOriginal": "2012-05-20",
-      "ImageDescription": "Final of the 2011–12 Austrian Cup FC Red Bull Salzburg vs. SV Ried at 2012-05-20 in the Ernst-Happel-Stadion, Vienna 3:0 (2:0)."
-    }
-  },
-  {
-    "name": "bra70-1",
-    "file": "bra70-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/A_sele%C3%A7%C3%A3o_brasileira_de_futebol_na_copa_am%C3%A9rica_de_2007_-_uma_demanda_discursiva_inacabada%2C_Journal_of_Physical_Education_%286711%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:A seleção brasileira de futebol na copa américa de 2007 - uma demanda discursiva inacabada, Journal of Physical Education (6711).pdf",
-    "bytes": 95589,
-    "meta": {
-      "Artist": "Gustavo da Silva Freitas",
-      "LicenseShortName": "CC BY 4.0"
-    }
-  },
-  {
-    "name": "bra70-2",
-    "file": "bra70-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/A_copa_de_1970_e_o_selo_do_milesimo_gol_de_pele_1969%2C_Hist%C3%B3ria_no_Museu_da_Pessoa_%2851949%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "source": "https://commons.wikimedia.org/wiki/File:A copa de 1970 e o selo do milesimo gol de pele 1969, História no Museu da Pessoa (51949).pdf",
-    "bytes": 57114,
-    "meta": {
-      "Artist": "Jerdivan Nobrega de Araujo/Museu da Pessoa",
-      "LicenseShortName": "CC BY-SA 4.0",
-      "DateTimeOriginal": "2013-07-23",
-      "ImageDescription": "História de Jerdivan Nobrega de Araujo no Museu da Pessoa."
-    }
-  }
+ {
+  "name": "wcup",
+  "file": "wcup.jpg",
+  "credit": "FIFA World Cup Trophy, FIFA World Football Museum Zürich · Ank Kumar · CC BY-SA 4.0"
+ },
+ {
+  "name": "wcfull",
+  "file": "wcfull.jpg",
+  "credit": "FIFA World Cup Trophy, FIFA World Football Museum Zürich · Ank Kumar · CC BY-SA 4.0"
+ },
+ {
+  "name": "rimet",
+  "file": "rimet.jpg",
+  "credit": "Jules Rimet Trophy replica (Abel Lafleur), National Football Museum · Wikimedia Commons, public domain"
+ },
+ {
+  "name": "rimet2",
+  "file": "rimet2.jpg",
+  "credit": "Jules Rimet Trophy replica (Abel Lafleur), National Football Museum · Wikimedia Commons, public domain"
+ },
+ {
+  "name": "hall",
+  "file": "hall.jpg",
+  "credit": "Methodist Central Hall, London · Diego Delso · CC BY-SA 4.0"
+ },
+ {
+  "name": "moore",
+  "file": "moore.jpg",
+  "credit": "Bobby Moore statue, Wembley · Jon Candy · CC BY-SA 2.0"
+ },
+ {
+  "name": "gazz",
+  "file": "gazz.jpg",
+  "credit": "Silvio Gazzaniga with the trophy · Wikimedia Commons · CC0"
+ },
+ {
+  "name": "collar",
+  "file": "collar.jpg",
+  "credit": "Pickles the dog's collar and medal, National Football Museum · Hmickey · CC BY-SA 4.0"
+ }
 ]

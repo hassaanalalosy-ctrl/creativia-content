@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-10-world-cup-trophy-pickles",
+ "topic": "Why the World Cup trophy shows two athletes holding the Earth: the original Jules Rimet Trophy (Abel Lafleur, Nike goddess) was stolen in London on 20 March 1966 from a Stampex exhibition at Methodist Central Hall; ransom £15,000; found a week later (27 March) by Pickles the collie, owner David Corbett, wrapped in newspaper; England won in July 1966; Brazil won a 3rd title in 1970 and kept it for good; FIFA got 53 designs from 7 countries, Silvio Gazzaniga won; 18-carat gold, 36.8 cm, 6.175 kg, malachite base, first awarded 1974 (West Germany); winners get a gold-plated replica; the Jules Rimet was stolen again from the CBF in Rio on 19 Dec 1983 and never recovered",
+ "category": "تصميم منتجات · كرة قدم",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة تصميم",
+ "music": "assets/music/gr0za-upbeat-upbeat-music-627570.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.0,
+ "sources": [
+  "https://inside.fifa.com/news/pickles-and-the-stolen-world-cup-2771152",
+  "https://www.si.com/soccer/dog-saved-1966-world-cup-pickles-stolen-trophy",
+  "https://inside.fifa.com/news/april-1--wc-countdown-74-days-to-go-2934121",
+  "https://www.goal.com/en-gb/news/who-designed-fifa-world-cup-trophy/bltb9b0e4e397df14c6",
+  "https://www.history.co.uk/this-day-in-history/19-december/world-cup-is-stolen"
+ ],
+ "images": {
+  "wcup": "posts/2026-12-10-world-cup-trophy-pickles/img/wcup.jpg",
+  "wcfull": "posts/2026-12-10-world-cup-trophy-pickles/img/wcfull.jpg",
+  "rimet": "posts/2026-12-10-world-cup-trophy-pickles/img/rimet.jpg",
+  "rimet2": "posts/2026-12-10-world-cup-trophy-pickles/img/rimet2.jpg",
+  "hall": "posts/2026-12-10-world-cup-trophy-pickles/img/hall.jpg",
+  "moore": "posts/2026-12-10-world-cup-trophy-pickles/img/moore.jpg",
+  "gazz": "posts/2026-12-10-world-cup-trophy-pickles/img/gazz.jpg",
+  "collar": "posts/2026-12-10-world-cup-trophy-pickles/img/collar.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت كأس العالم؟ لاعبين اثنين شايلين الكرة الأرضية.",
+   "dur": 3,
+   "voice": "لاحَظِت كأس العالَم؟ لاعِبين اثنين شايلين الكُرة الأرضية."
+  },
+  {
+   "say": "بس هذا مو الكأس الأصلي، والقصة بيها سرقة وكلب!",
+   "dur": 3,
+   "voice": "بَس هذا مو الكأس الأصلي، والقِصّة بيها سَرِقة وكَلِب!"
+  },
+  {
+   "say": "الكأس الأول اسمه جول ريميه، إلهة النصر رافعة إيديها.",
+   "dur": 3,
+   "voice": "الكأس الأوَّل اسمَه جول ريميه، إلاهة النَّصر رافعة إيديها."
+  },
+  {
+   "say": "سنة ألف وتسعمية وستة وستين، بلندن، قبل البطولة بأشهر.",
+   "dur": 3,
+   "voice": "سَنة ألف وتِسعِمية وسِتّة وسِتّين، بلَندَن، قَبل البُطولة بأشهُر."
+  },
+  {
+   "say": "انسرق الكأس من معرض طوابع، والحرامي طلب فدية.",
+   "dur": 3,
+   "voice": "انسِرَق الكأس مِن مَعرَض طَوابِع، والحَرامي طِلَب فِدية."
+  },
+  {
+   "say": "بعد أسبوع، كلب اسمه بيكلز طلع يتمشى ويا صاحبه.",
+   "dur": 3,
+   "voice": "بَعد أسبوع، كَلِب اسمَه بيكِلز طِلَع يِتمَشّى وِيّا صاحبَه."
+  },
+  {
+   "say": "شم شي ملفوف بجريدة بالشارع، فتحوه، وطلع كأس العالم!",
+   "dur": 3,
+   "voice": "شَمّ شي مَلفوف بجَريدة بالشّارِع، فِتحوه، وطِلَع كأس العالَم!"
+  },
+  {
+   "say": "وبنفس الصيف، إنكلترا فازت بالبطولة ورفعت الكأس.",
+   "dur": 3,
+   "voice": "وبنَفس الصَّيف، إنكِلتَرا فازَت بالبُطولة ورِفعَت الكأس."
+  },
+  {
+   "say": "بس القانون جان يكول: اللي يفوز ثلاث مرات ياخذه للأبد.",
+   "dur": 3,
+   "voice": "بَس القانون كان يِقول: اللي يفوز ثلاث مَرّات ياخُذَه للأبَد."
+  },
+  {
+   "say": "والبرازيل فازت الثالثة سنة سبعين، وأخذته وياها.",
+   "dur": 3,
+   "voice": "والبَرازيل فازَت الثّالثة سَنة سَبعين، وأخذَته وِيّاها."
+  },
+  {
+   "say": "ففيفا احتاجت كأس جديد، ووصلها ثلاثة وخمسين تصميم.",
+   "dur": 3,
+   "voice": "ففيفا احتاجَت كأس جِديد، ووِصَلها ثلاثة وخَمسين تَصميم."
+  },
+  {
+   "say": "فاز النحات الإيطالي سيلفيو غاتسانيغا: لاعبين يرتفعون ويشيلون العالم.",
+   "dur": 3,
+   "voice": "فاز النَّحّات الإيطالي سيلفيو غاتسانيغا: لاعِبين يِرتَفعون ويشيلون العالَم."
+  },
+  {
+   "say": "ذهب عيار ثمنطعش، ستة كيلو، وما تاخذه أي دولة.",
+   "dur": 3,
+   "voice": "ذَهَب عيار ثمُنطَعَش، سِتّة كيلو، وما تاخُذَه أيّ دَولة."
+  },
+  {
+   "say": "الفايز ياخذ نسخة، والأصلي يرجع لفيفا.",
+   "dur": 3,
+   "voice": "الفايِز ياخُذ نُسخة، والأصلي يِرجَع لفيفا."
+  },
+  {
+   "say": "والكأس القديم؟ انسرق مرة ثانية بالبرازيل، سنة ثلاثة وثمانين، وما رجع لليوم.",
+   "dur": 3,
+   "voice": "والكأس القَديم؟ انسِرَق مَرّة ثانية بالبَرازيل، سَنة ثلاثة وثمانين، وما رِجَع لليوم."
+  },
+  {
+   "say": "يعني كلب أنقذ الكأس مرة، بس محد أنقذه بالمرة الثانية.",
+   "dur": 3,
+   "voice": "يَعني كَلِب أنقَذ الكأس مَرّة، بَس مَحَّد أنقَذَه بالمَرّة الثّانية."
+  },
+  {
+   "say": "إنت تحب الكأس القديم لو الجديد؟",
+   "dur": 3,
+   "voice": "إنتَ تحِب الكأس القَديم لو الجِديد؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": ""
+}

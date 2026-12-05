@@ -1,0 +1,12 @@
+[
+ {"name": "wct", "search": "FIFA World Cup Trophy filetype:bitmap", "site": "commons.wikimedia.org", "n": 6},
+ {"name": "rimet", "search": "Jules Rimet trophy filetype:bitmap", "site": "commons.wikimedia.org", "n": 5},
+ {"name": "pickles", "search": "Pickles dog World Cup 1966 filetype:bitmap", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "hall", "search": "Methodist Central Hall Westminster filetype:bitmap", "site": "commons.wikimedia.org", "n": 2},
+ {"name": "eng66", "search": "England 1966 World Cup final Wembley filetype:bitmap", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "brazil70", "search": "Brazil 1970 World Cup Pele trophy filetype:bitmap", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "gazzaniga", "wiki": "Silvio_Gazzaniga"},
+ {"name": "rimetwiki", "wiki": "Jules_Rimet_Trophy"},
+ {"name": "pickleswiki", "wiki": "Pickles_(dog)"},
+ {"name": "cbf", "search": "CBF headquarters Rio de Janeiro filetype:bitmap", "site": "commons.wikimedia.org", "n": 2}
+]

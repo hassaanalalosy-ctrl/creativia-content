@@ -1,301 +1,302 @@
 {
-  "id": "2026-11-23-gta-cover-grid-story",
-  "topic": "Why the GTA covers are a grid (and why the helicopter is always top-left): Stephen Bliss's 6-month European GTA III cover, the post-9/11 rush redesign for America (a week by his account, two evenings by Rockstar's), cut into comic-book boxes; the grid became the series' identity up to GTA VI",
-  "category": "تصميم وألعاب",
-  "format": "reel",
-  "engine": 6,
-  "mode": "dark",
-  "badge": "تصميم · ألعاب",
-  "music": "assets/music/zephiramusic-lofi-gaming-606302.mp3",
-  "voice": true,
-  "sources": [
-    "https://www.creativebloq.com/news/gta-3s-original-cover-was-axed-after-9-11-and-its-artist-disputes-the-story",
-    "https://powerupgaming.co.uk/2026/09/10/gta-famous-9-11-box-art-story-just-got-a-major-clarification/",
-    "https://www.backmarket.com/en-us/c/consoles-and-gaming/grand-theft-auto-stephen-bliss-interview",
-    "https://www.dazeddigital.com/art-photography/article/71352/1/stephen-bliss-gta-grand-theft-auto-vi-gaming-artwork-rockstar-games",
-    "https://games.gg/news/gta-6-cover-art-rockstar-helicopter/"
-  ],
-  "scenes": [
+ "id": "2026-11-23-gta-cover-grid-story",
+ "topic": "Why the GTA covers are a grid (and why the helicopter is always top-left): Stephen Bliss's 6-month European GTA III cover, the post-9/11 rush redesign for America (a week by his account, two evenings by Rockstar's), cut into comic-book boxes; the grid became the series' identity up to GTA VI",
+ "category": "تصميم وألعاب",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "تصميم · ألعاب",
+ "music": "assets/music/zephiramusic-lofi-gaming-606302.mp3",
+ "voice": true,
+ "sources": [
+  "https://www.creativebloq.com/news/gta-3s-original-cover-was-axed-after-9-11-and-its-artist-disputes-the-story",
+  "https://powerupgaming.co.uk/2026/09/10/gta-famous-9-11-box-art-story-just-got-a-major-clarification/",
+  "https://www.backmarket.com/en-us/c/consoles-and-gaming/grand-theft-auto-stephen-bliss-interview",
+  "https://www.dazeddigital.com/art-photography/article/71352/1/stephen-bliss-gta-grand-theft-auto-vi-gaming-artwork-rockstar-games",
+  "https://games.gg/news/gta-6-cover-art-rockstar-helicopter/"
+ ],
+ "scenes": [
+  {
+   "type": "focus",
+   "dur": 7.8,
+   "chip": "GTA 6",
+   "chipIcon": "eye",
+   "chipOut": 2.3,
+   "title": "ليش الهليكوبتر دايماً بنفس الزاوية؟",
+   "hl": [
+    "الزاوية؟",
+    "25",
+    "خمسة",
+    "GTA"
+   ],
+   "titleOut": 2.3,
+   "stops": [
+    [
+     0.21,
+     0.24,
+     2.6,
+     0
+    ],
+    [
+     0.21,
+     0.24,
+     2.8,
+     2.2
+    ],
+    [
+     0.5,
+     0.5,
+     0.56,
+     4.4,
+     268
+    ]
+   ],
+   "rings": [
     {
-      "type": "focus",
-      "dur": 7.8,
-      "chip": "GTA 6",
-      "chipIcon": "eye",
-      "chipOut": 2.3,
-      "title": "ليش الهليكوبتر دايماً بنفس الزاوية؟",
-      "hl": [
-        "الزاوية؟",
-        "25",
-        "خمسة",
-        "GTA"
-      ],
-      "titleOut": 2.3,
-      "stops": [
-        [
-          0.21,
-          0.24,
-          2.6,
-          0
-        ],
-        [
-          0.21,
-          0.24,
-          2.8,
-          2.2
-        ],
-        [
-          0.5,
-          0.5,
-          0.56,
-          4.4,
-          268
-        ]
-      ],
-      "rings": [
-        {
-          "at": 0.4,
-          "xy": [
-            0.16,
-            0.12,
-            0.12
-          ]
-        }
-      ],
-      "credit": "غلاف GTA 6: Rockstar Games",
-      "hl2": [],
-      "say": "لاحظت هالهليكوبتر؟ من خمسة وعشرين سنة، كل غلاف GTA يحطها بنفس الزاوية. ليش؟"
-    },
-    {
-      "type": "deck",
-      "layout": "textTop",
-      "ratio": 0.81,
-      "highlight": [
-        0.02,
-        0.02,
-        0.44,
-        0.27
-      ],
-      "highlightAt": 2.2,
-      "hl": [
-        "الهليكوبتر",
-        "فوق",
-        "اليسار"
-      ],
-      "say": "من الجزء الثالث لحد السادس، الهليكوبتر دايماً فوق، على اليسار.",
-      "dur": 3.5
-    },
-    {
-      "type": "focus",
-      "chip": "أوروبا · 2001",
-      "chipIcon": "star",
-      "stops": [
-        [
-          0.5,
-          0.32,
-          1.5,
-          0
-        ],
-        [
-          0.3,
-          0.42,
-          2.4,
-          2.2
-        ],
-        [
-          0.45,
-          0.72,
-          1.8,
-          4.6
-        ],
-        [
-          0.5,
-          0.5,
-          0.55,
-          6.8,
-          268
-        ]
-      ],
-      "credit": "غلاف أوروبا: Rockstar Games",
-      "hl": [
-        "ستيفن",
-        "بلِس",
-        "ستة",
-        "جيمس",
-        "بوند"
-      ],
-      "say": "القصة تبدي بغلاف ما شافه الأمريكان. هذا غلاف أوروبا، رسمه ستيفن بلِس بستة أشهر، على طريقة بوسترات جيمس بوند.",
-      "dur": 10
-    },
-    {
-      "type": "date",
-      "layout": "textBottom",
-      "month": "سبتمبر",
-      "day": "11",
-      "year": "2001",
-      "hl": [
-        "سبتمبر",
-        "نيويورك",
-        "الحادي"
-      ],
-      "say": "وقبل الإصدار بأسابيع، صارت أحداث الحادي عشر من سبتمبر، ومكتب روكستار بنيويورك كان قريب من موقعها.",
-      "dur": 3.4
-    },
-    {
-      "layout": "textTop",
-      "trans": "whip",
-      "hl": [
-        "أهدأ",
-        "أسبوع",
-        "ليلتين",
-        "أيام"
-      ],
-      "say": "روكستار طلبت غلاف أهدأ لأمريكا، بلا سلاح ولا انفجارات. وستيفن كان عنده أيام بس: هو يكول أسبوع، وروكستار تكول ليلتين.",
-      "dur": 4,
-      "type": "weeks",
-      "rows": [
-        {
-          "big": "6 أشهر",
-          "label": "الغلاف الأصلي · 26 أسبوع",
-          "cells": 26
-        },
-        {
-          "big": "أيام",
-          "label": "الغلاف البديل",
-          "cells": 1,
-          "hi": true
-        }
-      ]
-    },
-    {
-      "type": "slice",
-      "layout": "textTop",
-      "trans": "flip",
-      "rows": 3,
-      "cols": 3,
-      "drop": [
-        3,
-        6,
-        7
-      ],
-      "hl": [
-        "قصّ",
-        "العنيفة",
-        "بمربعات"
-      ],
-      "say": "فبدال ما يرسم من الصفر، قصّ رسمته القديمة، شال المشاهد العنيفة، ورتّب الباقي بمربعات.",
-      "dur": 5
-    },
-    {
-      "type": "versus",
-      "layout": "textBottom",
-      "trans": "rise",
-      "symbol": "←",
-      "hl": [
-        "كوميكس",
-        "بمربعها"
-      ],
-      "say": "والنتيجة؟ غلاف يشبه صفحة كوميكس: نفس الشخصيات، بس كل وحدة بمربعها.",
-      "dur": 4
-    },
-    {
-      "type": "image",
-      "layout": "textBottom",
-      "trans": "swing",
-      "chip": "الإلهام",
-      "chipIcon": "book",
-      "credit": "Amazing Fantasy #15 (1962): Marvel",
-      "hl": [
-        "مارفل",
-        "سي",
-        "المربعات"
-      ],
-      "say": "والفكرة مو غريبة عليه: المربعات جاية من قصص مارفل ودي سي اللي كبر يقراها.",
-      "dur": 3.5
-    },
-    {
-      "type": "focus",
-      "enter": "iris",
-      "stops": [
-        [
-          0.5,
-          0.5,
-          0.55,
-          0,
-          268
-        ],
-        [
-          0.19,
-          0.1,
-          2.3,
-          1.6
-        ]
-      ],
-      "rings": [
-        {
-          "at": 3.4,
-          "xy": [
-            0.19,
-            0.1,
-            0.11
-          ],
-          "label": "من هنا بدت"
-        }
-      ],
-      "credit": "غلاف أمريكا: Rockstar Games",
-      "hl": [
-        "الهليكوبتر",
-        "بدت",
-        "مستعجل",
-        "عادة"
-      ],
-      "say": "وهاي الهليكوبتر بالزاوية؟ من هنا بدت. مربع واحد من غلاف مستعجل، صار عادة بكل جزء.",
-      "dur": 8.5
-    },
-    {
-      "type": "image",
-      "layout": "textBottom",
-      "ring": [
-        0.16,
-        0.12,
-        0.13
-      ],
-      "ringAt": 1.2,
-      "chip": "GTA 6 · 2026",
-      "chipIcon": "trophy",
-      "credit": "غلاف GTA 6: Rockstar Games",
-      "hl": [
-        "الخامس",
-        "السادس",
-        "الشبكة"
-      ],
-      "say": "ستيفن طلع من روكستار من سنين، وما رسم غلاف الخامس ولا السادس. بس الشبكة اللي سواها بأيام، بعدها على كل غلاف.",
-      "dur": 3.8
-    },
-    {
-      "type": "statement",
-      "trans": "push",
-      "text": "غلاف مستعجل… صار هوية 25 سنة",
-      "sub": "أحياناً الضغط يطلّع أحسن فكرة",
-      "hl": [
-        "هوية",
-        "25"
-      ],
-      "say": "غلاف مستعجل، صار هوية خمسة وعشرين سنة. تتوقع الضغط يطلّع أحسن الأفكار؟",
-      "dur": 3.4
-    },
-    {
-      "type": "end",
-      "dur": 3
+     "at": 0.4,
+     "xy": [
+      0.16,
+      0.12,
+      0.12
+     ]
     }
-  ],
-  "images": {
-    "vi": "posts/2026-11-23-gta-cover-grid-story/img/vi.jpg",
-    "us": "posts/2026-11-23-gta-cover-grid-story/img/us.jpg",
-    "vc": "posts/2026-11-23-gta-cover-grid-story/img/vc.jpg",
-    "iv": "posts/2026-11-23-gta-cover-grid-story/img/iv.jpg",
-    "v": "posts/2026-11-23-gta-cover-grid-story/img/v.jpg",
-    "eu": "posts/2026-11-23-gta-cover-grid-story/img/euc.jpg",
-    "comic": "posts/2026-11-23-gta-cover-grid-story/img/comic.jpg"
+   ],
+   "credit": "غلاف GTA 6: Rockstar Games",
+   "hl2": [],
+   "say": "لاحظت هالهليكوبتر؟ من خمسة وعشرين سنة، كل غلاف GTA يحطها بنفس الزاوية. ليش؟"
   },
-  "scenesFile": "scenes.js"
+  {
+   "type": "deck",
+   "layout": "textTop",
+   "ratio": 0.81,
+   "highlight": [
+    0.02,
+    0.02,
+    0.44,
+    0.27
+   ],
+   "highlightAt": 2.2,
+   "hl": [
+    "الهليكوبتر",
+    "فوق",
+    "اليسار"
+   ],
+   "say": "من الجزء الثالث لحد السادس، الهليكوبتر دايماً فوق، على اليسار.",
+   "dur": 3.5
+  },
+  {
+   "type": "focus",
+   "chip": "أوروبا · 2001",
+   "chipIcon": "star",
+   "stops": [
+    [
+     0.5,
+     0.32,
+     1.5,
+     0
+    ],
+    [
+     0.3,
+     0.42,
+     2.4,
+     2.2
+    ],
+    [
+     0.45,
+     0.72,
+     1.8,
+     4.6
+    ],
+    [
+     0.5,
+     0.5,
+     0.55,
+     6.8,
+     268
+    ]
+   ],
+   "credit": "غلاف أوروبا: Rockstar Games",
+   "hl": [
+    "ستيفن",
+    "بلِس",
+    "ستة",
+    "جيمس",
+    "بوند"
+   ],
+   "say": "القصة تبدي بغلاف ما شافه الأمريكان. هذا غلاف أوروبا، رسمه ستيفن بلِس بستة أشهر، على طريقة بوسترات جيمس بوند.",
+   "dur": 10
+  },
+  {
+   "type": "date",
+   "layout": "textBottom",
+   "month": "سبتمبر",
+   "day": "11",
+   "year": "2001",
+   "hl": [
+    "سبتمبر",
+    "نيويورك",
+    "الحادي"
+   ],
+   "say": "وقبل الإصدار بأسابيع، صارت أحداث الحادي عشر من سبتمبر، ومكتب روكستار بنيويورك كان قريب من موقعها.",
+   "dur": 3.4
+  },
+  {
+   "layout": "textTop",
+   "trans": "whip",
+   "hl": [
+    "أهدأ",
+    "أسبوع",
+    "ليلتين",
+    "أيام"
+   ],
+   "say": "روكستار طلبت غلاف أهدأ لأمريكا، بلا سلاح ولا انفجارات. وستيفن كان عنده أيام بس: هو يكول أسبوع، وروكستار تكول ليلتين.",
+   "dur": 4,
+   "type": "weeks",
+   "rows": [
+    {
+     "big": "6 أشهر",
+     "label": "الغلاف الأصلي · 26 أسبوع",
+     "cells": 26
+    },
+    {
+     "big": "أيام",
+     "label": "الغلاف البديل",
+     "cells": 1,
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "slice",
+   "layout": "textTop",
+   "trans": "flip",
+   "rows": 3,
+   "cols": 3,
+   "drop": [
+    3,
+    6,
+    7
+   ],
+   "hl": [
+    "قصّ",
+    "العنيفة",
+    "بمربعات"
+   ],
+   "say": "فبدال ما يرسم من الصفر، قصّ رسمته القديمة، شال المشاهد العنيفة، ورتّب الباقي بمربعات.",
+   "dur": 5
+  },
+  {
+   "type": "versus",
+   "layout": "textBottom",
+   "trans": "rise",
+   "symbol": "←",
+   "hl": [
+    "كوميكس",
+    "بمربعها"
+   ],
+   "say": "والنتيجة؟ غلاف يشبه صفحة كوميكس: نفس الشخصيات، بس كل وحدة بمربعها.",
+   "dur": 4
+  },
+  {
+   "type": "image",
+   "layout": "textBottom",
+   "trans": "swing",
+   "chip": "الإلهام",
+   "chipIcon": "book",
+   "credit": "Amazing Fantasy #15 (1962): Marvel",
+   "hl": [
+    "مارفل",
+    "سي",
+    "المربعات"
+   ],
+   "say": "والفكرة مو غريبة عليه: المربعات جاية من قصص مارفل ودي سي اللي كبر يقراها.",
+   "dur": 3.5
+  },
+  {
+   "type": "focus",
+   "enter": "iris",
+   "stops": [
+    [
+     0.5,
+     0.5,
+     0.55,
+     0,
+     268
+    ],
+    [
+     0.19,
+     0.1,
+     2.3,
+     1.6
+    ]
+   ],
+   "rings": [
+    {
+     "at": 3.4,
+     "xy": [
+      0.19,
+      0.1,
+      0.11
+     ],
+     "label": "من هنا بدت"
+    }
+   ],
+   "credit": "غلاف أمريكا: Rockstar Games",
+   "hl": [
+    "الهليكوبتر",
+    "بدت",
+    "مستعجل",
+    "عادة"
+   ],
+   "say": "وهاي الهليكوبتر بالزاوية؟ من هنا بدت. مربع واحد من غلاف مستعجل، صار عادة بكل جزء.",
+   "dur": 8.5
+  },
+  {
+   "type": "image",
+   "layout": "textBottom",
+   "ring": [
+    0.16,
+    0.12,
+    0.13
+   ],
+   "ringAt": 1.2,
+   "chip": "GTA 6 · 2026",
+   "chipIcon": "trophy",
+   "credit": "غلاف GTA 6: Rockstar Games",
+   "hl": [
+    "الخامس",
+    "السادس",
+    "الشبكة"
+   ],
+   "say": "ستيفن طلع من روكستار من سنين، وما رسم غلاف الخامس ولا السادس. بس الشبكة اللي سواها بأيام، بعدها على كل غلاف.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "trans": "push",
+   "text": "غلاف مستعجل… صار هوية 25 سنة",
+   "sub": "أحياناً الضغط يطلّع أحسن فكرة",
+   "hl": [
+    "هوية",
+    "25"
+   ],
+   "say": "غلاف مستعجل، صار هوية خمسة وعشرين سنة. تتوقع الضغط يطلّع أحسن الأفكار؟",
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "images": {
+  "vi": "posts/2026-11-23-gta-cover-grid-story/img/vi.jpg",
+  "us": "posts/2026-11-23-gta-cover-grid-story/img/us.jpg",
+  "vc": "posts/2026-11-23-gta-cover-grid-story/img/vc.jpg",
+  "iv": "posts/2026-11-23-gta-cover-grid-story/img/iv.jpg",
+  "v": "posts/2026-11-23-gta-cover-grid-story/img/v.jpg",
+  "eu": "posts/2026-11-23-gta-cover-grid-story/img/euc.jpg",
+  "comic": "posts/2026-11-23-gta-cover-grid-story/img/comic.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "caption": "ليش الهليكوبتر دايماً بنفس الزاوية بكل غلاف GTA؟ 🚁\n\nسنة 2001 رسم ستيفن بلِس غلاف GTA 3 بستة أشهر، كولاج على طريقة بوسترات جيمس بوند. بعد أحداث 11 سبتمبر، روكستار طلبت غلاف أهدأ لأمريكا بلا سلاح ولا انفجارات، وبوقت قصير جداً: هو يكول أسبوع، وروكستار تكول ليلتين.\n\nفبدال ما يرسم من جديد، قصّ رسمته القديمة ورتّبها بمربعات مثل صفحات الكوميكس اللي كبر عليها. هذاك المربع اللي بيه الهليكوبتر صار عادة بكل جزء، لحد GTA 6.\n\nغلاف مستعجل… صار هوية 25 سنة.\n\nتتوقع الضغط يطلّع أحسن الأفكار؟ 👇\n\nالأغلفة: Rockstar Games · Amazing Fantasy #15: Marvel\n\n#كريتيفيا #تصميم #ألعاب #GTA #GTA6 #RockstarGames #boxart #graphicdesign"
 }

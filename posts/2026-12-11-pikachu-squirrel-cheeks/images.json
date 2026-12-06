@@ -1,13 +1,13 @@
 [
- {"name": "bp", "url": "https://archives.bulbagarden.net/media/upload/4/4a/0025Pikachu.png"},
- {"name": "f1", "file": "File:0025Pikachu.png", "site": "pokemon.fandom.com"},
- {"name": "f2", "file": "File:025Pikachu.png", "site": "pokemon.fandom.com"},
- {"name": "f3", "file": "File:0025Pikachu-Gigantamax.png", "site": "pokemon.fandom.com"},
- {"name": "f4", "file": "File:0035Clefairy.png", "site": "pokemon.fandom.com"},
- {"name": "f5", "file": "File:035Clefairy.png", "site": "pokemon.fandom.com"},
- {"name": "f6", "file": "File:Pikachu artwork for Pokémon Red and Blue.webp", "site": "en.wikipedia.org"},
- {"name": "s1", "search": "Ken Sugimori Pikachu original artwork Red Green", "site": "pokemon.fandom.com", "n": 6},
- {"name": "s2", "search": "Pikachu Gigantamax official artwork", "site": "pokemon.fandom.com", "n": 6},
- {"name": "s3", "search": "Pikachu sprite back Generation I", "site": "pokemon.fandom.com", "n": 6},
- {"name": "s4", "search": "Pocket Monsters Red Green Japanese box art", "site": "pokemon.fandom.com", "n": 4}
+ {"name": "bk", "file": "File:0025Pikachu Back I.png", "site": "pokemon.fandom.com"},
+ {"name": "fr", "file": "File:0025Pikachu I.png", "site": "pokemon.fandom.com"},
+ {"name": "fr2", "file": "File:0025Pikachu RG.png", "site": "pokemon.fandom.com"},
+ {"name": "gm", "file": "File:0025Pikachu-Gigantamax.png", "site": "pokemon.fandom.com"},
+ {"name": "gm2", "file": "File:0025Pikachu-Gmax.png", "site": "pokemon.fandom.com"},
+ {"name": "gm3", "search": "0025Pikachu Gigantamax", "site": "pokemon.fandom.com", "n": 4},
+ {"name": "cl", "file": "File:0035Clefairy.png", "site": "pokemon.fandom.com"},
+ {"name": "cl2", "search": "0035Clefairy", "site": "pokemon.fandom.com", "n": 3},
+ {"name": "rt", "file": "File:0019Rattata.png", "site": "pokemon.fandom.com"},
+ {"name": "rc", "file": "File:0026Raichu.png", "site": "pokemon.fandom.com"},
+ {"name": "og", "search": "Pikachu Red and Green artwork Ken Sugimori 1996", "site": "pokemon.fandom.com", "n": 5}
 ]

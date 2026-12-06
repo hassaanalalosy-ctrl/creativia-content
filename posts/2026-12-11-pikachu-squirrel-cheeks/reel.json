@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-11-pikachu-squirrel-cheeks",
+ "topic": "Why Pikachu has red cheeks: Ken Sugimori wanted cuter Pokémon for Red and Green (1996) and brought in female designers; Atsuko Nishida's first sketch looked like a long daifuku with ears; she loved squirrels (and Rattata already existed), so Pikachu became squirrel-like and stores electricity in its cheeks the way squirrels store food; back stripes because the player sees its back in battle; name = pika (flash of light) + chu; Satoshi Tajiri made it a Mouse Pokémon after the design; the anime slimmed it (easier to animate); chosen as mascot over Clefairy, partly because yellow is easy to recognise and only Winnie-the-Pooh shared the colour",
+ "category": "تصميم شخصيات · ألعاب",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شخصية",
+ "music": "assets/music/sub_clair-upbeat-instrumental-588419.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.6,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pikachu",
+  "https://www.pokemon.com/uk/pokemon-news/creator-profile-the-creators-of-pikachu",
+  "https://www.siliconera.com/pikachu-originally-second-evolution-called-gorochu-large-fangs-two-horns/",
+  "https://www.denofgeek.com/?p=673617"
+ ],
+ "images": {
+  "pika": "posts/2026-12-11-pikachu-squirrel-cheeks/img/f1.jpg",
+  "anime": "posts/2026-12-11-pikachu-squirrel-cheeks/img/s2-3.jpg",
+  "old": "posts/2026-12-11-pikachu-squirrel-cheeks/img/og-3.jpg",
+  "chip": "posts/2026-12-11-pikachu-squirrel-cheeks/img/sq-2.jpg",
+  "nut": "posts/2026-12-11-pikachu-squirrel-cheeks/img/chip-3.jpg",
+  "daif": "posts/2026-12-11-pikachu-squirrel-cheeks/img/daif-1.jpg",
+  "ratt": "posts/2026-12-11-pikachu-squirrel-cheeks/img/rt.jpg",
+  "clef": "posts/2026-12-11-pikachu-squirrel-cheeks/img/cl.jpg",
+  "back": "posts/2026-12-11-pikachu-squirrel-cheeks/img/bk.jpg",
+  "pooh": "posts/2026-12-11-pikachu-squirrel-cheeks/img/pooh-2.png"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت خدود بيكاتشو الحمرة؟ مو مكياج، وراها قصة.",
+   "dur": 3,
+   "voice": "لاحَظِت خدود بيكاتشو الحَمرة؟ مو مِكياج، وَراها قِصّة."
+  },
+  {
+   "say": "بأول لعبة بوكيمون، أغلب المخلوقات جانت وحوش مخيفة.",
+   "dur": 3,
+   "voice": "بأوَّل لُعبة بوكيمون، أغلَب المَخلوقات كانَت وُحوش مُخيفة."
+  },
+  {
+   "say": "فالمصمم كين سوغيموري كال: نريد مخلوقات حلوة، وجاب مصممات.",
+   "dur": 3,
+   "voice": "فالمُصَمِّم كين سوغيموري قال: نريد مَخلوقات حِلوة، وجاب مُصَمِّمات."
+  },
+  {
+   "say": "أتسوكو نيشيدا رسمت أول نسخة: شكل مثل حلاوة الدايفوكو.",
+   "dur": 3,
+   "voice": "أتسوكو نيشيدا رِسمَت أوَّل نُسخة: شَكل مِثل حَلاوة الدّايفوكو."
+  },
+  {
+   "say": "طويل وبيه آذان، وما تعرف وين الراس ووين الجسم!",
+   "dur": 3,
+   "voice": "طَويل وبيه آذان، وما تِعرَف وين الرّاس ووين الجِسم!"
+  },
+  {
+   "say": "ونيشيدا جانت تحب السناجب، والجرذ راتاتا موجود أصلاً.",
+   "dur": 3,
+   "voice": "ونيشيدا كانَت تحِبّ السَّناجِب، والجُرَذ راتاتا مَوجود أصلاً."
+  },
+  {
+   "say": "فصار بيكاتشو سنجاب، والسنجاب يخزن أكله بخدوده.",
+   "dur": 3,
+   "voice": "فصار بيكاتشو سِنجاب، والسِّنجاب يخَزِّن أكلَه بخدوده."
+  },
+  {
+   "say": "فبيكاتشو صار يخزن الكهرباء بخدوده الحمرة!",
+   "dur": 3,
+   "voice": "فبيكاتشو صار يخَزِّن الكَهرَباء بخدوده الحَمرة!"
+  },
+  {
+   "say": "وحتى الخطوط على ظهره، لأن اللاعب يشوف ظهره بالمعركة.",
+   "dur": 3,
+   "voice": "وحَتّى الخُطوط عَلى ظَهرَه، لأنّ اللاعِب يشوف ظَهرَه بالمَعرَكة."
+  },
+  {
+   "say": "والاسم: بيكا صوت لمعة البرق، وتشو صوت صغير يناسب حجمه.",
+   "dur": 3,
+   "voice": "والاسِم: بيكا صَوت لَمعة البَرق، وتشو صَوت صغَيِّر يناسِب حَجمَه."
+  },
+  {
+   "say": "بس بعدين ساتوشي تاجيري، صاحب اللعبة، حوله لفار!",
+   "dur": 3,
+   "voice": "بَس بَعدين ساتوشي تاجيري، صاحِب اللُّعبة، حَوَّلَه لفار!"
+  },
+  {
+   "say": "وبالأنمي نحفوه، لأن السمين صعب يتحرك بالرسم.",
+   "dur": 3,
+   "voice": "وبالأنمي نَحَّفوه، لأنّ السَّمين صَعُب يِتحَرَّك بالرَّسِم."
+  },
+  {
+   "say": "وكليفيري جان ينافسه يصير وجه بوكيمون، بس الأصفر فاز.",
+   "dur": 3,
+   "voice": "وكليفيري كان يِنافسَه يصير وَجه بوكيمون، بَس الأصفَر فاز."
+  },
+  {
+   "say": "لأن الأصفر ينشاف من بعيد، ومنافسه الوحيد بهاللون ويني الدبدوب.",
+   "dur": 3,
+   "voice": "لأنّ الأصفَر يِنشاف مِن بَعيد، ومُنافسَه الوَحيد بهاللَّون ويني الدَّبدوب."
+  },
+  {
+   "say": "يعني أشهر فار بالألعاب… أصله سنجاب بخدود مليانة!",
+   "dur": 3,
+   "voice": "يَعني أشهَر فار بالألعاب… أصلَه سِنجاب بخدود مَليانة!"
+  },
+  {
+   "say": "إنت تحب بيكاتشو القديم السمين لو الجديد؟",
+   "dur": 3,
+   "voice": "إنتَ تحِبّ بيكاتشو القَديم السَّمين لو الجِديد؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": ""
+}

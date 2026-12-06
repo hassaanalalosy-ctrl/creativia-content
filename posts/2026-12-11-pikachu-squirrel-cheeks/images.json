@@ -1,16 +1,13 @@
 [
- {"name": "wp1", "file": "File:Pokémon Pikachu art.png"},
- {"name": "wcl", "file": "File:Pokémon Clefairy art.png"},
- {"name": "wcl2", "wiki": "Clefairy"},
- {"name": "fp", "search": "intitle:0025Pikachu", "site": "pokemon.fandom.com", "n": 6},
- {"name": "fpa", "search": "intitle:Pikachu intitle:artwork", "site": "pokemon.fandom.com", "n": 8},
- {"name": "fcl", "search": "intitle:0035Clefairy", "site": "pokemon.fandom.com", "n": 3},
- {"name": "fgm", "search": "intitle:Gigantamax intitle:Pikachu", "site": "pokemon.fandom.com", "n": 5},
- {"name": "frg", "search": "intitle:Pikachu intitle:RG", "site": "pokemon.fandom.com", "n": 5},
- {"name": "fbk", "search": "intitle:Pikachu intitle:back", "site": "pokemon.fandom.com", "n": 6},
- {"name": "bx", "search": "intitle:Red intitle:Green intitle:box", "site": "pokemon.fandom.com", "n": 5},
- {"name": "nis", "search": "Atsuko Nishida", "site": "pokemon.fandom.com", "n": 3},
- {"name": "taj", "wiki": "Satoshi_Tajiri"},
- {"name": "pooh", "search": "Winnie the Pooh 1926 Shepard", "site": "commons.wikimedia.org", "n": 2},
- {"name": "sq", "search": "squirrel stuffed cheeks", "site": "commons.wikimedia.org", "n": 4}
+ {"name": "bp", "url": "https://archives.bulbagarden.net/media/upload/4/4a/0025Pikachu.png"},
+ {"name": "f1", "file": "File:0025Pikachu.png", "site": "pokemon.fandom.com"},
+ {"name": "f2", "file": "File:025Pikachu.png", "site": "pokemon.fandom.com"},
+ {"name": "f3", "file": "File:0025Pikachu-Gigantamax.png", "site": "pokemon.fandom.com"},
+ {"name": "f4", "file": "File:0035Clefairy.png", "site": "pokemon.fandom.com"},
+ {"name": "f5", "file": "File:035Clefairy.png", "site": "pokemon.fandom.com"},
+ {"name": "f6", "file": "File:Pikachu artwork for Pokémon Red and Blue.webp", "site": "en.wikipedia.org"},
+ {"name": "s1", "search": "Ken Sugimori Pikachu original artwork Red Green", "site": "pokemon.fandom.com", "n": 6},
+ {"name": "s2", "search": "Pikachu Gigantamax official artwork", "site": "pokemon.fandom.com", "n": 6},
+ {"name": "s3", "search": "Pikachu sprite back Generation I", "site": "pokemon.fandom.com", "n": 6},
+ {"name": "s4", "search": "Pocket Monsters Red Green Japanese box art", "site": "pokemon.fandom.com", "n": 4}
 ]

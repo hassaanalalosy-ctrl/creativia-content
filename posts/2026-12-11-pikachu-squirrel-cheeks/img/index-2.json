@@ -1,0 +1,152 @@
+[
+  {
+    "name": "wp1",
+    "file": "wp1.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Pok%C3%A9mon_Pikachu_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://en.wikipedia.org/wiki/File:Pokémon Pikachu art.png",
+    "bytes": 58588,
+    "meta": {
+      "Artist": "Game Freak",
+      "LicenseShortName": "Fair use"
+    }
+  },
+  {
+    "name": "wcl2",
+    "file": "wcl2.svg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "source": "https://en.wikipedia.org/wiki/Clefairy",
+    "bytes": 227465
+  },
+  {
+    "name": "bx-1",
+    "file": "bx-1.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/5/5b/PJ014_TC_EN.png/revision/latest?cb=20201210020031",
+    "source": "https://pokemon.fandom.com/wiki/File:PJ014 TC EN.png",
+    "bytes": 62480
+  },
+  {
+    "name": "bx-2",
+    "file": "bx-2.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/5/57/PJ020_TC_EN.png/revision/latest?cb=20201210020500",
+    "source": "https://pokemon.fandom.com/wiki/File:PJ020 TC EN.png",
+    "bytes": 65316
+  },
+  {
+    "name": "bx-3",
+    "file": "bx-3.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/8/85/PJ016_TC_EN.png/revision/latest?cb=20201210020225",
+    "source": "https://pokemon.fandom.com/wiki/File:PJ016 TC EN.png",
+    "bytes": 109784
+  },
+  {
+    "name": "bx-4",
+    "file": "bx-4.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/4/4b/PJ017_TC_EN.png/revision/latest?cb=20201210020302",
+    "source": "https://pokemon.fandom.com/wiki/File:PJ017 TC EN.png",
+    "bytes": 63554
+  },
+  {
+    "name": "bx-5",
+    "file": "bx-5.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/7/78/PJ024_TC_EN.png/revision/latest?cb=20201210020813",
+    "source": "https://pokemon.fandom.com/wiki/File:PJ024 TC EN.png",
+    "bytes": 60290
+  },
+  {
+    "name": "nis-1",
+    "file": "nis-1.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/9/9b/Mew_TCG_Atsuko_Nishida.jpg/revision/latest?cb=20200729110138",
+    "source": "https://pokemon.fandom.com/wiki/File:Mew TCG Atsuko Nishida.jpg",
+    "bytes": 21136
+  },
+  {
+    "name": "nis-2",
+    "file": "nis-2.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/e/e2/Brionne_TCG_Atsuko_Nishida.jpg/revision/latest?cb=20200729110243",
+    "source": "https://pokemon.fandom.com/wiki/File:Brionne TCG Atsuko Nishida.jpg",
+    "bytes": 19868
+  },
+  {
+    "name": "nis-3",
+    "file": "nis-3.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/c/c8/Eevee_TCG_Atsuko_Nishida.jpg/revision/latest?cb=20200729110535",
+    "source": "https://pokemon.fandom.com/wiki/File:Eevee TCG Atsuko Nishida.jpg",
+    "bytes": 28488
+  },
+  {
+    "name": "pooh-1",
+    "file": "pooh-1.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Winnie-the-Pooh_132.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Winnie-the-Pooh 132.png",
+    "bytes": 1145807,
+    "meta": {
+      "Artist": "Ernest Howard Shepard",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1926",
+      "ImageDescription": "Illustration by Ernest Howard Shepard from Winnie-the-Pooh (1926), by A A Milne"
+    }
+  },
+  {
+    "name": "pooh-2",
+    "file": "pooh-2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Winnie-the-Pooh_67.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Winnie-the-Pooh 67.png",
+    "bytes": 6008029,
+    "meta": {
+      "Artist": "Ernest Howard Shepard",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1926",
+      "ImageDescription": "Illustration by Ernest Howard Shepard from Winnie-the-Pooh (1926), by A A Milne"
+    }
+  },
+  {
+    "name": "sq-1",
+    "file": "sq-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Chipmunk_with_stuffed_cheeks_in_Prospect_Park_%2805980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Chipmunk with stuffed cheeks in Prospect Park (05980).jpg",
+    "bytes": 7040311,
+    "meta": {
+      "Artist": "Rhododendrites",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2022-04-20 14:20:30",
+      "ImageDescription": "Chipmunk with stuffed cheeks in Prospect Park (Brooklyn, NY, USA)"
+    }
+  },
+  {
+    "name": "sq-2",
+    "file": "sq-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Chipmunk_with_stuffed_cheeks_%2827637842822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Chipmunk with stuffed cheeks (27637842822).jpg",
+    "bytes": 751675,
+    "meta": {
+      "Artist": "photochem_PA from State College, PA, USA",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2016-05-29 09:39",
+      "ImageDescription": "Taken near Westport, Ontario."
+    }
+  },
+  {
+    "name": "sq-3",
+    "file": "sq-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/The_Squirrel_inn_%28IA_squirrelinn00stocrich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:The Squirrel inn (IA squirrelinn00stocrich).pdf",
+    "bytes": 15137863,
+    "meta": {
+      "Artist": "Stockton, Frank Richard, 1834-1902\nDe Vinne Press. (1891) bkp CU-BANC",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Subjects:"
+    }
+  },
+  {
+    "name": "sq-4",
+    "file": "sq-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_Squirrel_inn_%28IA_cu31924022181444%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:The Squirrel inn (IA cu31924022181444).pdf",
+    "bytes": 6133872,
+    "meta": {
+      "Artist": "Stockton, Frank Richard, 1834-1902",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "The metadata below describe the original scanning. Follow the \"All Files: HTTP\" link in the \"View the book\" box to the left to find XML files that contain more metadata about the original images and the derived formats (OCR results, PDF etc.). See also the What is the directory structure for the tex"
+    }
+  }
+]

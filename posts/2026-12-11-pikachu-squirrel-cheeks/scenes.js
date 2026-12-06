@@ -164,10 +164,10 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
 {
   const k = 9, g = group(T0(k) - 0.1, T1(k) + 0.1);
   tg(k);
-  const a = el('div', 'card tw', '<div style="position:absolute;left:0;right:0;top:12px;text-align:center;font-size:40px;font-weight:800;color:#FFD84A">ピカ</div><div dir="ltr" style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:16px;font-weight:700;color:#9BFFC2">pika ⚡</div>', 'left:210px;top:236px;width:110px;height:100px', g);
+  const a = el('div', 'card tw', '<div dir="ltr" style="position:absolute;left:0;right:0;top:18px;text-align:center;font-size:34px;font-weight:800;color:#FFD84A">PIKA</div><div style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:15px;font-weight:700;color:#9BFFC2">لمعة ⚡</div>', 'left:210px;top:236px;width:110px;height:100px', g);
   enter(a, W(k, 1).s - 0.15, { x: 50, opacity: 0, scale: 0.7 }, 0.5, 'back.out(1.7)'); cue(W(k, 1).s, 'pop', 0.35);
   const plus = word('+', 171, 262, 30, W(k, 5).s - 0.2, { ltr: true, kash: false });
-  const c = el('div', 'card tw', '<div style="position:absolute;left:0;right:0;top:12px;text-align:center;font-size:30px;font-weight:800;color:#FFFFFF;white-space:nowrap;top:18px">チュウ</div><div dir="ltr" style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:16px;font-weight:700;color:#9BFFC2">chu</div>', 'left:40px;top:236px;width:110px;height:100px', g);
+  const c = el('div', 'card tw', '<div dir="ltr" style="position:absolute;left:0;right:0;top:18px;text-align:center;font-size:34px;font-weight:800;color:#FFFFFF">CHU</div><div style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:15px;font-weight:700;color:#9BFFC2">صوت صغير</div>', 'left:40px;top:236px;width:110px;height:100px', g);
   enter(c, W(k, 5).s - 0.15, { x: -50, opacity: 0, scale: 0.7 }, 0.5, 'back.out(1.7)'); cue(W(k, 5).s, 'pop', 0.35);
   tl.to(c, { scale: 0.86, duration: 0.4, ease: 'back.out(2)' }, W(k, 7).s);
   const nm = word('Pikachu', 0, 352, 34, W(k, 8).s, { ltr: true, kash: false, css: 'left:0;right:0;text-align:center' });

@@ -13,7 +13,7 @@ const tg = (k, a, b) => { const g = textGroup(k, a, b); if (k < LAST) tl.to(g, {
 const pix = p => { const im = p.querySelector('img'); im.style.imageRendering = 'pixelated'; return p; };
 const RED = '#FF6B6B', YEL = '#FFD84A';
 // points (fractions of the picture)
-const CHEEK = [0.375, 0.33], CHEEK2 = [0.11, 0.45], FACE = [0.3, 0.36];   // pika (official art)
+const CHEEK = [0.36, 0.44], CHEEK2 = [0.11, 0.45], FACE = [0.3, 0.36];   // pika (official art)
 const NUTCHEEK = [0.36, 0.55];                                               // nut (chipmunk with a peanut in its cheek)
 const BOLT = '<svg width="46" height="70" viewBox="0 0 46 70"><path d="M28 2 L4 40 H22 L16 68 L42 26 H24 Z" fill="#FFD84A" stroke="#0B1410" stroke-width="2.5" stroke-linejoin="round"/></svg>';
 const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 58 C 6 34, 14 18, 32 16 C 50 18, 58 34, 56 58 Z" fill="' + c + '"/><path d="M14 22 L10 4 L24 16 Z M50 22 L54 4 L40 16 Z" fill="' + c + '"/><path d="M20 30 L28 34 M44 30 L36 34" stroke="#0B1410" stroke-width="3.5" stroke-linecap="round"/><path d="M20 44 L24 50 L28 44 L32 50 L36 44 L40 50 L44 44" fill="none" stroke="#0B1410" stroke-width="3" stroke-linejoin="round"/></svg>';
@@ -26,7 +26,7 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
   camTo(f, 0, { z: 2.75 }, W(k, 3).s, 'none');
   scribble(sv, 180, 300, 62, 56, W(k, 3).s - 0.15, { width: 3.5 }); cue(W(k, 3).s, 'pop', 0.35);
   camTo(f, W(k, 4).s - 0.1, { x: FACE[0], y: FACE[1] + 0.12, z: 1.05, cy: 300, shade: 0.45 }, 1.0, 'expo.inOut'); cue(W(k, 4).s, 'whoosh', 0.4);
-  sayN(k, 0, 3, { y: 134, size: 25, bg: true, hero: { 1: 31, 3: 31 } });
+  sayN(k, 0, 3, { y: 134, size: 20, bg: true, hero: { 1: 25, 3: 25 } });
   say(k, 4, 7, { y: 436, size: 25, bg: true, hero: { 7: 32 } });
   fadeOut(f.L, T1(k) - 0.1, 0.3); whip(T1(k) - 0.1);
 }
@@ -54,14 +54,14 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
 {
   const k = 2, g = group(T0(k) - 0.1, T1(k) + 0.1);
   tg(k);
-  const q = el('div', 'card tw holder', '', 'left:40px;top:214px;width:280px;height:120px', g);
+  const q = el('div', 'card tw holder', '', 'left:40px;top:214px;width:280px;height:150px', g);
   enter(q, T0(k) + 0.05, { scale: 0.7, opacity: 0, rotation: -3 }, 0.6, 'back.out(1.5)'); cue(T0(k) + 0.1, 'pop', 0.3);
   tag('Ken Sugimori · Game Freak', 0, 16, W(k, 1).s, q, { ltr: true, css: 'left:50%;transform:translateX(-50%)' });
   say(k, 4, 6, { y: 52, size: 28, parent: q, hero: { 6: 36 }, x: 20, w: 240 });
   // three pencils = the designers he brought in
-  [0, 1, 2].forEach(j => { const p = el('div', 'card', '<svg width="22" height="66" viewBox="0 0 22 66"><rect x="3" y="2" width="16" height="48" rx="3" fill="#9BFFC2"/><path d="M3 50 L11 64 L19 50 Z" fill="#E8D9B5"/><path d="M8 58 L11 64 L14 58 Z" fill="#0B1410"/></svg>', 'left:' + (204 - j * 36) + 'px;top:352px;width:22px;height:66px', g); enter(p, W(k, 8).s - 0.1 + j * 0.12, { y: 30, opacity: 0, rotation: 20 }, 0.45, 'back.out(1.8)'); });
+  [0, 1, 2].forEach(j => { const p = el('div', 'card', '<svg width="18" height="44" viewBox="0 0 22 66"><rect x="3" y="2" width="16" height="48" rx="3" fill="#9BFFC2"/><path d="M3 50 L11 64 L19 50 Z" fill="#E8D9B5"/><path d="M8 58 L11 64 L14 58 Z" fill="#0B1410"/></svg>', 'left:' + (206 - j * 36) + 'px;top:380px;width:18px;height:44px', g); enter(p, W(k, 8).s - 0.1 + j * 0.12, { x: 24, opacity: 0, rotation: 20 }, 0.45, 'back.out(1.8)'); });
   cue(W(k, 8).s, 'tick', 0.3);
-  say(k, 0, 3, { y: 128, size: 24, hero: { 2: 30 } });
+  sayN(k, 0, 3, { y: 132, size: 22, hero: { 2: 28 } });
   say(k, 7, 8, { y: 440, size: 28, hero: { 8: 34 } });
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); whip(T1(k) - 0.1);
 }
@@ -74,7 +74,7 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
   iris(f, T0(k) - 0.25, 180, 310, 0.7);
   camTo(f, W(k, 5).s - 0.2, { x: 0.33, y: 0.45, z: 1.9, cy: 300, shade: 0.3 }, 1.1, 'expo.inOut'); cue(W(k, 5).s - 0.1, 'whoosh', 0.4);
   camTo(f, W(k, 5).s + 0.9, { z: 2.0 }, 2, 'none');
-  tag('Atsuko Nishida', 0, 200, W(k, 1).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%)', out: W(k, 5).s - 0.3 });
+  tag('Atsuko Nishida', 0, 250, W(k, 1).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%)', out: W(k, 5).s - 0.3 });
   say(k, 0, 4, { y: 132, size: 24, bg: true, hero: { 1: 30 }, out: W(k, 5).s - 0.35 });
   say(k, 5, 8, { y: 430, size: 26, bg: true, hero: { 8: 32 } });
   fadeOut(f.L, T1(k) - 0.1, 0.3); whip(T1(k) - 0.1);
@@ -87,10 +87,8 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
   path(sv, 'M110 392 C 92 330, 104 262, 150 246 C 190 234, 236 250, 250 300 C 262 344, 256 384, 240 394 C 196 404, 150 404, 110 392 Z', T0(k) + 0.05, 0.9, { width: 4, color: YEL });
   path(sv, 'M150 250 L134 196 L170 242 M220 246 L240 196 L246 262', W(k, 2).s - 0.1, 0.5, { width: 4, color: YEL });
   cue(W(k, 2).s, 'pop', 0.3);
-  tag('راس؟', 262, 250, W(k, 6).s - 0.05, g, { css: 'color:#9BFFC2' }); cue(W(k, 6).s, 'tick', 0.3);
-  tag('جسم؟', 40, 352, W(k, 8).s - 0.05, g, { css: 'color:#9BFFC2' }); cue(W(k, 8).s, 'tick', 0.3);
-  path(sv, 'M258 266 C 246 270, 238 276, 232 284', W(k, 6).s, 0.3, { width: 2.5 });
-  path(sv, 'M96 356 C 104 352, 110 350, 118 350', W(k, 8).s, 0.3, { width: 2.5 });
+  tag('راس؟', 270, 228, W(k, 6).s - 0.05, g, { css: 'color:#9BFFC2' }); cue(W(k, 6).s, 'tick', 0.3);
+  tag('جسم؟', 30, 340, W(k, 8).s - 0.05, g, { css: 'color:#9BFFC2' }); cue(W(k, 8).s, 'tick', 0.3);
   say(k, 0, 2, { y: 128, size: 28, hero: { 2: 34 } });
   say(k, 3, 8, { y: 440, size: 24, hero: { 6: 30, 8: 30 } });
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1, YEL);
@@ -104,10 +102,9 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
   enter(sq, W(k, 2).s - 0.15, { x: 60, opacity: 0, rotationY: -20 }, 0.6); cue(W(k, 2).s - 0.1, 'whoosh-soft', 0.3); sweep(sq, W(k, 3).s);
   const r = pic('ratt', 40, 222, 110, g, { h: 110 });
   enter(r, W(k, 4).s - 0.15, { x: -50, opacity: 0 }, 0.5); cue(W(k, 4).s, 'pop', 0.3);
-  tag('Rattata', 0, 340, W(k, 5).s, g, { ltr: true, css: 'left:95px;transform:translateX(-50%)' });
+  tag('Rattata', 0, 348, W(k, 5).s, g, { ltr: true, css: 'left:95px;transform:translateX(-50%)' });
   path(sv, 'M44 226 L146 328 M146 226 L44 328', W(k, 6).s + 0.1, 0.35, { width: 4, color: RED }); cue(W(k, 6).s + 0.1, 'click', 0.3);
   tl.to(r, { opacity: 0.45, filter: 'grayscale(0.8)', duration: 0.4 }, W(k, 6).s + 0.2);
-  tl.to(sq, { scale: 1.12, x: -40, y: 20, duration: 0.6, ease: 'expo.inOut' }, W(k, 7).s + 0.2);
   say(k, 0, 3, { y: 128, size: 26, hero: { 3: 33 } });
   say(k, 4, 7, { y: 440, size: 25, hero: { 5: 31 } });
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); whip(T1(k) - 0.1);
@@ -141,9 +138,9 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
   iris(f, T0(k) - 0.25, 180, 310, 0.7);
   camTo(f, W(k, 3).s - 0.3, { x: CHEEK[0], y: CHEEK[1], z: 2.4, cy: 300, shade: 0.25 }, 0.9, 'expo.inOut'); cue(W(k, 3).s - 0.2, 'whoosh', 0.4);
   scribble(sv, 180, 300, 58, 52, W(k, 4).s - 0.1, { width: 3.5, color: YEL });
-  [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach((d, j) => { const b = el('div', 'card', BOLT, 'left:' + (180 + d[0] * 84 - 23) + 'px;top:' + (300 + d[1] * 78 - 35) + 'px;width:46px;height:70px', fx); tl.set(b, { visibility: 'hidden' }, 0); tl.set(b, { visibility: 'visible' }, W(k, 5).s - 0.1); enter(b, W(k, 5).s - 0.1 + j * 0.06, { scale: 0.2, opacity: 0, rotation: d[0] * 30 }, 0.4, 'back.out(2.2)'); tl.to(b, { opacity: 0, duration: 0.2 }, T1(k) - 0.3); });
+  [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach((d, j) => { const b = el('div', 'card', BOLT, 'left:' + (180 + d[0] * 84 - 23) + 'px;top:' + (300 + d[1] * (d[1] < 0 ? 66 : 78) - 35) + 'px;width:46px;height:70px', fx); tl.set(b, { visibility: 'hidden' }, 0); tl.set(b, { visibility: 'visible' }, W(k, 5).s - 0.1); enter(b, W(k, 5).s - 0.1 + j * 0.06, { scale: 0.2, opacity: 0, rotation: d[0] * 30 }, 0.4, 'back.out(2.2)'); tl.to(b, { opacity: 0, duration: 0.2 }, T1(k) - 0.3); });
   cue(W(k, 5).s - 0.05, 'impact', 0.4); flash(W(k, 3).s, YEL);
-  say(k, 0, 3, { y: 130, size: 26, bg: true, hero: { 3: 34 } });
+  sayN(k, 0, 3, { y: 130, size: 21, bg: true, hero: { 3: 29 } });
   say(k, 4, 5, { y: 440, size: 30, bg: true, hero: { 5: 38 } });
   fadeOut(f.L, T1(k) - 0.1, 0.3); whip(T1(k) - 0.1);
 }
@@ -152,14 +149,14 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
 {
   const k = 8, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
-  const gb = el('div', 'card', '<svg width="220" height="200" viewBox="0 0 220 200"><rect x="2" y="2" width="216" height="196" rx="14" fill="#9BBC0F" stroke="#0F380F" stroke-width="4"/></svg>', 'left:70px;top:210px;width:220px;height:200px', g);
+  const gb = el('div', 'card', '<svg width="220" height="190" viewBox="0 0 220 190"><rect x="2" y="2" width="216" height="186" rx="14" fill="#9BBC0F" stroke="#0F380F" stroke-width="4"/></svg>', 'left:70px;top:190px;width:220px;height:190px', g);
   enter(gb, T0(k) + 0.05, { y: 40, opacity: 0, rotationX: -40 }, 0.6); cue(T0(k) + 0.1, 'whoosh-soft', 0.3);
-  const b = pix(pic('back', 110, 222, 176, g, { h: 176, fit: 'contain', css: 'background:transparent;box-shadow:none;mix-blend-mode:multiply' }));
+  const b = pix(pic('back', 100, 205, 160, g, { h: 160, fit: 'contain', css: 'background:transparent;box-shadow:none;mix-blend-mode:multiply' }));
   enter(b, T0(k) + 0.3, { scale: 0.6, opacity: 0 }, 0.5, 'back.out(1.6)');
-  bracket(sv, 150, 240, 110, 120, W(k, 1).s - 0.05, { width: 3, color: RED });
-  tag('Pokémon Red & Green · 1996', 0, 420, W(k, 5).s, g, { ltr: true, css: 'left:50%;transform:translateX(-50%)' });
-  say(k, 0, 3, { y: 128, size: 28, hero: { 1: 34 } });
-  say(k, 4, 8, { y: 456, size: 22, hero: { 7: 27 } });
+  bracket(sv, 136, 222, 104, 110, W(k, 1).s - 0.05, { width: 3, color: RED });
+  tag('Pokémon Red & Green · 1996', 0, 392, W(k, 5).s, g, { ltr: true, css: 'left:50%;transform:translateX(-50%)' });
+  sayN(k, 0, 3, { y: 128, size: 24, hero: { 1: 30 } });
+  say(k, 4, 8, { y: 440, size: 22, hero: { 7: 27 } });
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1);
 }
 
@@ -167,10 +164,10 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
 {
   const k = 9, g = group(T0(k) - 0.1, T1(k) + 0.1);
   tg(k);
-  const a = el('div', 'card tw', '<div style="position:absolute;left:0;right:0;top:12px;text-align:center;font-size:40px;font-weight:800;color:#FFD84A">ピカ</div><div dir="ltr" style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:16px;font-weight:700;color:#9BFFC2">pika ⚡</div>', 'left:190px;top:236px;width:130px;height:100px', g);
+  const a = el('div', 'card tw', '<div style="position:absolute;left:0;right:0;top:12px;text-align:center;font-size:40px;font-weight:800;color:#FFD84A">ピカ</div><div dir="ltr" style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:16px;font-weight:700;color:#9BFFC2">pika ⚡</div>', 'left:210px;top:236px;width:110px;height:100px', g);
   enter(a, W(k, 1).s - 0.15, { x: 50, opacity: 0, scale: 0.7 }, 0.5, 'back.out(1.7)'); cue(W(k, 1).s, 'pop', 0.35);
-  const plus = word('+', 166, 262, 34, W(k, 5).s - 0.2, { ltr: true, kash: false });
-  const c = el('div', 'card tw', '<div style="position:absolute;left:0;right:0;top:12px;text-align:center;font-size:40px;font-weight:800;color:#FFFFFF">チュウ</div><div dir="ltr" style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:16px;font-weight:700;color:#9BFFC2">chu</div>', 'left:30px;top:236px;width:130px;height:100px', g);
+  const plus = word('+', 171, 262, 30, W(k, 5).s - 0.2, { ltr: true, kash: false });
+  const c = el('div', 'card tw', '<div style="position:absolute;left:0;right:0;top:12px;text-align:center;font-size:30px;font-weight:800;color:#FFFFFF;white-space:nowrap;top:18px">チュウ</div><div dir="ltr" style="position:absolute;left:0;right:0;top:64px;text-align:center;font-size:16px;font-weight:700;color:#9BFFC2">chu</div>', 'left:40px;top:236px;width:110px;height:100px', g);
   enter(c, W(k, 5).s - 0.15, { x: -50, opacity: 0, scale: 0.7 }, 0.5, 'back.out(1.7)'); cue(W(k, 5).s, 'pop', 0.35);
   tl.to(c, { scale: 0.86, duration: 0.4, ease: 'back.out(2)' }, W(k, 7).s);
   const nm = word('Pikachu', 0, 352, 34, W(k, 8).s, { ltr: true, kash: false, css: 'left:0;right:0;text-align:center' });
@@ -183,14 +180,14 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
 {
   const k = 10, g = group(T0(k) - 0.1, T1(k) + 0.1);
   tg(k);
-  const ch = pic('chip', 180, 230, 140, g);   // 93 high
+  const ch = pic('chip', 180, 244, 140, g);   // 93 high
   enter(ch, T0(k) + 0.05, { x: 50, opacity: 0 }, 0.5);
-  const pk = pic('pika', 40, 214, 124, g, { h: 124 });
+  const pk = pic('pika', 40, 228, 124, g, { h: 124 });
   enter(pk, T0(k) + 0.2, { x: -50, opacity: 0 }, 0.5);
-  tag('Satoshi Tajiri', 0, 356, W(k, 2).s, g, { ltr: true, css: 'left:50%;transform:translateX(-50%)' });
+  tag('Satoshi Tajiri', 0, 366, W(k, 2).s, g, { ltr: true, css: 'left:50%;transform:translateX(-50%)', out: W(k, 6).s - 0.2 });
   tl.to(ch, { opacity: 0, x: 40, rotation: 8, filter: 'blur(6px)', duration: 0.45, ease: 'power2.in' }, W(k, 6).s - 0.1); cue(W(k, 6).s, 'whoosh-soft', 0.35);
   tl.to(pk, { x: 70, scale: 1.25, duration: 0.6, ease: 'expo.inOut' }, W(k, 6).s);
-  const lab = el('div', 'card tw', '<div dir="ltr" style="position:absolute;left:0;right:0;top:9px;text-align:center;font-size:15px;font-weight:800;color:#2EE86B">Mouse Pokémon</div>', 'left:220px;top:236px;width:120px;height:38px', g);
+  const lab = el('div', 'card tw', '<div dir="ltr" style="position:absolute;left:0;right:0;top:9px;text-align:center;font-size:15px;font-weight:800;color:#2EE86B">Mouse Pokémon</div>', 'left:120px;top:370px;width:120px;height:38px', g);
   enter(lab, W(k, 7).s - 0.05, { scale: 0.4, opacity: 0, rotation: -8 }, 0.45, 'back.out(2)'); cue(W(k, 7).s, 'impact', 0.35);
   say(k, 0, 5, { y: 128, size: 23, hero: { 3: 28 } });
   say(k, 6, 7, { y: 432, size: 32, hero: { 7: 42 } });
@@ -203,10 +200,10 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
   tg(k);
   const o = pic('old', 190, 216, 130, g);   // 130 high
   enter(o, T0(k) + 0.05, { x: 50, opacity: 0 }, 0.5); sweep(o, W(k, 3).s);
-  tag('1997', 0, 354, T0(k) + 0.4, g, { ltr: true, css: 'left:255px;transform:translateX(-50%)' });
+  tag('1997', 0, 362, T0(k) + 0.4, g, { ltr: true, css: 'left:255px;transform:translateX(-50%)' });
   const n = pic('anime', 40, 216, 128, g);   // 563x579 -> 132 high
   enter(n, W(k, 1).s - 0.1, { x: -50, opacity: 0, scaleX: 1.3 }, 0.6, 'expo.out'); cue(W(k, 1).s, 'whoosh-soft', 0.3);
-  tag('الأنمي', 0, 356, W(k, 1).s + 0.2, g, { css: 'left:104px;transform:translateX(-50%)' });
+  tag('الأنمي', 0, 362, W(k, 1).s + 0.2, g, { css: 'left:104px;transform:translateX(-50%)' });
   tl.to(o, { scaleX: 1.08, duration: 0.3, yoyo: true, repeat: 1, ease: 'sine.inOut' }, W(k, 3).s);
   say(k, 0, 1, { y: 128, size: 28, hero: { 1: 36 } });
   say(k, 2, 6, { y: 432, size: 25, hero: { 3: 31 } });
@@ -217,11 +214,10 @@ const MON = (c) => '<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 
 {
   const k = 12, g = group(T0(k) - 0.1, T1(k) + 0.1);
   tg(k);
-  const c = pic('clef', 190, 218, 130, g, { h: 130 });
+  const c = pic('clef', 204, 218, 116, g, { h: 116 });
   enter(c, T0(k) + 0.05, { x: 50, opacity: 0 }, 0.5); cue(T0(k) + 0.1, 'whoosh-soft', 0.3);
-  tag('Clefairy', 0, 356, T0(k) + 0.4, g, { ltr: true, css: 'left:255px;transform:translateX(-50%)' });
-  const vs = word('VS', 162, 266, 22, W(k, 2).s, { ltr: true, kash: false, hero: false });
-  const p = pic('pika', 40, 218, 130, g, { h: 130 });
+  tag('Clefairy', 0, 348, T0(k) + 0.4, g, { ltr: true, css: 'left:255px;transform:translateX(-50%)' });
+  const p = pic('pika', 40, 218, 116, g, { h: 116 });
   enter(p, W(k, 2).s, { x: -50, opacity: 0 }, 0.5);
   tl.to([c], { opacity: 0.3, filter: 'grayscale(1)', scale: 0.9, duration: 0.4 }, W(k, 8).s - 0.1);
   tl.to(p, { scale: 1.15, duration: 0.5, ease: 'back.out(2)' }, W(k, 8).s - 0.1); cue(W(k, 8).s, 'shimmer', 0.4);

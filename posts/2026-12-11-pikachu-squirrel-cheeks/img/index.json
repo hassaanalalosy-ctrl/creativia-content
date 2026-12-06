@@ -1,163 +1,86 @@
 [
   {
-    "name": "f1",
-    "file": "f1.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/4/4a/0025Pikachu.png/revision/latest?cb=20260203145744",
-    "source": "https://pokemon.fandom.com/wiki/File:0025Pikachu.png",
-    "bytes": 91010
+    "name": "bk",
+    "file": "bk.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/e/e8/0025Pikachu_Back_I.png/revision/latest?cb=20090106230358",
+    "source": "https://pokemon.fandom.com/wiki/File:0025Pikachu Back I.png",
+    "bytes": 232
   },
   {
-    "name": "s1-1",
-    "file": "s1-1.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/f/f1/0862_Pok%C3%A9mon_Journeys_render.png/revision/latest?cb=20261019160405",
-    "source": "https://pokemon.fandom.com/wiki/File:0862 Pokémon Journeys render.png",
-    "bytes": 102770
+    "name": "cl",
+    "file": "cl.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/b/b7/0035Clefairy.png/revision/latest?cb=20260203100142",
+    "source": "https://pokemon.fandom.com/wiki/File:0035Clefairy.png",
+    "bytes": 28034
   },
   {
-    "name": "s1-2",
-    "file": "s1-2.jpg",
+    "name": "cl2-1",
+    "file": "cl2-1.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/b/b7/0035Clefairy.png/revision/latest?cb=20260203100142",
+    "source": "https://pokemon.fandom.com/wiki/File:0035Clefairy.png",
+    "bytes": 28034
+  },
+  {
+    "name": "cl2-2",
+    "file": "cl2-2.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/b/ba/0035Clefairy_E_Shiny.gif/revision/latest?cb=20180622193421",
+    "source": "https://pokemon.fandom.com/wiki/File:0035Clefairy E Shiny.gif",
+    "bytes": 11656
+  },
+  {
+    "name": "cl2-3",
+    "file": "cl2-3.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/4/4d/0035Clefairy_Back_I.png/revision/latest?cb=20180108034053",
+    "source": "https://pokemon.fandom.com/wiki/File:0035Clefairy Back I.png",
+    "bytes": 212
+  },
+  {
+    "name": "rt",
+    "file": "rt.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/a/aa/0019Rattata.png/revision/latest?cb=20260203092038",
+    "source": "https://pokemon.fandom.com/wiki/File:0019Rattata.png",
+    "bytes": 31346
+  },
+  {
+    "name": "rc",
+    "file": "rc.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/b/b0/0026Raichu.png/revision/latest?cb=20260203093232",
+    "source": "https://pokemon.fandom.com/wiki/File:0026Raichu.png",
+    "bytes": 27588
+  },
+  {
+    "name": "og-1",
+    "file": "og-1.jpg",
     "url": "https://static.wikia.nocookie.net/pokemon/images/d/d3/Red_Pikachu_Clefairy_PPM.png/revision/latest?cb=20241129100602",
     "source": "https://pokemon.fandom.com/wiki/File:Red Pikachu Clefairy PPM.png",
     "bytes": 50234
   },
   {
-    "name": "s1-3",
-    "file": "s1-3.jpg",
+    "name": "og-2",
+    "file": "og-2.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/f/f1/0862_Pok%C3%A9mon_Journeys_render.png/revision/latest?cb=20261019160405",
+    "source": "https://pokemon.fandom.com/wiki/File:0862 Pokémon Journeys render.png",
+    "bytes": 102770
+  },
+  {
+    "name": "og-3",
+    "file": "og-3.jpg",
     "url": "https://static.wikia.nocookie.net/pokemon/images/b/ba/Red_Pikachu_Adventures_colorized_Mato.png/revision/latest?cb=20210429154138",
     "source": "https://pokemon.fandom.com/wiki/File:Red Pikachu Adventures colorized Mato.png",
     "bytes": 58784
   },
   {
-    "name": "s1-4",
-    "file": "s1-4.jpg",
+    "name": "og-4",
+    "file": "og-4.jpg",
     "url": "https://static.wikia.nocookie.net/pokemon/images/e/ed/227-Mega_HZ_render.png/revision/latest?cb=20261026165216",
     "source": "https://pokemon.fandom.com/wiki/File:227-Mega HZ render.png",
     "bytes": 168506
   },
   {
-    "name": "s1-5",
-    "file": "s1-5.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/3/3b/Red%27s_Mother_%28Origins_Artwork%29.jpg/revision/latest?cb=20131127184940",
-    "source": "https://pokemon.fandom.com/wiki/File:Red's Mother (Origins Artwork).jpg",
-    "bytes": 13932
-  },
-  {
-    "name": "s1-6",
-    "file": "s1-6.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/3/39/Giovanni_Adventures_Red%2C_Green_%26_Blue_arc.png/revision/latest?cb=20201227123941",
-    "source": "https://pokemon.fandom.com/wiki/File:Giovanni Adventures Red, Green & Blue arc.png",
-    "bytes": 36434
-  },
-  {
-    "name": "s2-1",
-    "file": "s2-1.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/4/4c/UK-_GIGANTAMAX_Pikachu_-_Pok%C3%A9mon_Journeys_-_Official_Clip/revision/latest?cb=20210423193712",
-    "source": "https://pokemon.fandom.com/wiki/File:UK- GIGANTAMAX Pikachu - Pokémon Journeys - Official Clip",
-    "bytes": 17968
-  },
-  {
-    "name": "s2-2",
-    "file": "s2-2.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/3/36/The_Electric_Tale_of_Pikachu_volume_2_Gary_artwork.png/revision/latest?cb=20201116211644",
-    "source": "https://pokemon.fandom.com/wiki/File:The Electric Tale of Pikachu volume 2 Gary artwork.png",
-    "bytes": 199706
-  },
-  {
-    "name": "s2-3",
-    "file": "s2-3.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/d/d0/Ash_Pikachu_Anime.png/revision/latest?cb=20110526013016",
-    "source": "https://pokemon.fandom.com/wiki/File:Ash Pikachu Anime.png",
-    "bytes": 13162
-  },
-  {
-    "name": "s2-4",
-    "file": "s2-4.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/6/60/Maichu_-_Gigantamax_Form_VMAX.png/revision/latest?cb=20230404234429",
-    "source": "https://pokemon.fandom.com/wiki/File:Maichu - Gigantamax Form VMAX.png",
-    "bytes": 222352
-  },
-  {
-    "name": "s2-5",
-    "file": "s2-5.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/9/98/Pok%C3%A9mon_Sword_%26_Shield_Leon_and_Charizard_artwork.png/revision/latest?cb=20240814141340",
-    "source": "https://pokemon.fandom.com/wiki/File:Pokémon Sword & Shield Leon and Charizard artwork.png",
-    "bytes": 3144662
-  },
-  {
-    "name": "s2-6",
-    "file": "s2-6.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/8/81/The_Electric_Tale_of_Pikachu_volume_3_Pikachu_artwork.png/revision/latest?cb=20201116211703",
-    "source": "https://pokemon.fandom.com/wiki/File:The Electric Tale of Pikachu volume 3 Pikachu artwork.png",
-    "bytes": 26930
-  },
-  {
-    "name": "s3-1",
-    "file": "s3-1.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/4/4d/0129Magikarp_Back_I.png/revision/latest?cb=20240904021827",
-    "source": "https://pokemon.fandom.com/wiki/File:0129Magikarp Back I.png",
-    "bytes": 204
-  },
-  {
-    "name": "s3-2",
-    "file": "s3-2.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/1/15/0088Grimer_Back_I.png/revision/latest?cb=20240801130159",
-    "source": "https://pokemon.fandom.com/wiki/File:0088Grimer Back I.png",
-    "bytes": 246
-  },
-  {
-    "name": "s3-3",
-    "file": "s3-3.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/5/59/0150Mewtwo_Back_I.png/revision/latest?cb=20240803031320",
-    "source": "https://pokemon.fandom.com/wiki/File:0150Mewtwo Back I.png",
-    "bytes": 230
-  },
-  {
-    "name": "s3-4",
-    "file": "s3-4.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/9/9f/0127Pinsir_Back_I.png/revision/latest?cb=20240802003310",
-    "source": "https://pokemon.fandom.com/wiki/File:0127Pinsir Back I.png",
-    "bytes": 218
-  },
-  {
-    "name": "s3-5",
-    "file": "s3-5.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/1/1d/0081Magnemite_Back_I.png/revision/latest?cb=20240904012711",
-    "source": "https://pokemon.fandom.com/wiki/File:0081Magnemite Back I.png",
-    "bytes": 136
-  },
-  {
-    "name": "s3-6",
-    "file": "s3-6.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/2/2f/0149Dragonite_Back_I.png/revision/latest?cb=20240801013017",
-    "source": "https://pokemon.fandom.com/wiki/File:0149Dragonite Back I.png",
-    "bytes": 220
-  },
-  {
-    "name": "s4-1",
-    "file": "s4-1.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/e/ee/Pok%C3%A9mon_FireRed_Version_Japan_box_art.jpg/revision/latest?cb=20240614230158",
-    "source": "https://pokemon.fandom.com/wiki/File:Pokémon FireRed Version Japan box art.jpg",
-    "bytes": 267060
-  },
-  {
-    "name": "s4-2",
-    "file": "s4-2.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/8/89/Pok%C3%A9mon_LeafGreen_Version_Japan_box_art.jpg/revision/latest?cb=20240614230215",
-    "source": "https://pokemon.fandom.com/wiki/File:Pokémon LeafGreen Version Japan box art.jpg",
-    "bytes": 254912
-  },
-  {
-    "name": "s4-3",
-    "file": "s4-3.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/5/59/Pok%C3%A9mon_Art_Academy_Japanese_Boxart.jpg/revision/latest?cb=20140501210424",
-    "source": "https://pokemon.fandom.com/wiki/File:Pokémon Art Academy Japanese Boxart.jpg",
-    "bytes": 263434
-  },
-  {
-    "name": "s4-4",
-    "file": "s4-4.jpg",
-    "url": "https://static.wikia.nocookie.net/pokemon/images/3/32/Pok%C3%A9mon_%2B_Nobunaga%27s_Ambition_Boxart.png/revision/latest?cb=20210315231515",
-    "source": "https://pokemon.fandom.com/wiki/File:Pokémon + Nobunaga's Ambition Boxart.png",
-    "bytes": 663684
+    "name": "og-5",
+    "file": "og-5.jpg",
+    "url": "https://static.wikia.nocookie.net/pokemon/images/9/96/Misty_Adventures_Red%2C_Green_%26_Blue_arc.png/revision/latest?cb=20201227123956",
+    "source": "https://pokemon.fandom.com/wiki/File:Misty Adventures Red, Green & Blue arc.png",
+    "bytes": 34514
   }
 ]

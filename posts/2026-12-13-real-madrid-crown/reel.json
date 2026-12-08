@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-13-real-madrid-crown",
+ "topic": "Why the Real Madrid crest has a crown and a purple band: founded 1902 as Madrid FC with an interlaced MCF monogram; 1908 letters put in a circle; 29 June 1920 King Alfonso XIII granted the 'Real' title and the royal crown went on the crest; 1931 Spain became a republic, the crown and Real title were removed and a mulberry band (the colour of Castile) was added in its place; 1941 crown and title returned, crest in full colour with gold for the first time, but the band stayed and is still there today (now closer to blue)",
+ "category": "هوية بصرية · كرة قدم",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شعار",
+ "music": "assets/music/hitslab-upbeat-upbeat-music-300654.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.2,
+ "sources": [
+  "https://www.realmadrid.com/ar-AE/news/club/latest-news/se-cumplen-106-anos-desde-que-el-club-recibio-el-titulo-de-real-29-06-2026",
+  "https://footyheadlines.com/2017/03/real-madrid-crest-history.html",
+  "https://www.symbols.com/symbol/real-madrid-cf-crest",
+  "https://www.90min.com/posts/real-madrid-badge-history"
+ ],
+ "images": {
+  "now": "posts/2026-12-13-real-madrid-crown/img/now.png",
+  "m1902": "posts/2026-12-13-real-madrid-crown/img/c1908.jpg",
+  "m1908": "posts/2026-12-13-real-madrid-crown/img/c1920.jpg",
+  "m1920": "posts/2026-12-13-real-madrid-crown/img/c1931.jpg",
+  "m1931": "posts/2026-12-13-real-madrid-crown/img/c1941.jpg",
+  "m1941": "posts/2026-12-13-real-madrid-crown/img/c7.jpg",
+  "evo": "posts/2026-12-13-real-madrid-crown/img/c1902.jpg",
+  "king": "posts/2026-12-13-real-madrid-crown/img/king.jpg",
+  "bern": "posts/2026-12-13-real-madrid-crown/img/bern.jpg",
+  "cast": "posts/2026-12-13-real-madrid-crown/img/cast-2.jpg",
+  "villalar": "posts/2026-12-13-real-madrid-crown/img/cast-3.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت التاج فوق شعار ريال مدريد؟ جان مشال عشر سنين!",
+   "dur": 3,
+   "voice": "لاحَظِت التّاج فوق شِعار ريال مَدريد؟ كان مَشال عَشِر سِنين!"
+  },
+  {
+   "say": "النادي تأسس سنة ألف وتسعمية واثنين، واسمه مدريد بس.",
+   "dur": 3,
+   "voice": "النّادي تأسَّس سَنة ألف وتِسعِمية واثنين، واسمَه مَدريد بَس."
+  },
+  {
+   "say": "وشعاره جان ثلاث حروف متشابكة، بدون تاج.",
+   "dur": 3,
+   "voice": "وشِعارَه كان ثَلاث حُروف مِتشابكة، بِدون تاج."
+  },
+  {
+   "say": "وبعدين الحروف انحطت بدائرة، مثل اللي تشوفه اليوم.",
+   "dur": 3,
+   "voice": "وبَعدين الحُروف انحَطَّت بدائِرة، مِثل اللي تشوفَه اليوم."
+  },
+  {
+   "say": "سنة ألف وتسعمية وعشرين، الملك ألفونسو الثالث عشر انطاهم هدية.",
+   "dur": 3,
+   "voice": "سَنة ألف وتِسعِمية وعِشرين، المَلِك ألفونسو الثّالِث عَشَر إنطاهُم هَدِيّة."
+  },
+  {
+   "say": "لقب ريال، يعني ملكي، والتاج الملكي فوق الشعار.",
+   "dur": 3,
+   "voice": "لَقَب ريال، يَعني مَلَكي، والتّاج المَلَكي فوق الشِّعار."
+  },
+  {
+   "say": "بس سنة ألف وتسعمية وواحد وثلاثين، إسبانيا صارت جمهورية.",
+   "dur": 3,
+   "voice": "بَس سَنة ألف وتِسعِمية وواحِد وثَلاثين، إسبانيا صارَت جُمهورية."
+  },
+  {
+   "say": "فالنادي شال التاج، ورجع اسمه مدريد بس.",
+   "dur": 3,
+   "voice": "فالنّادي شال التّاج، ورِجَع اسمَه مَدريد بَس."
+  },
+  {
+   "say": "وبمكان التاج، حطوا شريط بنفسجي: لون منطقة قشتالة.",
+   "dur": 3,
+   "voice": "وبمَكان التّاج، حَطّوا شَريط بَنَفسَجي: لَون مَنطِقة قَشتالة."
+  },
+  {
+   "say": "وسنة ألف وتسعمية وواحد وأربعين، رجع التاج ورجع اللقب.",
+   "dur": 3,
+   "voice": "وسَنة ألف وتِسعِمية وواحِد وأربَعين، رِجَع التّاج ورِجَع اللَّقَب."
+  },
+  {
+   "say": "والشعار صار ملون، والذهبي بيه لأول مرة.",
+   "dur": 3,
+   "voice": "والشِّعار صار مِلَوَّن، والذَّهَبي بيه لأوَّل مَرّة."
+  },
+  {
+   "say": "بس الشريط البنفسجي؟ ما شالوه!",
+   "dur": 3,
+   "voice": "بَس الشَّريط البَنَفسَجي؟ ما شالوه!"
+  },
+  {
+   "say": "ظل بالشعار لليوم، بس لونه صار أقرب للأزرق.",
+   "dur": 3,
+   "voice": "ظَلّ بالشِّعار لليوم، بَس لَونَه صار أقرَب للأزرَق."
+  },
+  {
+   "say": "يعني هالشريط اللي تشوفه… أثر السنين اللي جان بيها بلا تاج.",
+   "dur": 3,
+   "voice": "يَعني هالشَّريط اللي تشوفَه… أثَر السِّنين اللي كان بيها بِلا تاج."
+  },
+  {
+   "say": "إنت تحب الشعار القديم لو الحالي؟",
+   "dur": 3,
+   "voice": "إنتَ تحِبّ الشِّعار القَديم لو الحالي؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": ""
+}

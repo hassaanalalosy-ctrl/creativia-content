@@ -1,6 +1,6 @@
 # Run procedure (scheduled task, once a day at 09:34 Baghdad)
 
-Goal: keep the next 7 days filled, **one post every day** at **21:00 Asia/Baghdad** (Metricool paid plan, no monthly cap). Instagram + Facebook + **TikTok** (TikTok connected 5 Dec 2026; same plan, every feed post and every extra post also goes to TikTok; stories do not).
+Goal: keep the next 7 days filled, **one post every day** at **21:00 Asia/Baghdad** (Metricool paid plan, no monthly cap). Instagram + Facebook + **TikTok** (TikTok connected 5 Dec 2026; same plan, but ONLY REELS (videos) go to TikTok: owner 8 Dec 2026, no carousels and no single-image posts on TikTok; stories do not).
 Each run creates **at most one slot post (with its two stories) plus at most one extra post** (see Extra posts). Do not edit or delete anything else in Metricool.
 
 ## 1. Setup
@@ -57,9 +57,9 @@ Call createScheduledPost with blogId 7656023, date `<slot>T21:00:00+03:00`, and 
   - New-post alert at `<slot>T21:15:00+03:00`: same, with `story-alert.png`.
   - If the slot date is today and 13:00 has passed, skip the fact story for that day.
 - **Publish directly (owner approved, no review): `"draft": false, "autoPublish": true`.** The post goes live on its own at the scheduled time.
-- **TikTok (owner, 5 Dec 2026): one MORE createScheduledPost for every feed/extra post, same date and time, TikTok only** (a separate post, so the Instagram/Facebook post is never touched): `providers` = `[{"network":"tiktok"}]`, same `text` (caption) with ` #fyp` added at the end, `tiktokData` = `{"title":"<the hook line, max 90 chars>","privacyOption":"PUBLIC_TO_EVERYONE","disableComment":false,"disableDuet":false,"disableStitch":false,"commercialContentThirdParty":false,"commercialContentOwnBrand":false,"autoAddMusic":false,"isAigc":true}` (AI label ON for videos, owner 5 Dec 2026; the title is REQUIRED or Metricool refuses).
+- **TikTok (owner, 5 Dec 2026; videos only since 8 Dec 2026): one MORE createScheduledPost for every REEL (never for carousel or single-image posts), same date and time, TikTok only** (a separate post, so the Instagram/Facebook post is never touched): `providers` = `[{"network":"tiktok"}]`, same `text` (caption) with ` #fyp` added at the end, `tiktokData` = `{"title":"<the hook line, max 90 chars>","privacyOption":"PUBLIC_TO_EVERYONE","disableComment":false,"disableDuet":false,"disableStitch":false,"commercialContentThirdParty":false,"commercialContentOwnBrand":false,"autoAddMusic":false,"isAigc":true}` (AI label ON for videos, owner 5 Dec 2026; the title is REQUIRED or Metricool refuses).
   - Reel: same pinned `reel.mp4` and `videoThumbnailUrl` (`reel-cover.jpg`).
-  - Carousel/single: TikTok photo posts take **JPG, not PNG**: convert the slides (`ffmpeg -i NN.png -q:v 2 NN.jpg` into `posts/<id>/slides-jpg/`), commit, and use their pinned raw URLs in order; set `"autoAddMusic": true` and `"photoCoverIndex": 0`.
+  - Carousel/single: NOT on TikTok (owner, 8 Dec 2026). Skip the TikTok copy entirely.
   - No TikTok for stories. The extra-post weekly limit counts the pair (Instagram/Facebook + TikTok) as one post.
 
 ### Replacing images of an existing post

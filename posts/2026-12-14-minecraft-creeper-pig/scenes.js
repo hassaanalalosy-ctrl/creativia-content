@@ -20,7 +20,7 @@ const year = (text, y, t, size, o) => word(text, 0, y, size || 58, t, Object.ass
   const c = sprite('creeper', 125, 190, 110, g);   // 212 high (190..402)
   tl.fromTo(c, { scale: 1.06 }, { scale: 1, duration: 2.2, ease: 'power2.out', immediateRender: true }, 0);
   scribble(sv, 180, 240, 40, 34, W(k, 2).s - 0.05, { width: 3.5, color: GOLD });
-  const p = sprite('pig', 50, 292, 90, g);   // 84 high
+  const p = sprite('pig', 14, 300, 92, g);   // 85 high (x 14..106, creeper starts at 125)
   tl.set(p, { opacity: 0 }, 0);
   enter(p, W(k, 4).s - 0.05, { scale: 0.5, opacity: 0, rotation: -10 }, 0.5, 'back.out(1.6)'); cue(W(k, 4).s, 'pop', 0.35);
   say(k, 0, 2, { y: 126, size: 26, hero: { 2: 34 } });
@@ -199,7 +199,7 @@ const year = (text, y, t, size, o) => word(text, 0, y, size || 58, t, Object.ass
   enter(c, T0(k) + 0.05, { x: 50, opacity: 0, scale: 0.8 }, 0.5);
   const p = sprite('pig', 40, 290, 120, g);   // 111 high (290..401)
   enter(p, W(k, 5).s - 0.1, { x: -50, opacity: 0, scale: 0.8 }, 0.55, 'back.out(1.5)'); cue(W(k, 5).s, 'pop', 0.35);
-  path(sv, 'M164 344 L184 344 M164 356 L184 356', W(k, 6).s - 0.1, 0.3, { width: 4, color: GOLD });
+  path(sv, 'M167 344 L183 344 M167 356 L183 356', W(k, 6).s - 0.1, 0.3, { width: 4, color: GOLD });
   tl.to(p, { scale: 1.08, duration: 0.4, ease: 'back.out(2)' }, W(k, 7).s - 0.1);
   sayN(k, 0, 4, { y: 130, size: 22, hero: { 2: 28, 3: 28 } });
   say(k, 5, 7, { y: 440, size: 28, hero: { 6: 35, 7: 35 } });

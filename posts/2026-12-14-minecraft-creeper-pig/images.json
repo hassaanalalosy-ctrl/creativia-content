@@ -1,0 +1,11 @@
+[
+ {"name": "creeper", "wiki": "Creeper_(Minecraft)"},
+ {"name": "notch", "wiki": "Markus_Persson"},
+ {"name": "movie", "wiki": "A_Minecraft_Movie"},
+ {"name": "mc", "wiki": "Minecraft"},
+ {"name": "mwcreeper", "search": "Creeper", "site": "minecraft.wiki", "n": 5},
+ {"name": "mwpig", "search": "Pig", "site": "minecraft.wiki", "n": 5},
+ {"name": "mwlogo", "search": "Minecraft logo", "site": "minecraft.wiki", "n": 3},
+ {"name": "mwold", "search": "Creeper classic texture early", "site": "minecraft.wiki", "n": 3},
+ {"name": "jeb", "wiki": "Jens_Bergensten"}
+]

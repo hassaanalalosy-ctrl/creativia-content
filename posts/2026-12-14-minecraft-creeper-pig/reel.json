@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-14-minecraft-creeper-pig",
+ "topic": "Why the Minecraft Creeper looks like that: on 20 Aug 2009 Notch tried to make a pig and accidentally mixed up the model's height and width (length/height), so the pig stood tall on four feet; the model looked creepy and looked at the player, so he kept it as a monster, gave it a green texture and aggressive AI; a friend suggested it explode; Notch called it 'a mistake' in 2012 documentary; its face is in the A of the Minecraft logo; Oct 2025 Mojang's Jens Bergensten said they probably would not add it today (controversial), Notch agreed (random destruction you can't control is anti-fun).",
+ "category": "هوية بصرية · ألعاب",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شخصية",
+ "music": "assets/music/kulakovka-upbeat-funk-614901.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 3.0,
+ "sources": [
+  "https://www.minecraft.net/en-us/article/meet-creeper",
+  "https://en.wikipedia.org/wiki/Creeper_(Minecraft)",
+  "https://kotaku.com/the-history-of-the-creeper-minecrafts-most-infamous-mo-1789304071",
+  "https://www.gamesradar.com/games/minecraft/minecraft-devs-probably-would-not-add-the-creeper-to-the-game-today-admits-mojang-ceo-because-it-would-be-so-controversial",
+  "https://www.gamesradar.com/games/adventure/minecraft-creator-notch-says-the-creeper-was-anti-fun-backs-mojang-lead-who-thinks-it-probably-wouldnt-be-added-today-i-tried-to-fix-the-creeper"
+ ],
+ "images": {
+  "creeper": "posts/2026-12-14-minecraft-creeper-pig/img/creeper.png",
+  "pig": "posts/2026-12-14-minecraft-creeper-pig/img/mwpig-1.png",
+  "head": "posts/2026-12-14-minecraft-creeper-pig/img/mwcreeper-4.png",
+  "charged": "posts/2026-12-14-minecraft-creeper-pig/img/mwcreeper-5.png",
+  "notch": "posts/2026-12-14-minecraft-creeper-pig/img/notch.jpg",
+  "jeb": "posts/2026-12-14-minecraft-creeper-pig/img/jeb.jpg",
+  "logo": "posts/2026-12-14-minecraft-creeper-pig/img/logo.png"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت شكل الكريبر؟ هذا خنزير طلع غلط!",
+   "dur": 3,
+   "voice": "لاحَظِت شَكِل الكْرِيبَر؟ هَذا خِنزير طِلَع غَلَط!"
+  },
+  {
+   "say": "سنة ألفين وتسعة، نوتش يسوي لعبة اسمها ماينكرافت.",
+   "dur": 3,
+   "voice": "سَنة ألفَين وتِسعة، نوتش يْسَوّي لُعبة اسمها ماينكرافت."
+  },
+  {
+   "say": "وجان يريد يضيف خنزير بسيط يمشي على أربع.",
+   "dur": 3,
+   "voice": "وكان يريد يُضيف خِنزير بَسيط يِمشي عَلى أَربَع."
+  },
+  {
+   "say": "بس غلط بسيط بالبرمجة، خلط بين الطول والعرض.",
+   "dur": 3,
+   "voice": "بَس غَلَط بَسيط بالبَرمَجة، خَلَط بَين الطّول والعَرض."
+  },
+  {
+   "say": "الخنزير وكف طويل، بدل ما يكون ممدود.",
+   "dur": 3,
+   "voice": "الخِنزير وَقَف طَويل، بَدَل ما يِكون مَمدود."
+  },
+  {
+   "say": "شكله طلع مخيف، حتى صار يطالع باللاعب.",
+   "dur": 3,
+   "voice": "شَكلَه طِلَع مُخيف، حَتّى صار يِطالِع باللّاعِب."
+  },
+  {
+   "say": "نوتش قرر يخليه، ويسويه وحش.",
+   "dur": 3,
+   "voice": "نوتش قَرَّر يْخَلّيه، ويْسَوّيه وَحش."
+  },
+  {
+   "say": "وصديقه كاله: يصير حلو لو ينفجر!",
+   "dur": 3,
+   "voice": "وصَديقَه قالَه: يِصير حِلو لو يِنفِجِر!"
+  },
+  {
+   "say": "وهيچ ولد الكريبر: أخضر، وجهه مخيف، وينفجر قريب منك.",
+   "dur": 3,
+   "voice": "وهَيچ وِلَد الكْرِيبَر: أَخضَر، وَجهَه مُخيف، ويِنفِجِر قَريب مِنَّك."
+  },
+  {
+   "say": "ونوتش نفسه سماه سنة ألفين واثني عشر، غلطة.",
+   "dur": 3,
+   "voice": "ونوتش نَفسَه سَمّاه سَنة ألفَين واثنَي عَشَر، غَلطة."
+  },
+  {
+   "say": "بس اللاعبين حبوه، ووجهه دخل بشعار اللعبة.",
+   "dur": 3,
+   "voice": "بَس اللّاعِبين حَبّوه، ووَجهَه دَخَل بِشِعار اللُّعبة."
+  },
+  {
+   "say": "وسنة ألفين وخمسة وعشرين، مسؤول موجانغ كال: ممكن ما نضيفه اليوم!",
+   "dur": 3,
+   "voice": "وسَنة ألفَين وخَمسة وعِشرين، مَسؤول موجانغ قال: مُمكِن ما نُضيفَه اليوم!"
+  },
+  {
+   "say": "ونوتش وافق: التخريب العشوائي مو ممتع.",
+   "dur": 3,
+   "voice": "ونوتش وافَق: التَّخريب العَشوائي مو مُمتِع."
+  },
+  {
+   "say": "يعني من أشهر وحوش الألعاب، أصله خنزير غلطان!",
+   "dur": 3,
+   "voice": "يَعني مِن أَشهَر وُحوش الأَلعاب، أَصلَه خِنزير غَلطان!"
+  },
+  {
+   "say": "إنت تحب الكريبر لو تكرهه؟",
+   "dur": 3,
+   "voice": "إنتَ تِحِبّ الكْرِيبَر لو تِكرَهَه؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "لاحظت شكل الكريبر؟ هذا خنزير طلع غلط! ✦\n\nسنة 2009 كان ماركوس بيرسون (نوتش) يسوي لعبة ماينكرافت ويريد يضيف خنزير. بس بالبرمجة خلط بين الطول والعرض، فالخنزير وقف طويل على أربع أرجل. شكله طلع مخيف وصار يطالع باللاعب، فنوتش قرر يخليه ويسويه وحش، وبعدين صديقه اقترح ينفجر.\n\nنوتش نفسه سماه سنة 2012 «غلطة»، بس اللاعبين حبوه، ووجهه دخل بشعار ماينكرافت (بحرف A). وبأكتوبر 2025 قال جينز بيرغنستن من موجانغ إنهم ممكن ما يضيفونه اليوم لأنه يخرّب بناء اللاعب، ونوتش وافقه: التخريب العشوائي مو ممتع.\n\nيعني أيقونة اللعبة بدأت كخطأ برمجي. 🤯\n\nإنت تحب الكريبر 💚 لو تكرهه 💥؟\n\n@minecraft\nالصور: Mojang / Microsoft (ماينكرافت)، صور المطورين Wikimedia Commons\nالمصادر: Minecraft.net · Wikipedia · Kotaku · GamesRadar\n\n#كريتيفيا #ماينكرافت #ألعاب #هوية_بصرية #Minecraft #Creeper #GameDesign #Gaming"
+}

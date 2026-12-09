@@ -34,7 +34,7 @@ const year = (text, y, t, size, o) => word(text, 0, y, size || 58, t, Object.ass
   tg(k);
   const y = year('2009', 214, T0(k) + 0.05, 74);
   tl.to(y, { scale: 1.1, duration: 0.3, yoyo: true, repeat: 1, ease: 'power2.out' }, W(k, 2).s);
-  const n = pic('notch', 118, 300, 124, g, { fit: 'cover' });   // 166 high (300..466 ... trimmed)
+  const n = pic('notch', 130, 322, 100, g, { fit: 'cover' });   // 134 high (322..456)
   enter(n, W(k, 3).s - 0.1, { y: 30, opacity: 0, scale: 0.8 }, 0.5, 'back.out(1.5)'); cue(W(k, 3).s, 'pop', 0.3);
   say(k, 0, 2, { y: 128, size: 30, hero: { 2: 38 } });
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1);
@@ -126,11 +126,11 @@ const year = (text, y, t, size, o) => word(text, 0, y, size || 58, t, Object.ass
 {
   const k = 8, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
-  const c = sprite('creeper', 125, 214, 110, g);   // 212 high
+  const c = sprite('creeper', 50, 214, 100, g);   // 193 high (214..407)
   enter(c, T0(k) + 0.05, { scale: 0.6, opacity: 0, rotationY: -30 }, 0.7); sweep(c, T0(k) + 0.5);
   [['أخضر', 3, 232, '#9BFFC2'], ['وجه مخيف', 5, 292, '#EFF7F1'], ['ينفجر', 6, 352, '#FFC93C']].forEach((L, j) => {
     const t = W(k, L[1]).s - 0.05;
-    const n = el('div', 'tagx', L[0], 'right:12px;top:' + L[2] + 'px;font-size:19px;color:' + L[3], g);
+    const n = el('div', 'tagx', L[0], 'right:30px;top:' + L[2] + 'px;font-size:19px;color:' + L[3], g);
     enter(n, t, { x: 24, opacity: 0, scale: 0.6 }, 0.4, 'back.out(2)'); cue(t, 'tick', 0.3);
   });
   say(k, 0, 2, { y: 130, size: 28, hero: { 2: 36 } });
@@ -143,9 +143,9 @@ const year = (text, y, t, size, o) => word(text, 0, y, size || 58, t, Object.ass
   const k = 9, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
   const y = year('2012', 190, W(k, 3).s - 0.1, 62);
-  const n = pic('notch', 40, 266, 100, g, { fit: 'cover' });   // 134 high
+  const n = pic('notch', 44, 280, 90, g, { fit: 'cover' });   // 120 high (280..400)
   enter(n, T0(k) + 0.05, { x: 40, opacity: 0 }, 0.5);
-  const q = el('div', 'card tw', '<div dir="ltr" style="position:absolute;left:0;right:0;top:14px;text-align:center;font-size:24px;font-weight:800;color:#FF6B6B">“a mistake”</div>', 'left:150px;top:300px;width:170px;height:56px', g);
+  const q = el('div', 'card tw', '<div dir="ltr" style="position:absolute;left:0;right:0;top:14px;text-align:center;font-size:24px;font-weight:800;color:#FF6B6B">“a mistake”</div>', 'left:150px;top:316px;width:170px;height:56px', g);
   enter(q, W(k, 7).s - 0.1, { scale: 0.5, opacity: 0, rotation: -4 }, 0.5, 'back.out(1.8)'); cue(W(k, 7).s, 'pop', 0.35);
   say(k, 0, 2, { y: 130, size: 29, hero: { 2: 35 } });
   say(k, 4, 7, { y: 440, size: 25, hero: { 7: 34 } });
@@ -195,13 +195,13 @@ const year = (text, y, t, size, o) => word(text, 0, y, size || 58, t, Object.ass
 {
   const k = 13, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
-  const c = sprite('creeper', 190, 210, 100, g);   // 193 high
+  const c = sprite('creeper', 190, 220, 96, g);   // 185 high (220..405)
   enter(c, T0(k) + 0.05, { x: 50, opacity: 0, scale: 0.8 }, 0.5);
-  const p = sprite('pig', 40, 270, 130, g);   // 120 high
+  const p = sprite('pig', 40, 290, 120, g);   // 111 high (290..401)
   enter(p, W(k, 5).s - 0.1, { x: -50, opacity: 0, scale: 0.8 }, 0.55, 'back.out(1.5)'); cue(W(k, 5).s, 'pop', 0.35);
-  path(sv, 'M176 330 L188 330 M176 342 L188 342', W(k, 6).s - 0.1, 0.3, { width: 4, color: GOLD });
+  path(sv, 'M164 344 L184 344 M164 356 L184 356', W(k, 6).s - 0.1, 0.3, { width: 4, color: GOLD });
   tl.to(p, { scale: 1.08, duration: 0.4, ease: 'back.out(2)' }, W(k, 7).s - 0.1);
-  say(k, 0, 4, { y: 130, size: 24, hero: { 2: 30, 3: 30 } });
+  sayN(k, 0, 4, { y: 130, size: 22, hero: { 2: 28, 3: 28 } });
   say(k, 5, 7, { y: 440, size: 28, hero: { 6: 35, 7: 35 } });
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1, '#2EE86B');
 }
@@ -210,15 +210,15 @@ const year = (text, y, t, size, o) => word(text, 0, y, size || 58, t, Object.ass
 {
   const k = 14, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
-  const a = sprite('head', 200, 226, 110, g);
+  const a = sprite('head', 200, 262, 110, g);
   enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
-  const b = sprite('charged', 52, 226, 70, g);   // 118 high
+  const b = sprite('charged', 52, 250, 70, g);   // 118 high
   enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5);
-  tag('أحبه', 0, 358, T0(k) + 0.4, g, { css: 'left:255px;transform:translateX(-50%)' });
-  tag('أكرهه', 0, 358, T0(k) + 0.5, g, { css: 'left:87px;transform:translateX(-50%)' });
-  scribble(sv, 255, 281, 62, 66, W(k, 2).s, { width: 3, color: '#2EE86B' });
-  scribble(sv, 87, 285, 48, 66, W(k, 4).s, { width: 3, color: RED });
-  sayN(k, 0, 4, { y: 132, size: 24, hero: { 2: 30 } });
+  tag('أحبه', 0, 386, T0(k) + 0.4, g, { css: 'left:255px;transform:translateX(-50%)' });
+  tag('أكرهه', 0, 386, T0(k) + 0.5, g, { css: 'left:87px;transform:translateX(-50%)' });
+  scribble(sv, 255, 317, 62, 66, W(k, 2).s, { width: 3, color: '#2EE86B' });
+  scribble(sv, 87, 309, 48, 66, W(k, 4).s, { width: 3, color: RED });
+  sayN(k, 0, 4, { y: 132, size: 22, hero: { 2: 28 } });
   tl.to(TX, { opacity: 0, filter: 'blur(6px)', duration: 0.35, ease: 'power2.in' }, T1(k) - 0.4);
   tl.to(g, { opacity: 0, duration: 0.35 }, T1(k) - 0.35);
 }

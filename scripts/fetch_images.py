@@ -10,6 +10,8 @@ Usage: python3 scripts/fetch_images.py <post-id>
 import json, os, re, sys, urllib.parse, urllib.request
 
 LAST_META = {}
+MAX_WIDTH = 2400  # ask MediaWiki for a resized copy, not the original
+MAX_BYTES = 25 * 1024 * 1024
 
 UA = {"User-Agent": "CreativiaBot/1.0 (https://instagram.com/creativia.mag)"}
 
@@ -28,7 +30,7 @@ def api(site, **params):
 
 
 def file_url(site, title):
-    q = api(site, action="query", titles=title, prop="imageinfo", iiprop="url|size|extmetadata")
+    q = api(site, action="query", titles=title, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=MAX_WIDTH)
     pages = q.get("query", {}).get("pages", [])
     if pages and pages[0].get("imageinfo"):
         info = pages[0]["imageinfo"][0]
@@ -37,12 +39,16 @@ def file_url(site, title):
         for k in ("Artist", "LicenseShortName", "DateTimeOriginal", "ImageDescription"):
             if k in meta:
                 LAST_META[k] = re.sub(r"<[^>]+>", "", str(meta[k].get("value", ""))).strip()[:300]
-        return info["url"]
+        return info.get("thumburl") or info["url"]
     return None
 
 
 def save(out, name, url, index, src):
     data, ctype = get(url)
+    if len(data) > MAX_BYTES:  # GitHub rejects files over 100 MB; stay well under
+        print("skipped (too big)", name, len(data), url)
+        LAST_META.clear()
+        return
     ext = os.path.splitext(urllib.parse.urlparse(url).path)[1].lower() or ".jpg"
     if ext not in (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"):
         ext = ".png" if "png" in ctype else ".jpg"
@@ -71,9 +77,9 @@ def main():
                 save(out, name, e["url"], index, e["url"])
             elif "wiki" in e:
                 site = e.get("site", "en.wikipedia.org")
-                q = api(site, action="query", titles=e["wiki"], prop="pageimages", piprop="original", redirects=1)
+                q = api(site, action="query", titles=e["wiki"], prop="pageimages", piprop="thumbnail|original", pithumbsize=MAX_WIDTH, redirects=1)
                 pg = q["query"]["pages"][0]
-                url = pg.get("original", {}).get("source")
+                url = (pg.get("thumbnail") or pg.get("original") or {}).get("source")
                 if url:
                     save(out, name, url, index, "https://%s/wiki/%s" % (site, e["wiki"]))
                 else:

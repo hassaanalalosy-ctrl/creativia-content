@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-15-ucl-starball-eight",
+ "topic": "Why the UEFA Champions League starball logo has eight stars: 1992 rebrand of the European Cup; TEAM Marketing brief 'eight star teams come together' (8 teams in the first group stage); Phil Clements (Design Bridge, London) merged the European flag stars with a football, a star on each panel; you can't see 8 stars at once on a ball so he 'bodged them in'; prototype = adidas ball sprayed with star film; at the Gothenburg pitch a UEFA rep played with it and it flew out of the window: 'We lost the ball but we won the pitch'; first on-pitch appearance 25 Nov 1992 Rangers v Marseille at Ibrox; stars on the match ball since 2001 (Adidas Finale).",
+ "category": "هوية بصرية · كرة قدم",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شعار",
+ "music": "assets/music/ikoliks_aj-upbeat-upbeat-music-628248.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 3.0,
+ "sources": [
+  "https://www.champions-journal.com/1000/shooting-for-the-stars",
+  "https://www.sportbible.com/football/football-news/champions-league-logo-stars-129613-20231003",
+  "https://www.tvazteca.com/aztecadeportes/creador-logo-champions-league-busco-plasmar-obra",
+  "https://the42.ie/4036355",
+  "https://en.wikipedia.org/wiki/Adidas_Finale"
+ ],
+ "images": {
+  "star": "posts/2026-12-15-ucl-starball-eight/img/starw.png",
+  "logo": "posts/2026-12-15-ucl-starball-eight/img/logow.png",
+  "flag": "posts/2026-12-15-ucl-starball-eight/img/flag.png",
+  "ball": "posts/2026-12-15-ucl-starball-eight/img/ball-5.jpg",
+  "ball3": "posts/2026-12-15-ucl-starball-eight/img/ball-3.jpg",
+  "ibrox": "posts/2026-12-15-ucl-starball-eight/img/ibrox.jpg",
+  "cup": "posts/2026-12-15-ucl-starball-eight/img/cup.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت النجوم بشعار دوري الأبطال؟ عدها، ثمانية بالضبط!",
+   "dur": 3,
+   "voice": "لاحَظِت النُّجوم بِشِعار دَوري الأَبطال؟ عِدّها، ثَمانية بالضَّبُط!"
+  },
+  {
+   "say": "سنة ألف وتسعمية واثنين وتسعين، يويفا غيّر كأس أوروبا.",
+   "dur": 3,
+   "voice": "سَنة أَلف وتِسعمِيّة واثنَين وتِسعين، يويفا غَيَّر كأس أوروبا."
+  },
+  {
+   "say": "صار اسمها دوري الأبطال، ويحتاج شعار جديد.",
+   "dur": 3,
+   "voice": "صار اسمها دَوري الأَبطال، ويِحتاج شِعار جَديد."
+  },
+  {
+   "say": "الطلب جان واضح: ثمان فرق نجوم تتجمع.",
+   "dur": 3,
+   "voice": "الطَّلَب كان واضِح: ثَمان فِرَق نُجوم تِتجَمَّع."
+  },
+  {
+   "say": "المصمم الإنكليزي فيل كليمنتس خلط علم أوروبا بكرة القدم.",
+   "dur": 3,
+   "voice": "المُصَمِّم الإنكليزي فيل كليمِنتس خَلَط عَلَم أوروبا بكُرة القَدَم."
+  },
+  {
+   "say": "نجمة بكل قطعة من الكرة، وصارت الستاربول.",
+   "dur": 3,
+   "voice": "نَجمة بكُل قِطعة مِن الكُرة، وصارَت السْتاربول."
+  },
+  {
+   "say": "بس المشكلة: ما تكدر تشوف ثمان نجوم مرة وحدة.",
+   "dur": 3,
+   "voice": "بَس المُشكِلة: ما تِقدَر تشوف ثَمان نُجوم مَرّة وَحدة."
+  },
+  {
+   "say": "فكال بعدين: حشرتهم حشر حتى يكمل العدد!",
+   "dur": 3,
+   "voice": "فقال بَعدين: حِشَرتهُم حَشِر حَتّى يِكمَل العَدَد!"
+  },
+  {
+   "say": "سوّى نموذج: صبغ كرة أديداس ولزك عليها نجوم.",
+   "dur": 3,
+   "voice": "سَوّى نَموذَج: صِبَغ كُرة أديداس ولِزَق عَليها نُجوم."
+  },
+  {
+   "say": "وبالعرض، واحد من يويفا لعب بيها، وطارت من الشباك!",
+   "dur": 3,
+   "voice": "وبالعَرض، واحِد مِن يويفا لِعَب بيها، وطارَت مِن الشِّبّاك!"
+  },
+  {
+   "say": "وكليمنتس كال: خسرنا الكرة، بس ربحنا المشروع!",
+   "dur": 3,
+   "voice": "وكليمِنتس قال: خِسَرنا الكُرة، بَس رِبَحنا المَشروع!"
+  },
+  {
+   "say": "وأول ظهور: خمسة وعشرين نوفمبر، رينجرز ضد مارسيليا.",
+   "dur": 3,
+   "voice": "وأوَّل ظُهور: خَمسة وعِشرين نوفَمبَر، رينجَرز ضِدّ مارسيليا."
+  },
+  {
+   "say": "ومن ألفين وواحد، النجوم صارت على كرة المباريات نفسها.",
+   "dur": 3,
+   "voice": "ومِن أَلفَين وواحِد، النُّجوم صارَت عَلى كُرة المُبارَيات نَفسها."
+  },
+  {
+   "say": "يعني ثمان نجوم محشورة، صارت من أشهر شعارات الكرة!",
+   "dur": 3,
+   "voice": "يَعني ثَمان نُجوم مَحشورة، صارَت مِن أَشهَر شِعارات الكُرة!"
+  },
+  {
+   "say": "شنو أحلى: الشعار لو النشيد؟",
+   "dur": 3,
+   "voice": "شنو أَحلى: الشِّعار لو النَّشيد؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "عدّ النجوم بشعار دوري الأبطال… ثمانية بالضبط، وإلها قصة ✦\n\nسنة 1992 تحوّل كأس أوروبا لدوري أبطال أوروبا، وشركة TEAM Marketing (لحساب يويفا) طلبت شعار جديد. الطلب جان جملة وحدة: «ثمان فرق نجوم تتجمع»، لأن دور المجموعات الأول جان بيه 8 فرق.\n\nالمصمم الإنكليزي فيل كليمنتس من استوديو Design Bridge بلندن خلط نجوم علم أوروبا بكرة القدم: نجمة بكل قطعة من الكرة. بس بالكرة ما تكدر تشوف 8 نجوم مرة وحدة، فاعترف بعدين إنه «حشرهم» حتى يكمل العدد.\n\nالنموذج سوّاه بإيده: صبغ كرة أديداس ولزك عليها نجوم. وبالعرض بمدينة يوتوبوري، واحد من يويفا لعب بالكرة وطارت من الشباك! وكليمنتس كال: «خسرنا الكرة، بس ربحنا المشروع».\n\nأول ظهور للشعار جان 25 نوفمبر 1992 بملعب إيبروكس: رينجرز ضد مارسيليا. ومن 2001 صارت النجوم على كرة المباريات نفسها.\n\nالدرس: الشعار القوي يبدأ من فكرة وحدة واضحة، حتى لو التنفيذ احتاج شوية «غش». 😄\n\nشنو أحلى: الشعار ⭐ لو النشيد 🎵؟\n\n@championsleague @uefa\nتصميم الشعار: Phil Clements · Design Bridge (1992)\nالصور: UEFA (الشعار)، Wikimedia Commons (كرة Adidas Finale تصوير Анна Нэсси CC BY-SA 3.0، علم أوروبا، ملعب إيبروكس، الكأس)\nالمصادر: UEFA Champions Journal · SPORTbible · TV Azteca\n\n#كريتيفيا #هوية_بصرية #تصميم_شعارات #دوري_أبطال_أوروبا #كرة_القدم #ChampionsLeague #UCL #LogoDesign #Branding"
+}

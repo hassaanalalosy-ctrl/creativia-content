@@ -1,0 +1,192 @@
+[
+  {
+    "name": "ucl",
+    "file": "ucl.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/3840px-UEFA_Champions_League.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
+    "bytes": 161826
+  },
+  {
+    "name": "logo-1",
+    "file": "logo-1.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/UEFA_Champions_League_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:UEFA Champions League logo.png",
+    "bytes": 54205,
+    "meta": {
+      "Artist": "UEFA",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2012",
+      "ImageDescription": "This is the logo of the UEFA Champions League, a football competition organised by UEFA."
+    }
+  },
+  {
+    "name": "logo-2",
+    "file": "logo-2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/UEFA_Champions_League_logo_no_text.svg/3840px-UEFA_Champions_League_logo_no_text.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:UEFA Champions League logo no text.svg",
+    "bytes": 117070,
+    "meta": {
+      "Artist": "UEFA",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2024-06-02",
+      "ImageDescription": "Logo of the UEFA Champions League without text"
+    }
+  },
+  {
+    "name": "logo-3",
+    "file": "logo-3.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/UEFA_Women%27s_Champions_League_logo_1.svg/3840px-UEFA_Women%27s_Champions_League_logo_1.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:UEFA Women's Champions League logo 1.svg",
+    "bytes": 403088,
+    "meta": {
+      "Artist": "UEFA Women's Champions League",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2021-04-19",
+      "ImageDescription": "UEFA Women's Champions League logo"
+    }
+  },
+  {
+    "name": "logo-4",
+    "file": "logo-4.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/UEFA_Women%27s_Champions_League_Logo_2.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:UEFA Women's Champions League Logo 2.png",
+    "bytes": 92005,
+    "meta": {
+      "Artist": "UEFA Women's Champions League",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2013-09-04 14:41:46",
+      "ImageDescription": "UEFA Women's Champions League Logo"
+    }
+  },
+  {
+    "name": "ball-1",
+    "file": "ball-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Adidas_Finale_19_UEFA_Champions_League_Final_match_ball_at_Adidas%2C_425_Oxford_Street%2C_June_2024.jpg/3840px-Adidas_Finale_19_UEFA_Champions_League_Final_match_ball_at_Adidas%2C_425_Oxford_Street%2C_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Adidas Finale 19 UEFA Champions League Final match ball at Adidas, 425 Oxford Street, June 2024.jpg",
+    "bytes": 2069383,
+    "meta": {
+      "Artist": "No Swan So Fine",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2024-06-02",
+      "ImageDescription": "Adidas Finale 19 UEFA Champions League Final match ball at Adidas, 425 Oxford Street, June 2024"
+    }
+  },
+  {
+    "name": "ball-2",
+    "file": "ball-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Champions_League_Ball_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Champions League Ball 2021-22.jpg",
+    "bytes": 1040134,
+    "meta": {
+      "Artist": "Vyacheslav Evdokimov",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2021-11-23 22:49:05",
+      "ImageDescription": "23.11.2021. Швеция, Мальмё, «Мальмё Нью Стэдиум». Лига Чемпионов УЕФА 2021/22, группа H, «Мальмё» — «Зенит»."
+    }
+  },
+  {
+    "name": "ball-3",
+    "file": "ball-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/UEFA_Champions_League_ball_2021-2022.jpg/1920px-UEFA_Champions_League_ball_2021-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:UEFA Champions League ball 2021-2022.jpg",
+    "bytes": 1161038,
+    "meta": {
+      "Artist": "Արարատ Թրվանց",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "2024-08-24 22:18:34",
+      "ImageDescription": "Չեմպիոնների լիգայի գնդակ 2021/2022"
+    }
+  },
+  {
+    "name": "ball-4",
+    "file": "ball-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Adidas_Finale_football.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Adidas Finale football.jpg",
+    "bytes": 897296,
+    "meta": {
+      "Artist": "C Ling Fan from Tokyo, Japan",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-04-25 15:58",
+      "ImageDescription": "A replica of the Adidas Finale Rome ball used at the 2009 UEFA Champions League Final"
+    }
+  },
+  {
+    "name": "ball-5",
+    "file": "ball-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Adidas_Finale_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Adidas Finale 2019.jpg",
+    "bytes": 363294,
+    "meta": {
+      "Artist": "Анна Нэсси",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2019-10-01",
+      "ImageDescription": "Adidas Finale 2019, the official ball of the 2019-20 UEFA Champions League group stage, as pictured during a game between FC Lokomotiv Moscow and Atlético Madrid."
+    }
+  },
+  {
+    "name": "flag",
+    "file": "flag.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/3840px-Flag_of_Europe.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag of Europe.svg",
+    "bytes": 47074,
+    "meta": {
+      "Artist": "User:Verdy p, User:-xfi-, User:Paddu, User:Nightstallion, User:Funakoshi, User:Jeltz, User:Dbenbenn, User:Zscout370",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "The Flag of Europe is the flag and emblem of the European Union (EU) and Council of Europe (CoE). It consists of a circle of 12 golden (yellow) stars on a blue background. It was created in 1955 by the CoE and adopted by the EU, then the European Communities, in the 1980s.\nThe CoE and EU are distinc"
+    }
+  },
+  {
+    "name": "ibrox",
+    "file": "ibrox.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ibrox_Stadium%2C_Rangers_FC_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+    "bytes": 1398119
+  },
+  {
+    "name": "final93",
+    "file": "final93.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Coupe_LDC_1993.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/1993_UEFA_Champions_League_final",
+    "bytes": 1194042
+  },
+  {
+    "name": "s9293",
+    "file": "s9293.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2014_Olympiastadion_Munich.jpg/3840px-2014_Olympiastadion_Munich.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/1992–93_UEFA_Champions_League",
+    "bytes": 2605792
+  },
+  {
+    "name": "cup",
+    "file": "cup.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Trofeo_UEFA_Champions_League.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/European_Champion_Clubs'_Cup",
+    "bytes": 145506
+  },
+  {
+    "name": "gbg-1",
+    "file": "gbg-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/00_1085_Tr%C3%A4dg%C3%A5rdsf%C3%B6reningen%2C_G%C3%B6teborg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:00 1085 Trädgårdsföreningen, Göteborg.jpg",
+    "bytes": 5219893,
+    "meta": {
+      "Artist": "W. Bulach",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2015-06-12 16:10:46",
+      "ImageDescription": "Café &amp; Bar Grindstugan at Trädgårdsföreningen, Gothenburg (Sweden). The city park was founded in 1842 and declared a monument in 1992."
+    }
+  },
+  {
+    "name": "gbg-2",
+    "file": "gbg-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/UN_Treaty_Series_-_vol_1357.pdf/page1-960px-UN_Treaty_Series_-_vol_1357.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:UN Treaty Series - vol 1357.pdf",
+    "bytes": 83069,
+    "meta": {
+      "Artist": "Secretariat of the United Nations",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1984",
+      "ImageDescription": "Volume 1357 of the United Nations Treaty Series"
+    }
+  }
+]

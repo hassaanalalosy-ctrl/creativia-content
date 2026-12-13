@@ -1,0 +1,9 @@
+[
+ {"name": "arsenal", "file": "File:Arsenal FC.svg", "site": "en.wikipedia.org"},
+ {"name": "barca", "file": "File:FC Barcelona (crest).svg", "site": "en.wikipedia.org"},
+ {"name": "manutd", "file": "File:Manchester United FC crest.svg", "site": "en.wikipedia.org"},
+ {"name": "liverpool", "file": "File:Liverpool FC.svg", "site": "en.wikipedia.org"},
+ {"name": "bayern", "file": "File:FC Bayern München logo (2017).svg", "site": "en.wikipedia.org"},
+ {"name": "liverbld", "search": "Liver bird Royal Liver Building statue", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "woolwich", "search": "Royal Arsenal Woolwich gatehouse", "site": "commons.wikimedia.org", "n": 3}
+]

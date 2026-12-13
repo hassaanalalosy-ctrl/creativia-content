@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-16-club-crests-secrets",
+ "topic": "5 hidden details in football club crests: Arsenal cannon (Royal Arsenal workers 1886), Barcelona (Carles Comamala 1910 contest, St George cross + Catalan flag), Man United devil (Salford rugby 'Red Devils' 1930s, Busby, on crest in 1970s), Liverpool liver bird (seal, eagle -> cormorant, laver seaweed), Bayern lozenges (Bavarian flag, round badge 1966)",
+ "category": "هوية بصرية، كرة قدم",
+ "mode": "light",
+ "sources": [
+  "https://sportbible.com/football/football-news/arsenal/arsenal-cannon-badge-422398-20231220",
+  "https://dailycannon.com/2025/02/why-is-arsenals-badge-a-cannon",
+  "https://www.fcbarcelona.com/en/club/identity/the-crest",
+  "https://www.si.com/soccer/fc-barcelona-badge-history-story-behind-crest-colors-design",
+  "https://en.wikipedia.org/wiki/Carles_Comamala",
+  "https://www.nbcsports.com/soccer/news/ever-wonder-why-manchester-united-is-nicknamed-the-red-devils",
+  "https://www.goal.com/en/news/why-are-manchester-united-called-the-red-devils/s9xrvndpzslj1p4zi99ebn0ru",
+  "https://en.wikipedia.org/wiki/Liver_bird",
+  "https://www.goal.com/en-om/news/what-bird-is-on-liverpool-s-crest-reds-badge-meaning-and-history-explained/bltda3fd0cd9dffb3ed",
+  "https://sportbible.com/football/bundesliga/bayern-munich/bayern-munich-badge-hidden-detail-bmw-bundesliga-471442-20231219",
+  "https://en.wikipedia.org/wiki/Flag_of_Bavaria"
+ ],
+ "slides": [
+  {
+   "type": "coverImage",
+   "badge": "تفاصيل مخفية",
+   "image": "posts/2026-12-16-club-crests-secrets/img/cover.jpg",
+   "title": "ليش مدفع وشيطان وطير بشعارات الأندية؟",
+   "credit": "الشعارات: Arsenal · FC Barcelona · FC Bayern · Man United · Liverpool FC",
+   "chips": [
+    {
+     "icon": "trend",
+     "label": "كرة القدم"
+    },
+    {
+     "icon": "brush",
+     "label": "هوية بصرية"
+    }
+   ],
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2026-12-16-club-crests-secrets/img/arsenal.png",
+   "fit": "contain",
+   "title": "المدفع: عمال مصنع سلاح",
+   "body": "النادي أسسه سنة 1886 عمال مصنع السلاح الملكي (Royal Arsenal) بلندن، ومنه الاسم والمدفع ولقب «المدفعجية».",
+   "credit": "شعار: Arsenal FC",
+   "chip": {
+    "icon": "clock",
+    "label": "1886"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2026-12-16-club-crests-secrets/img/barca.png",
+   "fit": "contain",
+   "title": "صممه لاعب بالفريق",
+   "body": "كارليس كوماملا، لاعب برشلونة ورسام كاريكاتير، فاز بمسابقة الشعار سنة 1910. فوق: صليب سان جورج وعلم كتالونيا، وتحت: الكرة.",
+   "credit": "شعار: FC Barcelona · الفكرة: Carles Comamala (1910)",
+   "chip": {
+    "icon": "pen",
+    "label": "1910"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2026-12-16-club-crests-secrets/img/manutd.png",
+   "fit": "contain",
+   "title": "الشيطان من فريق رغبي",
+   "body": "بالثلاثينات لعب فريق الرغبي سالفورد بالأحمر بفرنسا، وسمّوه «الشياطين الحمر». مات بازبي عجبه اللقب، والشيطان دخل الشعار بالسبعينات.",
+   "credit": "شعار: Manchester United",
+   "chip": {
+    "icon": "spark",
+    "label": "لقب مستعار"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2026-12-16-club-crests-secrets/img/liverpool.png",
+   "fit": "contain",
+   "title": "طير ما موجود بالطبيعة",
+   "body": "طير «ليفر» رمز مدينة ليفربول من ختم قديم. جان المقصود نسر، وبمرور القرون صار يشبه الغاق، والغصن بمنقاره صار عشب بحري.",
+   "credit": "شعار: Liverpool FC",
+   "chip": {
+    "icon": "star",
+    "label": "رمز المدينة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2026-12-16-club-crests-secrets/img/bayern.png",
+   "fit": "contain",
+   "title": "المعينات من علم بافاريا",
+   "body": "المعينات الزرق والبيض بنص الشعار مأخوذة من علم ولاية بافاريا، والشعار الدائري بشكله الحالي من سنة 1966.",
+   "credit": "شعار: FC Bayern München",
+   "chip": {
+    "icon": "clock",
+    "label": "1966"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "الخلاصة",
+   "tagIcon": "spark",
+   "title": "كل شعار يحكي أصل ناديه",
+   "points": [
+    "أرسنال: المدفع = مصنع سلاح",
+    "برشلونة: الصليب والعلم = كتالونيا",
+    "يونايتد: الشيطان = لقب من الرغبي",
+    "ليفربول: الطير = رمز المدينة",
+    "بايرن: المعينات = علم بافاريا"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "ليش مدفع وشيطان وطير بشعارات الأندية؟ كل رمز إله قصة ✦\n\nبعد قصة تاج ريال مدريد ونجوم دوري الأبطال، هاي 5 تفاصيل مخفية بشعارات أندية تعرفها:\n\nأرسنال أسسه سنة 1886 عمال مصنع السلاح الملكي بلندن، فصار المدفع رمزه، وسنة 2002 غيّروا اتجاه المدفع. شعار برشلونة فكرة لاعب بالفريق، كارليس كوماملا، فاز بمسابقة 1910: صليب سان جورج وعلم كتالونيا وألوان النادي والكرة.\n\nشيطان مانشستر يونايتد مستعار من فريق رغبي سالفورد اللي سمّوه بفرنسا «الشياطين الحمر» بالثلاثينات، ومات بازبي أخذ اللقب. طير ليفربول رمز المدينة من ختم قديم، وبايرن حط معينات علم بافاريا بنص شعاره.\n\nاحفظ البوست وارجعله 📌\n\nشعار أي نادي أحلى؟ اكتب اسمه بكلمة 👇\n\n@arsenal @fcbarcelona @manchesterunited @liverpoolfc @fcbayern\nالشعارات: Arsenal FC · FC Barcelona (فكرة Carles Comamala 1910) · Manchester United · Liverpool FC · FC Bayern München\nالمصادر: SPORTbible · Daily Cannon · fcbarcelona.com · Sports Illustrated · NBC Sports · Goal · Wikipedia\n\n#كريتيفيا #هوية_بصرية #تصميم_شعارات #كرة_القدم #شعارات #LogoDesign #FootballCrests #Branding #Football"
+}

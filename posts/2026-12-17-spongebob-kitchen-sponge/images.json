@@ -1,0 +1,14 @@
+[
+ {"name": "sb", "wiki": "SpongeBob_SquarePants_(character)"},
+ {"name": "squid", "wiki": "Squidward_Tentacles"},
+ {"name": "hill", "wiki": "Stephen_Hillenburg"},
+ {"name": "show", "wiki": "SpongeBob_SquarePants"},
+ {"name": "pilot", "wiki": "Help_Wanted_(SpongeBob_SquarePants)"},
+ {"name": "itz", "search": "Intertidal Zone Bob the Sponge", "site": "spongebob.fandom.com", "n": 4},
+ {"name": "sbf", "search": "SpongeBob SquarePants stock art", "site": "spongebob.fandom.com", "n": 4},
+ {"name": "sqf", "search": "Squidward Tentacles stock art", "site": "spongebob.fandom.com", "n": 3},
+ {"name": "seasponge", "wiki": "Aplysina_fistularis"},
+ {"name": "kitchen", "search": "kitchen sponge yellow green scourer", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "octo", "wiki": "Common_octopus"},
+ {"name": "kca", "wiki": "1999_Kids'_Choice_Awards"}
+]

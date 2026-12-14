@@ -20,12 +20,12 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
 {
   const k = 0, g = group(0, T1(k) + 0.1), sv = svgLayer(g);
   tg(k, 0.0);
-  const s = sprite('sb', 196, 222, 128, g);   // ~174 high (222..396)
+  const s = sprite('sb', 206, 222, 120, g);   // ~163 high (222..385)
   tl.fromTo(s, { rotation: -4, scale: 1.04 }, { rotation: 3, scale: 1, duration: T1(k), ease: 'power1.out', immediateRender: true }, 0);
-  const r = pic('seasponge', 40, 230, 112, g, { fit: 'cover', css: 'border-radius:18px' });   // 149 high (230..379)
+  const r = pic('seasponge', 22, 238, 96, g, { fit: 'cover', css: 'border-radius:18px' });   // 149 high (230..379)
   enter(r, W(k, 4).s - 0.15, { x: -40, opacity: 0, rotationY: -30 }, 0.55); cue(W(k, 4).s, 'pop', 0.3);
-  const ne = word('≠', 150, 276, 44, W(k, 6).s - 0.1, { ltr: true, kash: false, w: 46, css: 'text-align:center;color:' + RED });
-  bracket(sv, 190, 216, 140, 186, W(k, 3).s, { color: '#9BFFC2' });
+  const ne = word('≠', 148, 276, 40, W(k, 6).s - 0.1, { ltr: true, kash: false, w: 40, css: 'text-align:center;color:' + RED });
+  bracket(sv, 198, 214, 136, 180, W(k, 3).s, { color: '#9BFFC2' });
   say(k, 0, 3, { y: 126, size: 27, hero: { 3: 36 } });
   say(k, 4, 7, { y: 440, size: 26, hero: { 7: 34 } });
   end(k, g, 'whip');
@@ -37,7 +37,7 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   tg(k);
   const h = pic('hill', 112, 214, 136, g, { fit: 'cover' });   // ~171 high (214..385)
   enter(h, T0(k) + 0.05, { x: 50, opacity: 0, rotationY: 25 }, 0.6); sweep(h, W(k, 2).s);
-  tag('Stephen Hillenburg', 0, 394, W(k, 1).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
+  tag('Stephen Hillenburg', 0, 400, W(k, 1).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
   // little waves for "marine"
   path(sv, 'M40 300 q12 -10 24 0 t24 0 t24 0', W(k, 5).s, 0.6, { width: 3, color: '#9BFFC2' });
   path(sv, 'M262 330 q12 -10 24 0 t24 0 t24 0', W(k, 6).s, 0.6, { width: 3, color: '#9BFFC2' });
@@ -50,10 +50,10 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
 {
   const k = 2, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
-  const y = year('1980s', 200, T0(k) + 0.05, 46);
-  const book = svgBox('<path d="M80 18 C60 6 26 6 6 14 V106 C26 98 60 98 80 110 C100 98 134 98 154 106 V14 C134 6 100 6 80 18 Z" fill="#EFF7F1"/><path d="M80 18 V110" stroke="#0B2219" stroke-width="3"/><g stroke="#2F6B52" stroke-width="3" fill="none"><path d="M20 40 q8 -6 16 0 t16 0 t16 0"/><path d="M20 58 q8 -6 16 0 t16 0 t16 0"/><path d="M94 40 h44 M94 56 h44 M94 72 h30"/></g>', 100, 262, 160, 116, g);
+  const y = year('1980s', 362, W(k, 0).s, 34);
+  const book = svgBox('<path d="M80 18 C60 6 26 6 6 14 V106 C26 98 60 98 80 110 C100 98 134 98 154 106 V14 C134 6 100 6 80 18 Z" fill="#EFF7F1"/><path d="M80 18 V110" stroke="#0B2219" stroke-width="3"/><g stroke="#2F6B52" stroke-width="3" fill="none"><path d="M20 40 q8 -6 16 0 t16 0 t16 0"/><path d="M20 58 q8 -6 16 0 t16 0 t16 0"/><path d="M94 40 h44 M94 56 h44 M94 72 h30"/></g>', 100, 232, 160, 116, g);
   enter(book, W(k, 2).s - 0.15, { y: 30, opacity: 0, rotationX: 50 }, 0.6, 'back.out(1.4)'); cue(W(k, 2).s, 'pop', 0.3);
-  tag('The Intertidal Zone', 0, 384, W(k, 3).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
+  tag('The Intertidal Zone', 0, 408, W(k, 3).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
   say(k, 0, 3, { y: 128, size: 26, hero: { 3: 33 } });
   say(k, 4, 8, { y: 440, size: 25, hero: { 8: 32 } });
   end(k, g, 'whip');
@@ -63,7 +63,7 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
 {
   const k = 3, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
-  const c = pic('comic', 40, 214, 280, g, { fit: 'cover' });   // ~209 high (214..423)
+  const c = pic('comic', 62, 228, 236, g, { fit: 'cover' });   // ~209 high (214..423)
   enter(c, T0(k) + 0.05, { scale: 0.7, opacity: 0, rotation: -3 }, 0.6, 'back.out(1.4)');
   tl.to(c, { scale: 1.08, duration: T1(k) - T0(k), ease: 'none', transformOrigin: '25% 45%' }, T0(k) + 0.6);
   const [cx, cy] = at(c, 0.25, 0.42);
@@ -109,8 +109,8 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   const s = sprite('sb', 112, 212, 136, g);   // ~185 high (212..397)
   enter(s, T0(k) + 0.05, { y: 60, opacity: 0, scale: 0.6 }, 0.6, 'back.out(1.8)'); cue(T0(k) + 0.1, 'pop', 0.3);
   tl.to(s, { y: -14, duration: 0.2, yoyo: true, repeat: 3, ease: 'power2.out' }, W(k, 2).s);
-  tag('“it looked so funny”', 0, 404, W(k, 2).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
-  bracket(sv, 100, 204, 160, 200, W(k, 4).s, { color: '#9BFFC2' });
+  tag('“it looked so funny”', 0, 412, W(k, 2).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
+  bracket(sv, 100, 204, 160, 196, W(k, 4).s, { color: '#9BFFC2' });
   say(k, 0, 2, { y: 128, size: 30, hero: { 2: 37 } });
   say(k, 3, 5, { y: 452, size: 26, hero: { 5: 33 } });
   end(k, g, 'flash', YEL);
@@ -134,11 +134,11 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   tg(k);
   const q = quote('SpongeBoy', 40, 214, 150, 54, g, 22);
   enter(q, T0(k) + 0.05, { opacity: 0, x: 30 }, 0.4);
-  path(sv, 'M46 242 L184 240', W(k, 6).s, 0.35, { width: 4, color: RED });
+  path(svgLayer(g), 'M46 242 L184 240', W(k, 6).s, 0.35, { width: 4, color: RED });
   const mop = svgBox('<path d="M50 4 V120" stroke="#C9A36B" stroke-width="8" stroke-linecap="round"/><rect x="22" y="116" width="56" height="16" rx="5" fill="#8FA3B0"/><g stroke="#EFF7F1" stroke-width="6" stroke-linecap="round"><path d="M28 134 L18 190"/><path d="M38 134 L32 194"/><path d="M50 134 L50 196"/><path d="M62 134 L68 194"/><path d="M72 134 L82 190"/></g>', 222, 206, 100, 200, g);
   enter(mop, W(k, 7).s - 0.2, { y: -40, opacity: 0, rotation: 20 }, 0.6, 'bounce.out'); cue(W(k, 7).s, 'impact', 0.4);
   tl.to(mop, { rotation: -8, duration: 0.15, yoyo: true, repeat: 3, ease: 'sine.inOut', transformOrigin: '50% 0%' }, W(k, 7).s + 0.5);
-  const tm = word('™', 80, 290, 48, W(k, 6).s - 0.05, { ltr: true, kash: false, w: 60, css: 'text-align:center;color:' + GOLD });
+  const tm = word('™', 80, 302, 48, W(k, 6).s - 0.05, { ltr: true, kash: false, w: 60, css: 'text-align:center;color:' + GOLD });
   say(k, 0, 4, { y: 128, size: 25, hero: { 4: 32 } });
   say(k, 5, 7, { y: 440, size: 28, hero: { 7: 36 } });
   end(k, g, 'flash', RED);
@@ -152,7 +152,7 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   enter(q, W(k, 1).s - 0.15, { scale: 0.6, opacity: 0, rotation: 3 }, 0.5, 'back.out(1.7)'); cue(W(k, 1).s, 'pop', 0.35);
   const ch = svgBox('<path d="M8 100 L150 100 L150 44 L8 84 Z" fill="#FFC93C"/><path d="M8 84 L150 44 L120 20 Z" fill="#FFE38A"/><g fill="#D99A1E"><circle cx="40" cy="92" r="6"/><circle cx="100" cy="80" r="9"/><circle cx="132" cy="64" r="5"/></g>', 100, 290, 160, 108, g);
   enter(ch, W(k, 8).s - 0.2, { x: 40, opacity: 0 }, 0.45);
-  path(sv, 'M110 296 L250 392 M250 296 L110 392', W(k, 9).s, 0.4, { width: 5, color: RED }); cue(W(k, 9).s, 'impact', 0.35);
+  path(svgLayer(g), 'M110 296 L250 392 M250 296 L110 392', W(k, 9).s, 0.4, { width: 5, color: RED }); cue(W(k, 9).s, 'impact', 0.35);
   say(k, 3, 9, { y: 440, size: 22, hero: { 5: 27, 9: 30 } });
   end(k, g, 'whip');
 }
@@ -181,7 +181,7 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   tl.to(notes, { y: -6, duration: 0.4, yoyo: true, repeat: 5, ease: 'sine.inOut' }, T0(k) + 0.5);
   const q = quote('“pretty <span style="color:#2EE86B">amazing</span>”', 50, 300, 260, 64, g, 26);
   enter(q, W(k, 5).s - 0.15, { scale: 0.6, opacity: 0, rotation: -3 }, 0.5, 'back.out(1.7)'); cue(W(k, 5).s, 'pop', 0.35);
-  tag('Eric Coleman · Nickelodeon', 0, 372, W(k, 5).s + 0.2, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:13px' });
+  tag('Eric Coleman · Nickelodeon', 0, 378, W(k, 5).s + 0.2, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:13px' });
   say(k, 0, 2, { y: 128, size: 29, hero: { 2: 35 } });
   say(k, 3, 6, { y: 440, size: 28, hero: { 6: 36 } });
   end(k, g, 'whip');
@@ -195,7 +195,7 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   enter(tv, T0(k) + 0.05, { scale: 0.5, opacity: 0 }, 0.55, 'back.out(1.5)'); cue(T0(k) + 0.1, 'pop', 0.3);
   const s = sprite('sb', 56, 14, 70, tv);   // ~95 high
   enter(s, W(k, 2).s - 0.1, { y: 100, opacity: 0 }, 0.5, 'back.out(1.6)');
-  const d = word('1 · 5 · 1999', 0, 370, 34, W(k, 3).s - 0.1, { ltr: true, kash: false, css: 'left:0;right:0;text-align:center;color:#2EE86B' });
+  const d = word('1 · 5 · 1999', 0, 382, 34, W(k, 3).s - 0.1, { ltr: true, kash: false, css: 'left:0;right:0;text-align:center;color:#2EE86B' });
   say(k, 0, 2, { y: 128, size: 32, hero: { 1: 39 } });
   say(k, 3, 4, { y: 440, size: 28, hero: { 4: 34 } });
   end(k, g, 'flash');
@@ -205,12 +205,11 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
 {
   const k = 13, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = svgLayer(g);
   tg(k);
-  const s = sprite('squid', 236, 206, 84, g);   // ~195 high (206..401)
+  const s = sprite('squid', 236, 224, 84, g);   // ~195 high (206..401)
   enter(s, T0(k) + 0.05, { x: 50, opacity: 0 }, 0.5);
-  const o = pic('octo', 34, 250, 170, g, { fit: 'cover', css: 'border-radius:14px' });   // ~129 high (250..379)
+  const o = pic('octo', 34, 240, 170, g, { fit: 'cover', css: 'border-radius:14px' });   // ~129 high (250..379)
   enter(o, W(k, 4).s - 0.15, { x: -40, opacity: 0, rotationY: -25 }, 0.55); cue(W(k, 4).s, 'pop', 0.3); sweep(o, W(k, 4).s + 0.4);
-  tag('octopus', 0, 388, W(k, 4).s + 0.2, TX, { ltr: true, css: 'left:119px;transform:translateX(-50%);font-size:14px' });
-  const six = word('6', 170, 186, 52, W(k, 5).s - 0.1, { ltr: true, kash: false, w: 50, css: 'text-align:center;color:#2EE86B' });
+  tag('octopus', 0, 402, W(k, 4).s + 0.2, TX, { ltr: true, css: 'left:119px;transform:translateX(-50%);font-size:14px' });
   say(k, 0, 3, { y: 128, size: 26, hero: { 1: 32 } });
   say(k, 4, 7, { y: 440, size: 27, hero: { 4: 34, 5: 34 } });
   end(k, g, 'whip');
@@ -227,7 +226,7 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   path(sv, 'M52 330 L84 390 M84 330 L52 390', W(k, 4).s, 0.3, { width: 4, color: RED });
   path(sv, 'M282 330 L314 390 M314 330 L282 390', W(k, 4).s + 0.1, 0.3, { width: 4, color: RED });
   count(n, 8, 6, W(k, 4).s, 0.5); tl.to(n, { color: '#2EE86B', duration: 0.2 }, W(k, 4).s); cue(W(k, 4).s, 'impact', 0.35);
-  tag('“just simpler”', 0, 404, W(k, 5).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
+  tag('“just simpler”', 0, 410, W(k, 5).s, TX, { ltr: true, css: 'left:50%;transform:translateX(-50%);font-size:14px' });
   say(k, 0, 3, { y: 128, size: 28, hero: { 0: 36 } });
   say(k, 4, 6, { y: 446, size: 28, hero: { 5: 35 } });
   end(k, g, 'flash', '#2EE86B');
@@ -254,10 +253,10 @@ const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k
   enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
   const b = sprite('squid', 72, 214, 72, g);   // ~168 high (214..382)
   enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5);
-  tag('سبونج بوب', 0, 398, W(k, 4).s - 0.1, g, { css: 'left:252px;transform:translateX(-50%);font-size:15px' });
-  tag('سكويدوارد', 0, 398, W(k, 6).s - 0.1, g, { css: 'left:108px;transform:translateX(-50%);font-size:15px' });
-  scribble(sv, 252, 312, 70, 88, W(k, 4).s, { width: 3, color: '#2EE86B' });
-  scribble(sv, 108, 300, 56, 96, W(k, 6).s, { width: 3, color: GOLD });
+  tag('سبونج بوب', 0, 406, W(k, 4).s - 0.1, g, { css: 'left:252px;transform:translateX(-50%);font-size:15px' });
+  tag('سكويدوارد', 0, 406, W(k, 6).s - 0.1, g, { css: 'left:108px;transform:translateX(-50%);font-size:15px' });
+  scribble(sv, 252, 312, 70, 80, W(k, 4).s, { width: 3, color: '#2EE86B' });
+  scribble(sv, 108, 298, 56, 88, W(k, 6).s, { width: 3, color: GOLD });
   say(k, 0, 6, { y: 128, size: 25, hero: { 4: 30, 6: 30 } });
   tl.to(TX, { opacity: 0, filter: 'blur(6px)', duration: 0.35, ease: 'power2.in' }, T1(k) - 0.4);
   tl.to(g, { opacity: 0, duration: 0.35 }, T1(k) - 0.35);

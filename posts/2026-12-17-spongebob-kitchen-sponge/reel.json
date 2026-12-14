@@ -9,7 +9,7 @@
  "music": "assets/music/atlasaudio-upbeat-swing-625742.mp3",
  "musicStart": 0,
  "voice": true,
- "coverAt": 2.5,
+ "coverAt": 4.3,
  "sources": [
   "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
   "https://en.wikipedia.org/wiki/Stephen_Hillenburg",

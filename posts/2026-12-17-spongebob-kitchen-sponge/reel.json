@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-17-spongebob-kitchen-sponge",
+ "topic": "Why SpongeBob is square: Stephen Hillenburg, marine biology teacher at the Ocean Institute (1980s), made the comic The Intertidal Zone with round 'Bob the Sponge' (a real sea sponge); later drew him square like a kitchen sponge because it looked funny and fit his personality; first name SpongeBoy was trademarked for a mop, so SpongeBob (kept 'sponge' so kids wouldn't think he's cheese); pitch with Hawaiian shirt, terrarium of models and Hawaiian music, Eric Coleman: 'pretty amazing'; premiered 1 May 1999; Squidward is an octopus with six limbs because it is simpler to animate.",
+ "category": "تصميم شخصيات · رسوم متحركة",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شخصية",
+ "music": "assets/music/atlasaudio-upbeat-swing-625742.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.5,
+ "sources": [
+  "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+  "https://en.wikipedia.org/wiki/Stephen_Hillenburg",
+  "https://www.npr.org/2024/05/01/1247526187/spongebob-squarepants-anniversary-25-years",
+  "https://www.mentalfloss.com/entertainment/tv/14-things-you-may-not-have-known-about-spongebob-squarepants",
+  "https://www.todayifoundout.com/index.php/2015/12/spongebob-squarepants-made-air/",
+  "https://en.wikipedia.org/wiki/Squidward_Tentacles"
+ ],
+ "images": {
+  "sb": "posts/2026-12-17-spongebob-kitchen-sponge/img/sbw.png",
+  "squid": "posts/2026-12-17-spongebob-kitchen-sponge/img/squidw.png",
+  "hill": "posts/2026-12-17-spongebob-kitchen-sponge/img/hill.jpg",
+  "comic": "posts/2026-12-17-spongebob-kitchen-sponge/img/itz-1.jpg",
+  "seasponge": "posts/2026-12-17-spongebob-kitchen-sponge/img/seasponge.jpg",
+  "octo": "posts/2026-12-17-spongebob-kitchen-sponge/img/octo.jpg",
+  "stock": "posts/2026-12-17-spongebob-kitchen-sponge/img/sbf-3.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "ليش سبونج بوب مربع؟ الإسفنج الحقيقي مو هيج!",
+   "dur": 3,
+   "voice": "ليش سْبونج بوب مْرَبَّع؟ الإسفَنج الحَقيقي مو هيچ!"
+  },
+  {
+   "say": "صاحبه ستيفن هيلنبرغ، جان معلم أحياء بحرية.",
+   "dur": 3,
+   "voice": "صاحبه سْتيفِن هيلِنبَرغ، كان مُعَلِّم أَحياء بَحريّة."
+  },
+  {
+   "say": "بالثمانينات، رسم كتاب مصوّر حتى يعلّم الناس عن البحر.",
+   "dur": 3,
+   "voice": "بالثَّمانينات، رِسَم كِتاب مُصَوَّر حَتّى يْعَلِّم النّاس عَن البَحَر."
+  },
+  {
+   "say": "وبطله اسمه بوب الإسفنجة، مدوّر ولابس نظارة.",
+   "dur": 3,
+   "voice": "وبَطَلُه اسمُه بوب الإسفَنجة، مْدَوَّر ولابِس نَظّارة."
+  },
+  {
+   "say": "هذا شكل الإسفنج البحري الحقيقي، صحيح علمياً.",
+   "dur": 3,
+   "voice": "هذا شَكِل الإسفَنج البَحري الحَقيقي، صَحيح عِلمِيّاً."
+  },
+  {
+   "say": "بعدين رسمه مربع، مثل إسفنجة المطبخ.",
+   "dur": 3,
+   "voice": "بَعدَين رِسَمُه مْرَبَّع، مِثِل إسفَنجة المَطبَخ."
+  },
+  {
+   "say": "وكال: شكله يضحّك، ويناسب شخصيته بالضبط!",
+   "dur": 3,
+   "voice": "وقال: شَكلُه يْضَحِّك، ويناسِب شَخصيتُه بالضَّبُط!"
+  },
+  {
+   "say": "واسمه الأول جان سبونج بوي.",
+   "dur": 3,
+   "voice": "واسمُه الأَوَّل كان سْبونج بوي."
+  },
+  {
+   "say": "بس محامين نكلوديون لكوا مفاجأة: الاسم مسجّل لممسحة!",
+   "dur": 3,
+   "voice": "بَس مُحامين نِكِلوديون لِقوا مُفاجأة: الاسِم مْسَجَّل لِمِمسَحة!"
+  },
+  {
+   "say": "فصار سبونج بوب، وخلّى كلمة سبونج حتى ما يحسبوه جبنة!",
+   "dur": 3,
+   "voice": "فصار سْبونج بوب، وخَلّى كِلمة سْبونج حَتّى ما يِحسِبوه جِبنة!"
+  },
+  {
+   "say": "وبالعرض لنكلوديون، لبس قميص هاواي وجاب حوض بيه الشخصيات.",
+   "dur": 3,
+   "voice": "وبالعَرض لِنِكِلوديون، لِبَس قَميص هاواي وجاب حَوض بيه الشَّخصيات."
+  },
+  {
+   "say": "وشغّل موسيقى هاواي، والمسؤول كال: شي مذهل!",
+   "dur": 3,
+   "voice": "وشَغَّل موسيقى هاواي، والمَسؤول قال: شي مُذهِل!"
+  },
+  {
+   "say": "وأول حلقة نزلت بواحد مايو، ألف وتسعمية وتسعة وتسعين.",
+   "dur": 3,
+   "voice": "وأَوَّل حَلقة نِزلَت بواحِد مايو، أَلف وتِسعمِيّة وتِسعة وتِسعين."
+  },
+  {
+   "say": "وحتى سكويدوارد مو حبار، أخطبوط بست أطراف بس!",
+   "dur": 3,
+   "voice": "وحَتّى سْكويدوارد مو حَبّار، أُخطُبوط بسِتّ أَطراف بَس!"
+  },
+  {
+   "say": "ليش؟ لأن هيلنبرغ كال: ست أسهل بالتحريك.",
+   "dur": 3,
+   "voice": "ليش؟ لأن هيلِنبَرغ قال: سِتّ أَسهَل بالتَّحريك."
+  },
+  {
+   "say": "يعني غلطة علمية مقصودة، صارت أشهر وجه بالبحر!",
+   "dur": 3,
+   "voice": "يَعني غَلطة عِلمِيّة مَقصودة، صارَت أَشهَر وَجه بالبَحَر!"
+  },
+  {
+   "say": "منو تحب أكثر: سبونج بوب لو سكويدوارد؟",
+   "dur": 3,
+   "voice": "مِنو تْحِب أَكثَر: سْبونج بوب لو سْكويدوارد؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "ليش سبونج بوب مربع؟ الإسفنج الحقيقي بالبحر مو هيج… وإلها قصة ✦\n\nستيفن هيلنبرغ جان معلم أحياء بحرية بكاليفورنيا بالثمانينات، ورسم كتاب مصوّر اسمه The Intertidal Zone حتى يعلّم الزوار عن البحر. بطله «بوب الإسفنجة» جان مدوّر ولابس نظارة شمسية، مثل الإسفنج البحري الحقيقي.\n\nبعدين رسمه مربع مثل إسفنجة المطبخ، وكال إن شكله صار يضحّك ويناسب شخصيته. واسمه الأول جان SpongeBoy، بس قسم المحاماة بنكلوديون لكى الاسم مسجّل لممسحة! فصار SpongeBob، وخلّى كلمة «سبونج» حتى الأطفال ما يحسبوه قطعة جبن 🧀\n\nبالعرض لنكلوديون لبس قميص هاواي، وجاب حوض بيه نماذج الشخصيات، وشغّل موسيقى هاواي. والمسؤول إريك كولمان وصف العرض بـ«مذهل». أول حلقة نزلت 1 مايو 1999 بعد حفل Kids' Choice Awards.\n\nوتفصيلة ثانية: سكويدوارد مو حبّار، هو أخطبوط بست أطراف بس، لأن هيلنبرغ كال إن رسمه هيج «أسهل» بالتحريك.\n\nالدرس: التصميم الصح مو دايماً الصح علمياً، الصح هو اللي يوصّل الشخصية.\n\nمنو تحب أكثر: سبونج بوب 🧽 لو سكويدوارد 🐙؟\n\n@spongebob @nickelodeon\nابتكار وتصميم: Stephen Hillenburg · Nickelodeon (1999)\nالصور: Nickelodeon / Paramount، Wikipedia، SpongeBob Wiki\nالمصادر: Wikipedia · NPR · Mental Floss · Today I Found Out\n\n#كريتيفيا #تصميم_شخصيات #رسوم_متحركة #سبونج_بوب #SpongeBob #CharacterDesign #Animation #Nickelodeon"
+}

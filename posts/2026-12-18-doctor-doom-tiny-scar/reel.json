@@ -9,7 +9,7 @@
  "music": "assets/music/leberch-ambient-cinematic-628167.mp3",
  "musicStart": 0,
  "voice": true,
- "coverAt": 3.2,
+ "coverAt": 5.3,
  "sources": [
   "https://en.wikipedia.org/wiki/Doctor_Doom",
   "https://www.slashfilm.com/1640815/doctor-doom-unmasked-victor-von-doom-scarred-face-marvel-comics-explained/",
@@ -20,7 +20,6 @@
  ],
  "images": {
   "mask": "posts/2026-12-18-doctor-doom-tiny-scar/img/mcu-4.jpg",
-  "film": "posts/2026-12-18-doctor-doom-tiny-scar/img/mcu-1.jpg",
   "comic": "posts/2026-12-18-doctor-doom-tiny-scar/img/hook.jpg",
   "ff5": "posts/2026-12-18-doctor-doom-tiny-scar/img/ff5s.jpg",
   "ffa2": "posts/2026-12-18-doctor-doom-tiny-scar/img/ffa2.jpg",
@@ -32,7 +31,6 @@
   "throne": "posts/2026-12-18-doctor-doom-tiny-scar/img/dw-7.jpg",
   "lab": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-lab.jpg",
   "boom": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-boom.jpg",
-  "mirror": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-mirror.jpg",
   "tibet": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-tibet.jpg",
   "armor": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-armor.jpg",
   "forge": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-forge.jpg",
@@ -62,11 +60,6 @@
    "say": "وبعد سنتين عرفنا قصته: جهاز اخترعه انفجر بوجهه بالجامعة.",
    "dur": 3,
    "voice": "وبَعَد سَنتَين عِرَفنا قِصّتَه: جِهاز اختَرَعَه انفِجَر بوَجهَه بالجامِعة."
-  },
-  {
-   "say": "شال الضماد وصرخ: أنا بشع! وكسر المراية.",
-   "dur": 3,
-   "voice": "شال الضِّماد وصِرَخ: أَنا بَشِع! وكِسَر المْراية."
   },
   {
    "say": "فراح للجبال، وخلّى الرهبان يسوون له درع وقناع.",

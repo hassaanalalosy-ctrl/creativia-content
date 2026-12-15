@@ -57,7 +57,7 @@ const CENTER = 'left:50%;transform:translateX(-50%);font-size:14px';
 {
   const k = 3, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
   const a = pic('lab', 206, 208, 126, g);   // ~204 high
-  enter(a, W(k, 3).s - 0.3, { x: 60, opacity: 0, rotation: 5 }, 0.55, 'back.out(1.4)'); cue(W(k, 3).s, 'pop', 0.3);
+  enter(a, T0(k) + 0.05, { x: 60, opacity: 0, rotation: 5 }, 0.55, 'back.out(1.4)');
   const b = pic('boom', 30, 220, 156, g);   // ~198 high
   enter(b, W(k, 6).s - 0.1, { scale: 1.15, opacity: 0, rotation: -5 }, 0.45, 'back.out(1.6)'); cue(W(k, 6).s, 'impact', 0.45);
   tl.to(g, { x: 6, duration: 0.05, yoyo: true, repeat: 7, ease: 'sine.inOut' }, W(k, 6).s);
@@ -144,6 +144,8 @@ const CENTER = 'left:50%;transform:translateX(-50%);font-size:14px';
 // ===== 11 · 1985: John Byrne closes the loop — the hot mask burned him =====
 {
   const k = 11, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
+  const yr = word('1985', 0, 264, 84, T0(k) + 0.1, { ltr: true, kash: false, from: 1.2, css: 'left:0;right:0;text-align:center', out: W(k, 3).s - 0.45 });
+  count(yr, 1964, 1985, T0(k) + 0.2, 1.0);
   const b = pic('byrne', 206, 232, 126, g);   // ~129 high
   enter(b, W(k, 3).s - 0.2, { x: 50, opacity: 0, rotationY: 25 }, 0.55);
   tag('John Byrne', 0, 386, W(k, 4).s, TX, { ltr: true, css: 'left:269px;transform:translateX(-50%);font-size:13px' });

@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-18-doctor-doom-tiny-scar",
+ "topic": "Why Doctor Doom hides his face: Kirby modelled him on Death (1962, FF #5); 1964 Annual #2 origin: machine exploded at university, mask put on before it cooled; Kirby's own view: only a tiny scar on his cheek, hiding his face from himself; John Byrne's FF #278 (1985): the small scar was real, the hot mask burned his face. Timed to Avengers: Doomsday (18 Dec 2026).",
+ "category": "تصميم شخصيات · كومكس",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة قناع",
+ "music": "assets/music/leberch-ambient-cinematic-628167.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 3.2,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Doctor_Doom",
+  "https://www.slashfilm.com/1640815/doctor-doom-unmasked-victor-von-doom-scarred-face-marvel-comics-explained/",
+  "https://comicbookclub.pages.wm.edu/2024/02/21/doomed/",
+  "https://earthsmightiestblog.com/?p=81853",
+  "https://peerlesspower.blogspot.com/2012/09/the-faces-of-doom.html",
+  "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+ ],
+ "images": {
+  "mask": "posts/2026-12-18-doctor-doom-tiny-scar/img/mcu-4.jpg",
+  "film": "posts/2026-12-18-doctor-doom-tiny-scar/img/mcu-1.jpg",
+  "comic": "posts/2026-12-18-doctor-doom-tiny-scar/img/hook.jpg",
+  "ff5": "posts/2026-12-18-doctor-doom-tiny-scar/img/ff5s.jpg",
+  "ffa2": "posts/2026-12-18-doctor-doom-tiny-scar/img/ffa2.jpg",
+  "ff278": "posts/2026-12-18-doctor-doom-tiny-scar/img/ff278.jpg",
+  "kirby": "posts/2026-12-18-doctor-doom-tiny-scar/img/kirbys.jpg",
+  "byrne": "posts/2026-12-18-doctor-doom-tiny-scar/img/byrnes.jpg",
+  "rdj": "posts/2026-12-18-doctor-doom-tiny-scar/img/rdjs.jpg",
+  "sketch": "posts/2026-12-18-doctor-doom-tiny-scar/img/sketchs.jpg",
+  "throne": "posts/2026-12-18-doctor-doom-tiny-scar/img/dw-7.jpg",
+  "lab": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-lab.jpg",
+  "boom": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-boom.jpg",
+  "mirror": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-mirror.jpg",
+  "tibet": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-tibet.jpg",
+  "armor": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-armor.jpg",
+  "forge": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-forge.jpg",
+  "put": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-put.jpg",
+  "doom": "posts/2026-12-18-doctor-doom-tiny-scar/img/p-doom.jpg",
+  "mfilm": "posts/2026-12-18-doctor-doom-tiny-scar/img/m-film.jpg",
+  "mcomic": "posts/2026-12-18-doctor-doom-tiny-scar/img/m-comic.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "ليش دكتور دوم يخفي وجهه؟ اللي رسمه عنده جواب يصدم!",
+   "dur": 3,
+   "voice": "ليش دُكتور دوم يِخفي وَجهَه؟ اللّي رِسَمَه عِندَه جَواب يِصدِم!"
+  },
+  {
+   "say": "سنة ألف وتسعمية واثنين وستين، ظهر أول مرة بكومكس فنتاستك فور.",
+   "dur": 3,
+   "voice": "سَنة أَلف وتِسعميّة واثنَين وسِتّين، ظِهَر أَوَّل مَرّة بكومِكس فَنتاستِك فور."
+  },
+  {
+   "say": "جاك كيربي رسمه مثل الموت: درع حديد، وبدون رحمة.",
+   "dur": 3,
+   "voice": "جاك كيربي رِسَمَه مِثِل المَوت: دِرع حَديد، وبِدون رَحمة."
+  },
+  {
+   "say": "وبعد سنتين عرفنا قصته: جهاز اخترعه انفجر بوجهه بالجامعة.",
+   "dur": 3,
+   "voice": "وبَعَد سَنتَين عِرَفنا قِصّتَه: جِهاز اختَرَعَه انفِجَر بوَجهَه بالجامِعة."
+  },
+  {
+   "say": "شال الضماد وصرخ: أنا بشع! وكسر المراية.",
+   "dur": 3,
+   "voice": "شال الضِّماد وصِرَخ: أَنا بَشِع! وكِسَر المْراية."
+  },
+  {
+   "say": "فراح للجبال، وخلّى الرهبان يسوون له درع وقناع.",
+   "dur": 3,
+   "voice": "فَراح للجِبال، وخَلّى الرُّهبان يْسَوّون لَه دِرع وقِناع."
+  },
+  {
+   "say": "والكل تخيّل وجهه مشوّه بالكامل.",
+   "dur": 3,
+   "voice": "والكُل تْخَيَّل وَجهَه مْشَوَّه بالكامِل."
+  },
+  {
+   "say": "بس كيربي كال: عنده جرح صغير على خده، وبس!",
+   "dur": 3,
+   "voice": "بَس كيربي قال: عِندَه جَرِح صْغَيِّر عَلى خَدَّه، وبَس!"
+  },
+  {
+   "say": "هو ما يخفي وجهه عن الناس، يخفيه عن نفسه!",
+   "dur": 3,
+   "voice": "هُوَّ ما يِخفي وَجهَه عَن النّاس، يِخفيه عَن نَفسَه!"
+  },
+  {
+   "say": "لأن دوم مغرور، وما يتحمّل أي شي مو كامل.",
+   "dur": 3,
+   "voice": "لِأَن دوم مَغرور، وما يِتحَمَّل أَي شي مو كامِل."
+  },
+  {
+   "say": "زين، منو خرّب وجهه؟ ارجع للكومكس القديم.",
+   "dur": 3,
+   "voice": "زين، مِنو خَرَّب وَجهَه؟ اِرجَع للكومِكس القَديم."
+  },
+  {
+   "say": "الراهب يكول: القناع بعده ما برد! بس دوم ما صبر.",
+   "dur": 3,
+   "voice": "الرّاهِب يْقول: القِناع بَعدَه ما بِرَد! بَس دوم ما صِبَر."
+  },
+  {
+   "say": "وسنة خمسة وثمانين، جون بيرن كمّل القصة: القناع الحار حرق وجهه!",
+   "dur": 3,
+   "voice": "وسَنة خَمسة وثَمانين، جون بيرن كَمَّل القِصّة: القِناع الحار حِرَق وَجهَه!"
+  },
+  {
+   "say": "يعني القناع اللي يخفي الجرح، هو اللي سوّى الجرح الجبير!",
+   "dur": 3,
+   "voice": "يَعني القِناع اللّي يِخفي الجَرِح، هُوَّ اللّي سَوّى الجَرِح الچِبير!"
+  },
+  {
+   "say": "وهسه روبرت داوني جونيور يلبسه بفيلم أفنجرز الجديد.",
+   "dur": 3,
+   "voice": "وهَسَّه روبِرت داوني جونيور يِلبِسَه بفيلم أَفِنجَرز الجِّديد."
+  },
+  {
+   "say": "أي قناع أحلى: الكومكس لو الفيلم؟",
+   "dur": 3,
+   "voice": "أَي قِناع أَحلى: الكومِكس لو الفيلم؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "ليش دكتور دوم يخفي وجهه؟ الجواب بخط اللي رسمه: جرح صغير على خده! ✦\n\nظهر دوم أول مرة سنة 1962 بالعدد 5 من Fantastic Four، من ابتكار ستان لي وجاك كيربي. كيربي وصفه بأنه «التصور الكلاسيكي للموت»: درع وقلنسوة، وبدون رحمة. وبسنة 1964 عرفنا قصته: جهاز اخترعه بالجامعة انفجر بوجهه.\n\nالكل تخيّل وجه مشوّه بالكامل. بس كيربي رسمه بدون القناع، وكال إن عنده «جرح صغير على خده»، وإنه ما يخفي وجهه عن الناس، يخفيه عن نفسه.\n\nوالتفصيلة الأحلى جانت موجودة من 1964: الراهب يكول إن القناع «بعده ما برد كلش»، ودوم ما صبر. وسنة 1985 الرسام جون بيرن بنى عليها بالعدد 278: الانفجار ترك جرح بسيط، والقناع الحار هو اللي حرق وجهه.\n\nالدرس: أقوى تصميم لشخصية هو اللي شكلها يحچي عيبها. قناع دوم مو درع، هو غروره.\n\nوهالأسبوع روبرت داوني جونيور يلبس القناع بفيلم Avengers: Doomsday (18 ديسمبر).\n\nأي قناع أحلى: الكومكس 💚 لو الفيلم 🎬؟\n\n@marvel @marvelstudios @robertdowneyjr\nابتكار الشخصية: Stan Lee · Jack Kirby (1962)\nالرسوم: Jack Kirby · John Byrne · Marvel Comics\nالبوسترات: Marvel Studios\nالصور: Wikimedia Commons · Marvel Database · Peerless Power of Comics\nالمصادر: Wikipedia · SlashFilm · Comic Book Club (William & Mary) · Earth's Mightiest Blog\n\n#كريتيفيا #تصميم_شخصيات #مارفل #دكتور_دوم #كومكس #DoctorDoom #AvengersDoomsday #CharacterDesign #Marvel"
+}

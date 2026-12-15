@@ -1,0 +1,20 @@
+[
+ {"name": "doom", "wiki": "Doctor_Doom"},
+ {"name": "kirby", "wiki": "Jack_Kirby"},
+ {"name": "lee", "wiki": "Stan_Lee"},
+ {"name": "byrne", "wiki": "John_Byrne_(comics)"},
+ {"name": "rdj", "wiki": "Robert_Downey_Jr."},
+ {"name": "poster", "wiki": "Avengers:_Doomsday"},
+ {"name": "ironmask", "wiki": "Man_in_the_Iron_Mask"},
+ {"name": "thanos", "wiki": "Thanos"},
+ {"name": "ff5", "file": "File:Fantastic Four Vol 1 5.jpg", "site": "marvel.fandom.com"},
+ {"name": "ffa2", "file": "File:Fantastic Four Annual Vol 1 2.jpg", "site": "marvel.fandom.com"},
+ {"name": "ff278", "file": "File:Fantastic Four Vol 1 278.jpg", "site": "marvel.fandom.com"},
+ {"name": "ff247", "file": "File:Fantastic Four Vol 1 247.jpg", "site": "marvel.fandom.com"},
+ {"name": "books", "file": "File:Books of Doom Vol 1 1.jpg", "site": "marvel.fandom.com"},
+ {"name": "dw", "search": "Victor von Doom Earth-616", "site": "marvel.fandom.com", "n": 8},
+ {"name": "mcu", "search": "Victor von Doom Doomsday poster", "site": "marvel.fandom.com", "n": 4},
+ {"name": "sketch", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic0mLxly8jteqWMUWAPJ2l-d2HQvnjyK5hOSQ2b481ccNWjbBV9KY7vr4bqspHmrNqI5b2DuIzpflCQ3ct1FRs8CI6K5fupZYOODIrKefERzq0nUvSBGFLZ3ol48j4Lw-gJ3ExCNvKP9Vt/s1600/003xz2ey.jpg"},
+ {"name": "origin", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3HJ6TcOKm9BOv23W0Ns6SjYxAvd4BhoyjnWPMvnpzL33WJIMGIPtBBGc8cQrsIwRwyY1onkJqkMnNBB_snDZUj2Mb1D_YAlvpA-9H76NHkettuumAcy7RqAqg6e00aQ4Tis8bpJJDu-a_/s1600/003y08ce.jpg"},
+ {"name": "maskcast", "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNFCg9Aw3m_pAMJI4pm0QscZOW3A37EgfXoD_aKDUZhy9vVNs98YgNkf1BImyFtPhbPczFS4915DOzKKFp8NekOj02InirZt7-p3HN5BgWg3fibw3xWEXl7IRuQGPB244VmTIyMRXfXbYs/s1600/003y1rkw.jpg"}
+]

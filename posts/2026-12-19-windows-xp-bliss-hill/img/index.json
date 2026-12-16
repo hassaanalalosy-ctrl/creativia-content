@@ -1,0 +1,366 @@
+[
+  {
+    "name": "bliss",
+    "file": "bliss.jpg",
+    "url": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-charles-orear-windows-xp.jpg",
+    "source": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-charles-orear-windows-xp.jpg",
+    "bytes": 185376
+  },
+  {
+    "name": "orear",
+    "file": "orear.jpg",
+    "url": "https://phototrend.fr/wp-content/uploads/2026/12/charles-orear-portrait-bliss.jpg",
+    "source": "https://phototrend.fr/wp-content/uploads/2026/12/charles-orear-portrait-bliss.jpg",
+    "bytes": 95827
+  },
+  {
+    "name": "crt",
+    "file": "crt.jpg",
+    "url": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-windows-xp-ecran-crt.jpg",
+    "source": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-windows-xp-ecran-crt.jpg",
+    "bytes": 114836
+  },
+  {
+    "name": "wall",
+    "file": "wall.jpg",
+    "url": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-windows-xp-800x600-1.jpg",
+    "source": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-windows-xp-800x600-1.jpg",
+    "bytes": 53780
+  },
+  {
+    "name": "sign",
+    "file": "sign.jpg",
+    "url": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-plaque-2025-baltimorris-1400.jpg",
+    "source": "https://phototrend.fr/wp-content/uploads/2026/12/bliss-plaque-2025-baltimorris-1400.jpg",
+    "bytes": 187654
+  },
+  {
+    "name": "h2017",
+    "file": "h2017.jpg",
+    "url": "https://cdn.photoworkout.com/images/news/2026-12/orear-bliss-hill-2017.jpg",
+    "source": "https://cdn.photoworkout.com/images/news/2026-12/orear-bliss-hill-2017.jpg",
+    "bytes": 254496
+  },
+  {
+    "name": "h2006b",
+    "file": "h2006b.jpg",
+    "url": "https://cdn.photoworkout.com/images/news/2026-12/bliss-hill-sonoma-2006.jpg",
+    "source": "https://cdn.photoworkout.com/images/news/2026-12/bliss-hill-sonoma-2006.jpg",
+    "bytes": 251196
+  },
+  {
+    "name": "orearw",
+    "file": "orearw.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Charles_O%27Rear%2C_full_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Charles_O'Rear",
+    "bytes": 57606
+  },
+  {
+    "name": "hitch",
+    "file": "hitch.jpg",
+    "url": "https://phototrend.fr/wp-content/uploads/2026/12/charles-orear-documerica-auto-stoppeur-route-66-1972.jpg",
+    "source": "https://phototrend.fr/wp-content/uploads/2026/12/charles-orear-documerica-auto-stoppeur-route-66-1972.jpg",
+    "bytes": 170561
+  },
+  {
+    "name": "contrail",
+    "file": "contrail.jpg",
+    "url": "https://phototrend.fr/wp-content/uploads/2026/12/charles-orear-documerica-trainee-searchlight-1972.jpg",
+    "source": "https://phototrend.fr/wp-content/uploads/2026/12/charles-orear-documerica-trainee-searchlight-1972.jpg",
+    "bytes": 31772
+  },
+  {
+    "name": "mamiya",
+    "file": "mamiya.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mamiya_RZ67_front_view.jpg/3840px-Mamiya_RZ67_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Mamiya RZ67 front view.jpg",
+    "bytes": 1382132,
+    "meta": {
+      "Artist": "Vitaly baranov",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2011-03-24",
+      "ImageDescription": "Mamiya RZ67 Professional camera with Mamiya-Sekor Z 110/2.8 W lens and waist-level viewfinder, front view"
+    }
+  },
+  {
+    "name": "miner-1",
+    "file": "miner-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Las_Vegas%2C_Clark_county%2C_Nevada._Documerica_Exhibition_-_NARA_-_553017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Las Vegas, Clark county, Nevada. Documerica Exhibition - NARA - 553017.jpg",
+    "bytes": 2374057,
+    "meta": {
+      "Artist": "Charles O'Rear",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "May 1972date QS:P571,+1972-05-00T00:00:00Z/10"
+    }
+  },
+  {
+    "name": "miner-2",
+    "file": "miner-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/TRANSMISSION_LINES_NEAR_SEARCHLIGHT%2C_NEVADA._%28FROM_THE_DOCUMERICA-1_EXHIBITION._FOR_OTHER_IMAGES_IN_THIS_ASSIGNMENT..._-_NARA_-_553028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:TRANSMISSION LINES NEAR SEARCHLIGHT, NEVADA. (FROM THE DOCUMERICA-1 EXHIBITION. FOR OTHER IMAGES IN THIS ASSIGNMENT... - NARA - 553028.jpg",
+    "bytes": 613498,
+    "meta": {
+      "Artist": "Charles O'Rear",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "March 1972date QS:P571,+1972-03-00T00:00:00Z/10"
+    }
+  },
+  {
+    "name": "miner-3",
+    "file": "miner-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%28FROM_THE_DOCUMERICA-1_EXHIBITION._FOR_OTHER_IMAGES_IN_THIS_ASSIGNMENT%2C_SEE_FICHE_NUMBERS_87%2C_88%2C_106%2C_107%2C_108%2C_109..._-_NARA_-_553024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:(FROM THE DOCUMERICA-1 EXHIBITION. FOR OTHER IMAGES IN THIS ASSIGNMENT, SEE FICHE NUMBERS 87, 88, 106, 107, 108, 109... - NARA - 553024.jpg",
+    "bytes": 640910,
+    "meta": {
+      "Artist": "Charles O'Rear",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "May 1972date QS:P571,+1972-05-00T00:00:00Z/10"
+    }
+  },
+  {
+    "name": "miner-4",
+    "file": "miner-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%28FROM_THE_DOCUMERICA-1_EXHIBITION._FOR_OTHER_IMAGES_IN_THIS_ASSIGNMENT%2C_SEE_FICHE_NUMBERS_87%2C_88%2C_106%2C_107%2C_108%2C_109..._-_NARA_-_552940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:(FROM THE DOCUMERICA-1 EXHIBITION. FOR OTHER IMAGES IN THIS ASSIGNMENT, SEE FICHE NUMBERS 87, 88, 106, 107, 108, 109... - NARA - 552940.jpg",
+    "bytes": 652133,
+    "meta": {
+      "Artist": "Charles O'Rear",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "May 1972date QS:P571,+1972-05-00T00:00:00Z/10"
+    }
+  },
+  {
+    "name": "miner-5",
+    "file": "miner-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/ABANDONED_CAR_ON_OUTSKIRTS_OF_LAS_VEGAS._%28FROM_THE_DOCUMERICA-1_EXHIBITION._FOR_OTHER_IMAGES_IN_THIS_ASSIGNMENT%2C_SEE..._-_NARA_-_553007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:ABANDONED CAR ON OUTSKIRTS OF LAS VEGAS. (FROM THE DOCUMERICA-1 EXHIBITION. FOR OTHER IMAGES IN THIS ASSIGNMENT, SEE... - NARA - 553007.jpg",
+    "bytes": 572512,
+    "meta": {
+      "Artist": "Charles O'Rear",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "May 1972date QS:P571,+1972-05-00T00:00:00Z/10"
+    }
+  },
+  {
+    "name": "miner-6",
+    "file": "miner-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/CONTRAIL_AT_DUSK._SEARCHLIGHT%2C_NEVADA._%28FROM_THE_DOCUMERICA-1_EXHIBITION._FOR_OTHER_IMAGES_IN_THIS_ASSIGNMENT%2C_SEE..._-_NARA_-_553067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:CONTRAIL AT DUSK. SEARCHLIGHT, NEVADA. (FROM THE DOCUMERICA-1 EXHIBITION. FOR OTHER IMAGES IN THIS ASSIGNMENT, SEE... - NARA - 553067.jpg",
+    "bytes": 414203,
+    "meta": {
+      "Artist": "Charles O'Rear",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "May 1972date QS:P571,+1972-05-00T00:00:00Z/10"
+    }
+  },
+  {
+    "name": "lousew",
+    "file": "lousew.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Dactylosphaera_vitifolii_MKL_Bd._13_1890_%28128905688%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Phylloxera",
+    "bytes": 193652
+  },
+  {
+    "name": "louse-1",
+    "file": "louse-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Daktulosphaira_vitifoliae_foglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Daktulosphaira vitifoliae foglia.jpg",
+    "bytes": 346743,
+    "meta": {
+      "Artist": "Pinzid",
+      "LicenseShortName": "Public domain"
+    }
+  },
+  {
+    "name": "louse-2",
+    "file": "louse-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Daktulosphaira_vitifoliae_from_CSIRO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Daktulosphaira vitifoliae from CSIRO.jpg",
+    "bytes": 8836,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "Unknown date",
+      "ImageDescription": "Grape phylloxera. Daktulosphaira vitifoliae (Hemiptera: Phylloxeridae)"
+    }
+  },
+  {
+    "name": "louse-3",
+    "file": "louse-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Daktulosphaira_vitifoliae._closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Daktulosphaira vitifoliae. closeup.jpg",
+    "bytes": 181673,
+    "meta": {
+      "Artist": "Beatriz Moisset",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2013-08-07 10:08:15",
+      "ImageDescription": "Daktulosphaira vitifoliae, galls on Vitis. Horsham Trail, Montgomery County, Pennsylvania, USA. https://bugguide.net/node/view/1260838"
+    }
+  },
+  {
+    "name": "louse-4",
+    "file": "louse-4.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cycle_of_Daktulosphaira_vitifoliae.svg/3840px-Cycle_of_Daktulosphaira_vitifoliae.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Cycle of Daktulosphaira vitifoliae.svg",
+    "bytes": 286275,
+    "meta": {
+      "Artist": "Giancarlo Dessì",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2008-10",
+      "ImageDescription": "Cycle of the Phylloxera (Daktulosphaira vitifoliae)"
+    }
+  },
+  {
+    "name": "louse-5",
+    "file": "louse-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Convenzione_misure_contro_fillossera_Targioni_Adolfo_1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Convenzione misure contro fillossera Targioni Adolfo 1878.jpg",
+    "bytes": 526073,
+    "meta": {
+      "Artist": "Naudaeus",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2021-11-02",
+      "ImageDescription": "Text of the International Convention for the measures to be taken against phylloxera, signed in Bern in 1878. Preserved at the Sesto Fiorentino Scientific Center Library (University of Florence)."
+    }
+  },
+  {
+    "name": "louse-6",
+    "file": "louse-6.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Phylloxera_vastatrix_illustration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Phylloxera vastatrix illustration.png",
+    "bytes": 78618,
+    "meta": {
+      "Artist": "Richard Hertwig",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2007-06-27",
+      "ImageDescription": "Illustration of a daktulosphaira vitifoliae.\nThe original caption read:\n\nFig. 528.--Phylloxera vastatrix. (From Ludwig-Leunis.)"
+    }
+  },
+  {
+    "name": "louseb-1",
+    "file": "louseb-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Phylloxera_or_grapevine_louse%2C_and_the_remedies_for_its_ravages_%28IA_phylloxeraorgrap00hilg%29.pdf/page1-500px-The_Phylloxera_or_grapevine_louse%2C_and_the_remedies_for_its_ravages_%28IA_phylloxeraorgrap00hilg%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:The Phylloxera or grapevine louse, and the remedies for its ravages (IA phylloxeraorgrap00hilg).pdf",
+    "bytes": 89487,
+    "meta": {
+      "Artist": "Hilgard, Eugene W[oldemar], 1833- [from old catalog]\nCalifornia. University. College of agriculture. [from old catalog]",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Subjects: Phylloxera. [from old catalog]"
+    }
+  },
+  {
+    "name": "louseb-2",
+    "file": "louseb-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_grape_phylloxera_%28Phylloxera_vitifoliae_Fitch%29_in_California_%28IA_grapephylloxerap00davi%29.pdf/page1-960px-The_grape_phylloxera_%28Phylloxera_vitifoliae_Fitch%29_in_California_%28IA_grapephylloxerap00davi%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:The grape phylloxera (Phylloxera vitifoliae Fitch) in California (IA grapephylloxerap00davi).pdf",
+    "bytes": 212850,
+    "meta": {
+      "Artist": "Davidson, William Mark, 1887- [from old catalog]\nNougaret, Raymond Louis, 1863- [from old catalog] joint author",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Contribution from the Bureau of entomology\n\"Literature cited': p. 127-128\nSubjects: Grapes; Phylloxera"
+    }
+  },
+  {
+    "name": "louseb-3",
+    "file": "louseb-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_grape_phylloxera_in_California_%28IA_grapephylloxerai903davi%29.pdf/page1-500px-The_grape_phylloxera_in_California_%28IA_grapephylloxerai903davi%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:The grape phylloxera in California (IA grapephylloxerai903davi).pdf",
+    "bytes": 94534,
+    "meta": {
+      "Artist": "Davidson, W. M. (William Mark), 1887-\nNougaret, R. L. (Raymond Louis), 1863-1933",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Caption title\n\"April 22, 1921.\"\n\"Professional paper.\"\nBibliography: p. 127-128\nSubjects: Grapes; Phylloxera"
+    }
+  },
+  {
+    "name": "louseb-4",
+    "file": "louseb-4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Phylloxera_and_other_diseases_of_the_grape-vine.._%28IA_cu31924003684440%29.pdf/page1-500px-Phylloxera_and_other_diseases_of_the_grape-vine.._%28IA_cu31924003684440%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Phylloxera and other diseases of the grape-vine.. (IA cu31924003684440).pdf",
+    "bytes": 28978,
+    "meta": {
+      "Artist": "New Zealand. Dept. of Agriculture",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "The metadata below describe the original scanning. Follow the \"All Files: HTTP\" link in the \"View the book\" box to the left to find XML files that contain more metadata about the original images and the derived formats (OCR results, PDF etc.). See also the What is the directory structure for the tex"
+    }
+  },
+  {
+    "name": "seven-1",
+    "file": "seven-1.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Windows_Embedded_Compact_%28previously_known_as_Windows_CE%29_2013_%288.0%29_Minimal_Shell_desktop_on_OMAP_3530_EVM_%28emulated_on_CE_Runtime_Foundation%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Windows Embedded Compact (previously known as Windows CE) 2013 (8.0) Minimal Shell desktop on OMAP 3530 EVM (emulated on CE Runtime Foundation).png",
+    "bytes": 13207,
+    "meta": {
+      "Artist": "Software: Microsoft\n\nScreenshot: user3412",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2026-09-07",
+      "ImageDescription": "A screenshot of Windows Embedded Compact (previously known as Windows CE) 2013 (8.0)'s Minimal Shell desktop. The OS is being ran on OMAP 3530 EVM, which is being emulated through CE Runtime Foundation"
+    }
+  },
+  {
+    "name": "seven-2",
+    "file": "seven-2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/Windows_7_Desktop_Slide_Show.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Windows 7 Desktop Slide Show.png",
+    "bytes": 102602,
+    "meta": {
+      "LicenseShortName": "Fair use",
+      "ImageDescription": "A screen shot of the desktop slide show configuration, a new feature in Windows 7"
+    }
+  },
+  {
+    "name": "seven-3",
+    "file": "seven-3.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Windows_7_Starter_Desktop.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Windows 7 Starter Desktop.png",
+    "bytes": 228854,
+    "meta": {
+      "LicenseShortName": "Fair use"
+    }
+  },
+  {
+    "name": "seven-4",
+    "file": "seven-4.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ed/Windows_Server_2019_desktop_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Windows Server 2019 desktop screenshot.png",
+    "bytes": 167836,
+    "meta": {
+      "LicenseShortName": "Fair use"
+    }
+  },
+  {
+    "name": "seven-5",
+    "file": "seven-5.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/BOU_DCSA_2302_-_Operating_Systems_-_Unit_07_-_Sharing_and_Accessing_Network_Resources%2C_Files_and_Folders_in_Windows.pdf/page1-960px-BOU_DCSA_2302_-_Operating_Systems_-_Unit_07_-_Sharing_and_Accessing_Network_Resources%2C_Files_and_Folders_in_Windows.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:BOU DCSA 2302 - Operating Systems - Unit 07 - Sharing and Accessing Network Resources, Files and Folders in Windows.pdf",
+    "bytes": 181209,
+    "meta": {
+      "Artist": "Mohammad Shamim HossainDr. Md. Abul KashemDr. Md. Nasim Akhtar",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "2014-11",
+      "ImageDescription": "Operating Systems (DCSA 2302). Unit 07 - Sharing and Accessing Network Resources, Files and Folders in Windows. Course material published by Bangladesh Open University. Programme: Diploma in Computer Science &amp; Application (DCSA). School: School of Science &amp; Technology (SST)."
+    }
+  },
+  {
+    "name": "xpd-1",
+    "file": "xpd-1.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/10/Windows-XP-Beta-2-Luna.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Windows-XP-Beta-2-Luna.png",
+    "bytes": 202165,
+    "meta": {
+      "LicenseShortName": "Fair use"
+    }
+  },
+  {
+    "name": "xpd-2",
+    "file": "xpd-2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Windows_XP_SP3.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Windows XP SP3.png",
+    "bytes": 103214,
+    "meta": {
+      "LicenseShortName": "Fair use",
+      "ImageDescription": "A screenshot of Windows XP Professional with Service Pack 3 installed."
+    }
+  }
+]

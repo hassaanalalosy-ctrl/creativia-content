@@ -9,7 +9,7 @@
  "music": "assets/music/kulakovka-lofi-upbeat-611601.mp3",
  "musicStart": 0,
  "voice": true,
- "coverAt": 3.2,
+ "coverAt": 3.75,
  "sources": [
   "https://en.wikipedia.org/wiki/Bliss_(photograph)",
   "https://gizmodo.com/the-man-behind-windows-xps-iconic-wallpaper-dies-at-84-2000850797",
@@ -18,7 +18,21 @@
   "https://www.photoworkout.com/charles-orear-bliss-photographer/",
   "https://www.upworthy.com/pn-windows-xp-bliss-photo-charles-orear/"
  ],
- "images": {},
+ "images": {
+  "bliss": "posts/2026-12-19-windows-xp-bliss-hill/img/bliss.jpg",
+  "crt": "posts/2026-12-19-windows-xp-bliss-hill/img/crt.jpg",
+  "vines": "posts/2026-12-19-windows-xp-bliss-hill/img/h2006b.jpg",
+  "orear": "posts/2026-12-19-windows-xp-bliss-hill/img/orear.jpg",
+  "chuck": "posts/2026-12-19-windows-xp-bliss-hill/img/orearw.jpg",
+  "sign": "posts/2026-12-19-windows-xp-bliss-hill/img/sign.jpg",
+  "mamiya": "posts/2026-12-19-windows-xp-bliss-hill/img/mamiya.jpg",
+  "a1": "posts/2026-12-19-windows-xp-bliss-hill/img/miner-4.jpg",
+  "a2": "posts/2026-12-19-windows-xp-bliss-hill/img/hitch.jpg",
+  "a3": "posts/2026-12-19-windows-xp-bliss-hill/img/miner-3.jpg",
+  "bug": "posts/2026-12-19-windows-xp-bliss-hill/img/bug.png",
+  "seven": "posts/2026-12-19-windows-xp-bliss-hill/img/seven-3.png",
+  "xp": "posts/2026-12-19-windows-xp-bliss-hill/img/xpd-2.png"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

@@ -73,7 +73,7 @@ const slideCard = (x, y, w, parent) => { const iw = w - 28, ih = Math.round(iw *
 // ===== 3 · Out of his archive, Microsoft picks this one =====
 {
   const k = 3, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
-  const A = [['a1', 226, 8], ['a2', 122, -2], ['a3', 18, -8]].map(([n, x, r], i) => { const c = pic(n, x, 216, 116, g); enter(c, T0(k) + 0.05 + i * 0.12, { y: 70, opacity: 0, rotation: 0 }, 0.55, 'back.out(1.3)'); tl.to(c, { rotation: r, duration: 0.4 }, T0(k) + 0.6); tl.to(c, { filter: 'brightness(0.35) blur(1.5px)', duration: 0.4 }, W(k, 3).s - 0.1); return c; });
+  const A = [['a1', 226, 8], ['a2', 122, -2], ['a3', 18, -8]].map(([n, x, r], i) => { const c = pic(n, x, 216, 116, g); enter(c, T0(k) + 0.05 + i * 0.12, { y: 70, opacity: 0, rotation: 0 }, 0.55, 'back.out(1.3)'); tl.to(c, { rotation: r, duration: 0.4 }, T0(k) + 0.6); tl.fromTo(c, { filter: 'brightness(1) blur(0px)' }, { filter: 'brightness(0.35) blur(1.5px)', duration: 0.5, ease: 'sine.inOut', immediateRender: false }, W(k, 3).s - 0.15); return c; });
   const b = pic('bliss', 60, 212, 240, g); b.style.transform = 'translateZ(20px)';
   tl.fromTo(b, { scale: 0.3, opacity: 0, z: 20 }, { scale: 1, opacity: 1, z: 20, duration: 0.6, ease: 'back.out(1.5)', immediateRender: true }, W(k, 3).s - 0.1); cue(W(k, 3).s, 'impact', 0.4); sweep(b, W(k, 5).s);
   say(k, 0, 2, { y: 128, size: 30, hero: { 1: 37, 2: 37 } });
@@ -141,7 +141,7 @@ const slideCard = (x, y, w, parent) => { const iw = w - 28, ih = Math.round(iw *
   const k = 8; tg(k);
   const f = full('orear', T0(k) - 0.25, T1(k) + 0.35, { x: 0.36, y: 0.2, z: 1.25, cx: 180, cy: 172, shade: 0.4 });
   iris(f, T0(k) - 0.25, 180, 300, 0.7); camTo(f, T0(k) + 0.3, { z: 1.33 }, W(k, 5).s - T0(k) - 0.4, 'none');
-  camTo(f, W(k, 5).s - 0.15, { x: 0.68, y: 0.68, z: 1.5, cy: 310 }, 1.0, 'power2.inOut'); cue(W(k, 5).s, 'whoosh', 0.4);
+  camTo(f, W(k, 5).s - 0.15, { x: 0.68, y: 0.68, z: 1.5, cy: 310 }, 1.0, 'power2.inOut'); camTo(f, W(k, 5).s + 0.85, { z: 1.62 }, T1(k) + 0.35 - W(k, 5).s - 0.85, 'sine.out'); cue(W(k, 5).s, 'whoosh', 0.4);
   plate(k, 0, 4, { y: 444, size: 27, hero: { 2: 33, 3: 33 }, out: W(k, 5).s - 0.4 });
   plate(k, 5, 8, { y: 436, size: 27, hero: { 7: 35, 8: 35 } }, [1]);
   cut(f, T1(k) - 0.1);
@@ -149,9 +149,9 @@ const slideCard = (x, y, w, parent) => { const iw = w - 28, ih = Math.round(iw *
 // ===== 9 · The same hill, with vines (match dissolve) =====
 {
   const k = 9; tg(k);
-  const f = full('bliss', T0(k) - 0.25, W(k, 2).s + 0.5, { x: 0.3, y: 0.5, z: 1.0, cx: 180, cy: 320, shade: 0.35 }); fade(f.L, T0(k) - 0.25, 0.3);
-  const v = full('vines', W(k, 2).s - 0.25, T1(k) + 0.3, { x: 0.3, y: 0.5, z: 1.0, cx: 180, cy: 320, shade: 0.35 }); fade(v.L, W(k, 2).s - 0.25, 0.45);
-  camTo(v, W(k, 2).s, { x: 0.35, y: 0.8, z: 1.5 }, T1(k) - W(k, 2).s + 0.2, 'power1.in'); cue(W(k, 2).s, 'impact', 0.5);
+  const f = full('bliss', T0(k) - 0.25, W(k, 2).s + 0.5, { x: 0.3, y: 0.5, z: 1.0, cx: 180, cy: 320, shade: 0.35 }); fade(f.L, T0(k) - 0.25, 0.3); camTo(f, T0(k) - 0.25, { z: 1.08 }, W(k, 2).s + 0.25 - T0(k), 'none');
+  const v = full('vines', W(k, 2).s - 0.25, T1(k) + 0.3, { x: 0.3, y: 0.5, z: 1.08, cx: 180, cy: 320, shade: 0.35 }); fade(v.L, W(k, 2).s - 0.25, 0.45);
+  camTo(v, W(k, 2).s - 0.2, { x: 0.35, y: 0.8, z: 1.5 }, T1(k) - W(k, 2).s + 0.4, 'sine.inOut'); cue(W(k, 2).s, 'impact', 0.5);
   plate(k, 0, 1, { y: 126, size: 30, hero: { 0: 36 } });
   plate(k, 2, 3, { y: 440, size: 36, hero: { 2: 42, 3: 42 } });
   cut(v, T1(k) - 0.1);
@@ -198,9 +198,10 @@ const slideCard = (x, y, w, parent) => { const iw = w - 28, ih = Math.round(iw *
   const v = full('vines', T0(k) - 0.1, T1(k) + 0.3, { x: 0.3, y: 0.5, z: 1.0, cx: 180, cy: 320, shade: 0.35 });
   const a = W(k, 1).s - 0.2, d = W(k, 5).s - a;
   tl.fromTo(v.L, { clipPath: 'inset(0px 0px 0px 360px)' }, { clipPath: 'inset(0px 0px 0px 0px)', duration: d, ease: 'power1.inOut', immediateRender: true }, a); cue(a, 'whoosh-soft', 0.4);
+  [f, v].forEach(q => camTo(q, T0(k) - 0.25, { z: 1.07 }, a + d - T0(k) + 0.25, 'none'));
   const l = el('div', '', '', 'position:absolute;left:358px;top:0;width:4px;height:640px;background:#EFF7F1;box-shadow:0 0 14px rgba(0,0,0,0.5)', fx); tl.set(l, { opacity: 0 }, 0); tl.set(l, { opacity: 1 }, a); tl.fromTo(l, { x: 0 }, { x: -362, duration: d, ease: 'power1.inOut', immediateRender: true }, a); tl.set(l, { opacity: 0 }, a + d);
   tag('1996', 24, 404, T0(k) + 0.15, TX, { ltr: true, css: 'font-size:16px', out: a + d * 0.62 }); tag('2006', 252, 404, a + d * 0.45, TX, { ltr: true, css: 'font-size:16px' });
-  camTo(v, a + d, { z: 1.1 }, T1(k) - a - d + 0.2, 'none');
+  camTo(v, a + d, { z: 1.13 }, T1(k) - a - d + 0.2, 'none');
   plate(k, 0, 4, { y: 124, size: 26, hero: { 2: 33 } }, [3]);
   plate(k, 5, 7, { y: 442, size: 27, hero: { 7: 37 } });
   fadeOut(f.L, T1(k) - 0.1, 0.3); cut(v, T1(k) - 0.1);

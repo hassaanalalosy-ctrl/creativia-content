@@ -1,92 +1,50 @@
 [
  {
-  "name": "tn-main",
-  "url": "https://www.thenationalnews.com/resizer/v2/IH4CXHOTKFEXLG7ZQ6I6KLTJE4.JPG?auth=c19c91db64f806a41859f105a29c81849f5f1020b38868d8a5fc9ec7c7836243&smart=true&width=1600"
- },
- {
-  "name": "tn-sketch",
-  "url": "https://www.thenationalnews.com/resizer/v2/JXHKISEOBFAO5O3L3ON56KWQAQ.JPG?auth=a44803f05db31a15e17136f33716d314f4ad069ab9e2064b5f0a444403c1babe&smart=true&width=1600"
- },
- {
-  "name": "tn-portrait",
-  "url": "https://www.thenationalnews.com/resizer/v2/SHZ55OYOVFAZNOWY3JSZ2TNWBU.jpg?auth=86de0ccdecc7152128c218206ac135378a3f7a1fe14ab24cb180274557c99b03&smart=true&width=1600"
- },
- {
-  "name": "tn-logo",
-  "url": "https://www.thenationalnews.com/resizer/v2/JGSKJ3DG3RFZLKOODHARAOJQ3Q.jpg?auth=bd76689e0fc465b9edf9b0dfe5cbb26b5952ba4e6bbd013e9c47a8f622dc53a3&smart=true&width=1600"
- },
- {
-  "name": "mz",
-  "url": "https://magzoid.com/wp-content/uploads/2023/01/IH4CXHOTKFEXLG7ZQ6I6KLTJE4-1.jpg"
- },
- {
-  "name": "an",
-  "url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2023/01/3624156-339916307.jpeg"
- },
- {
-  "name": "ws-portrait",
-  "url": "https://images.squarespace-cdn.com/content/v1/59d5c1972278e755eba7b1f9/1509523123534-QIYL6R3J1HD27CN78XWG/Wissam+SHawkat_B.jpg"
- },
- {
-  "name": "rj",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-.jpg"
- },
- {
-  "name": "rj1",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-1.jpg"
- },
- {
-  "name": "rj2",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-2.jpg"
- },
- {
-  "name": "rj3",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-3.jpg"
- },
- {
-  "name": "rj4",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-4.jpg"
- },
- {
-  "name": "rj5",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-5.jpg"
- },
- {
-  "name": "rj6",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-6.jpg"
- },
- {
-  "name": "rj7",
-  "url": "https://rijalmagazine.com/wp-content/uploads/2023/01/Wissam-Shawkat-7.jpg"
- },
- {
-  "name": "bf13",
-  "url": "https://static.wixstatic.com/media/7335d9_61c821dda59c4dda860f184019fd50f9~mv2.jpg"
- },
- {
-  "name": "bf16",
-  "url": "https://static.wixstatic.com/media/7335d9_9d1a9b0c8a4a4b1e813c34fc0424d62e~mv2.jpg"
- },
- {
-  "name": "bf17",
-  "url": "https://static.wixstatic.com/media/7335d9_e7dc5ffe76c04ed39ca3310946e9491f~mv2.jpg"
- },
- {
-  "name": "sh",
-  "search": "shanasheel Basra",
-  "site": "commons.wikimedia.org",
-  "n": 6
- },
- {
-  "name": "pl",
-  "search": "Basra palm trees Shatt al-Arab",
+  "name": "q0",
+  "search": "Basra old houses",
   "site": "commons.wikimedia.org",
   "n": 5
  },
  {
-  "name": "bl",
-  "search": "Basra logo sculpture sign",
+  "name": "q1",
+  "search": "Shanasheel",
   "site": "commons.wikimedia.org",
-  "n": 4
+  "n": 5
+ },
+ {
+  "name": "q2",
+  "search": "Shanashil Basra",
+  "site": "commons.wikimedia.org",
+  "n": 5
+ },
+ {
+  "name": "q3",
+  "search": "Basra balcony",
+  "site": "commons.wikimedia.org",
+  "n": 5
+ },
+ {
+  "name": "q4",
+  "search": "Old Basra",
+  "site": "commons.wikimedia.org",
+  "n": 5
+ },
+ {
+  "name": "q5",
+  "search": "Ashar canal Basra",
+  "site": "commons.wikimedia.org",
+  "n": 5
+ },
+ {
+  "name": "q6",
+  "search": "Shatt al-Arab Basra palm",
+  "site": "commons.wikimedia.org",
+  "n": 5
+ },
+ {
+  "name": "q7",
+  "search": "Basra corniche",
+  "site": "commons.wikimedia.org",
+  "n": 5
  }
 ]

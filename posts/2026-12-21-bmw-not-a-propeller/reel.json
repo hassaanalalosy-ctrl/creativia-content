@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-21-bmw-not-a-propeller",
+ "topic": "BMW roundel is not a propeller: Rapp's black ring + Bavarian blue/white (reversed, trademark law); the propeller myth came from a 1929 company magazine cover selling aero engines; BMW itself now says it is not a propeller.",
+ "category": "هوية بصرية · سيارات",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شعار",
+ "music": "assets/music/viacheslavstarostin-upbeat-upbeat-music-627648.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.2,
+ "sources": [
+  "https://www.bmwgroup.com/en/news/general/2026/bmw-logo.html",
+  "https://www.bmwblog.com/2019/08/12/the-definitive-story-behind-the-bmw-logo/",
+  "https://www.thedrive.com/news/29376/this-is-what-the-bmw-logo-really-means-and-no-its-not-an-airplane-propeller",
+  "https://motor1.com/features/816613/true-meaning-of-bmw-logo/"
+ ],
+ "images": {
+  "logo": "posts/2026-12-21-bmw-not-a-propeller/img/bmwsvg.png",
+  "ad1929": "posts/2026-12-21-bmw-not-a-propeller/img/ad1929.jpeg",
+  "evo": "posts/2026-12-21-bmw-not-a-propeller/img/evo.jpeg",
+  "logo2020": "posts/2026-12-21-bmw-not-a-propeller/img/logo2020.jpeg",
+  "car328": "posts/2026-12-21-bmw-not-a-propeller/img/car328.jpeg",
+  "ix3": "posts/2026-12-21-bmw-not-a-propeller/img/ix3.jpeg",
+  "rapp1917": "posts/2026-12-21-bmw-not-a-propeller/img/logo1917.jpeg",
+  "flag": "posts/2026-12-21-bmw-not-a-propeller/img/flag.png",
+  "rappad": "posts/2026-12-21-bmw-not-a-propeller/img/rapp-2.png",
+  "works": "posts/2026-12-21-bmw-not-a-propeller/img/rapp-4.jpg",
+  "works2": "posts/2026-12-21-bmw-not-a-propeller/img/rapp-1.jpg",
+  "engine": "posts/2026-12-21-bmw-not-a-propeller/img/bmwvi.jpg",
+  "merc": "posts/2026-12-21-bmw-not-a-propeller/img/merc-2.png",
+  "merccar": "posts/2026-12-21-bmw-not-a-propeller/img/merc-4.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت شعار بي إم دبليو؟ الكل يكول مروحة طيارة، بس هذا مو صحيح!",
+   "dur": 2,
+   "voice": "لاحَظِت شِعار بي إِم دَبليو؟ الكُل يْقول مَروَحة طَيّارة، بَس هٰذا مو صَحيح!"
+  },
+  {
+   "say": "القصة تبدي سنة ألف وتسعمية وسبعطعش، بشركة تسوي مكائن طيارات.",
+   "dur": 2,
+   "voice": "القِصّة تِبدي سَنة أَلف وتِسعميّة وسَبعطَعش، بشَرِكة تسَوّي مَكائِن طَيّارات."
+  },
+  {
+   "say": "اسمها راب، وشعارها حلقة سودة بنصها راس حصان.",
+   "dur": 2,
+   "voice": "اِسِمها راب، وشِعارها حَلقة سودة بنُصّها راس حْصان."
+  },
+  {
+   "say": "وبنفس السنة تغيّر اسمها: مصانع محركات بافاريا، يعني بي إم دبليو.",
+   "dur": 2,
+   "voice": "وبنَفس السَّنة تغَيَّر اِسِمها: مَصانِع مُحَرِّكات بافاريا، يَعني بي إِم دَبليو."
+  },
+  {
+   "say": "خلّوا الحلقة السودة، وبدل راب كتبوا الحروف الثلاثة.",
+   "dur": 2,
+   "voice": "خَلّوا الحَلقة السّودة، وبَدَل راب كِتبوا الحُروف الثَّلاثة."
+  },
+  {
+   "say": "وبالنص حطّوا أزرق وأبيض: ألوان علم بافاريا.",
+   "dur": 2,
+   "voice": "وبالنُّص حَطّوا أَزرَق وأَبيَض: أَلوان عَلَم بافاريا."
+  },
+  {
+   "say": "بس بالمقلوب! والسبب على الأغلب: القانون منع رموز الدولة بالشعارات.",
+   "dur": 2,
+   "voice": "بَس بالمَقلوب! والسَّبَب عَلى الأَغلَب: القانون مِنَع رُموز الدَّولة بالشِّعارات."
+  },
+  {
+   "say": "يعني الشعار من أوله علم، مو مروحة.",
+   "dur": 2,
+   "voice": "يَعني الشِّعار مِن أَوَّلَه عَلَم، مو مَروَحة."
+  },
+  {
+   "say": "طيب منين إجت قصة المروحة؟",
+   "dur": 2,
+   "voice": "طَيِّب مِنين إِجَت قِصّة المَروَحة؟"
+  },
+  {
+   "say": "سنة ألف وتسعمية وتسعة وعشرين، مجلة الشركة حطّت الشعار على مراوح طيارات.",
+   "dur": 2,
+   "voice": "سَنة أَلف وتِسعميّة وتِسعة وعِشرين، مَجَلّة الشَّرِكة حَطَّت الشِّعار عَلى مَراوِح طَيّارات."
+  },
+  {
+   "say": "لأنها جانت تبيع مكائن طيارات، والصورة علكت براس الناس!",
+   "dur": 2,
+   "voice": "لِأَنها چانَت تبيع مَكائِن طَيّارات، والصّورة عِلقَت براس النّاس!"
+  },
+  {
+   "say": "وبي إم دبليو سنين طويلة ما حاولت تصحح الغلط.",
+   "dur": 2,
+   "voice": "وبي إِم دَبليو سِنين طْويلة ما حاوْلَت تصَحِّح الغَلَط."
+  },
+  {
+   "say": "لحد ما هي نفسها كالت: الشعار مو مروحة!",
+   "dur": 2,
+   "voice": "لِحَد ما هِيَّ نَفِسها قالَت: الشِّعار مو مَروَحة!"
+  },
+  {
+   "say": "يعني الأسطورة الحلوة عاشت أكثر من الحقيقة!",
+   "dur": 2,
+   "voice": "يَعني الأُسطورة الحِلوة عاشَت أَكثَر مِن الحَقيقة!"
+  },
+  {
+   "say": "وانت فريق بي إم دبليو لو مرسيدس؟",
+   "dur": 2,
+   "voice": "وانتَ فَريق بي إِم دَبليو لو مِرسيدِس؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "لاحظت شعار BMW؟ الكل يكول مروحة طيارة… بس هذا مو صحيح ✦\n\nسنة 1917 شركة Rapp Motorenwerke بميونخ، اللي تسوي مكائن طيارات، تغيّر اسمها إلى Bayerische Motoren Werke، يعني «مصانع محركات بافاريا»: BMW. قدّموا على الشعار يوم 5 أكتوبر 1917 وانسجّل رسمياً يوم 10 ديسمبر 1917. خلّوا الحلقة السودة من شعار Rapp، وبدل الاسم كتبوا BMW.\n\nبالنص حطّوا الأزرق والأبيض، ألوان بافاريا، بس بترتيب مقلوب عن العلم. والسبب على الأغلب: قانون العلامات التجارية وقتها منع رموز الدولة بالشعارات.\n\nقصة المروحة بدت بعد 12 سنة: سنة 1929 غلاف مجلة الشركة حطّ الشعار على مراوح طيارات، لأنها جانت تبيع مكائن طيارات. الصورة علكت، ورجعت بإعلان ثاني سنة 1942، والشركة ما حاولت تصحّحها سنين طويلة. اليوم BMW نفسها تكول: الشعار مو مروحة.\n\nالدرس: أحياناً الناس تكتب قصة شعارك بدالك، والصورة الحلوة تعيش أكثر من الحقيقة.\n\nوانت فريق BMW 💙 لو مرسيدس ⭐؟\n\n@bmw\nالشعارات والصور: BMW Group Classic · Wikimedia Commons\nالمصادر: BMW Group · BMWBLOG · The Drive · Motor1\n\n#كريتيفيا #هوية_بصرية #شعارات #سيارات #تصميم #BMW #LogoDesign #Branding"
+}

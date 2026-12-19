@@ -78,8 +78,8 @@ const BILL = '<rect x="1" y="1" width="118" height="54" rx="5" fill="#CFE8C9" st
   const k = 4, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
   const big = el('div', 'solo hero', '<span class="wi" dir="ltr">Xbox</span>', 'left:0;right:0;text-align:center;top:228px;font-size:88px', g);
   tl.fromTo(big, { scale: 0.3, opacity: 0, filter: 'blur(12px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: 0.55, ease: 'back.out(1.6)', immediateRender: true }, W(k, 3).s - 0.08); cue(W(k, 3).s, 'impact', 0.45);
-  const d = pic('duke', 105, 344, 150, g); enter(d, W(k, 3).s + 0.15, { y: 60, opacity: 0, rotation: 6 }, 0.55, 'back.out(1.4)');
-  tl.to(d, { scale: 1.06, duration: T1(k) - W(k, 3).s, ease: 'none' }, W(k, 3).s + 0.7);
+  const d = pic('duke', 105, 344, 150, g); enter(d, T0(k) + 0.1, { y: 60, opacity: 0, rotation: 6 }, 0.55, 'back.out(1.4)');
+  tl.to(d, { scale: 1.06, duration: T1(k) - T0(k) - 0.7, ease: 'none' }, T0(k) + 0.7);
   say(k, 0, 4, { y: 124, size: 28, hero: { 3: 34, 4: 34 } });
   end(k, g, 'flash');
 }
@@ -88,8 +88,8 @@ const COLS = [['#E8423F', 0], ['#F39A2B', 1], ['#F2D23C', 2], [XG, 3], ['#8E5BD8
 {
   const g = group(T0(5) - 0.1, T1(7) + 0.1), sv = marks(g);
   // 5 · logo time: an empty logo, drawn as a sketch, waits for a colour
-  const q = svgLayer(g); path(q, 'M180 214 A86 86 0 1 0 180.1 214', W(5, 2).s - 0.1, 0.7, { width: 4, dash: '8 8', out: W(5, 7).s - 0.2 });
-  const qm = svgBox('<text x="60" y="62" text-anchor="middle" dominant-baseline="central" font-family="Rubik" font-weight="800" font-size="84" fill="#9BFFC2">؟</text>', 120, 238, 120, 124, g); enter(qm, W(5, 3).s - 0.1, { scale: 1.8, opacity: 0, filter: 'blur(10px)' }, 0.5, 'back.out(1.6)'); fadeOut(qm, W(5, 7).s - 0.25, 0.25); cue(W(5, 3).s, 'pop', 0.35);
+  const q = svgLayer(g); path(q, 'M180 214 A86 86 0 1 0 180.1 214', T0(5) + 0.1, 0.7, { width: 4, dash: '8 8', out: W(5, 7).s - 0.2 });
+  const qm = svgBox('<text x="60" y="62" text-anchor="middle" dominant-baseline="central" font-family="Rubik" font-weight="800" font-size="84" fill="#9BFFC2">؟</text>', 120, 238, 120, 124, g); enter(qm, W(5, 1).s - 0.1, { scale: 1.8, opacity: 0, filter: 'blur(10px)' }, 0.5, 'back.out(1.6)'); fadeOut(qm, W(5, 7).s - 0.25, 0.25); cue(W(5, 1).s, 'pop', 0.35);
   const ms = COLS.map(([c, i]) => { const m = marker(c, 70, 196 + i * 26, 220, g); const t = W(5, 8).s - 0.1 + i * 0.09; tl.fromTo(m, { x: 240, opacity: 0, rotation: -10 }, { x: 0, opacity: 1, rotation: 0, duration: 0.5, ease: 'back.out(1.4)', immediateRender: true }, t); if (i % 2 === 0) cue(t, 'tick', 0.3); return m; });
   // 6 · everybody grabs one: they fly off, left to right of the stack, except green and blue
   const go = [0, 1, 2, 4, 6];
@@ -137,13 +137,13 @@ const COLS = [['#E8423F', 0], ['#F39A2B', 1], ['#F2D23C', 2], [XG, 3], ['#8E5BD8
   [[212, 0], [124, 1], [36, 2]].forEach(([x, s]) => { for (let j = 0; j < 5; j++) { const b = svgBox(BILL, x, 352 - j * 22 - s * 10, 108, 50, g, '0 0 120 56'); const t = W(k, 3).s - 0.1 + s * 0.25 + j * 0.07; tl.fromTo(b, { y: -160, opacity: 0, rotation: (j % 2 ? 8 : -8) }, { y: 0, opacity: 1, rotation: (j % 2 ? 2 : -2), duration: 0.4, ease: 'back.out(1.3)', immediateRender: true }, t); if (j === 0) cue(t + 0.3, 'pop', 0.35); } });
   say(k, 0, 2, { y: 124, size: 27, hero: { 2: 32 } });
   say(k, 3, 8, { y: 432, size: 23, hero: { 3: 28, 4: 28 } });
-  end(k, g, 'whip');
+  tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.6); whip(T1(k) - 0.45);
 }
 // ===== 11 · The result? It looked like the Heathrow Express logo (zoom into the train) =====
 {
   const k = 11; tg(k);
   const f = full('hextrain', T0(k) - 0.25, T1(k) + 0.3, { x: 0.5, y: 0.5, z: 1.0, cx: 180, cy: 300, shade: 0.5 });
-  clipIn(f, T0(k) - 0.25, [60, 220, 240, 160, 16], 0.7);
+  iris(f, T0(k) - 0.25, 180, 300, 0.75);
   camTo(f, W(k, 3).s, { x: 0.58, y: 0.43, z: 3.4, shade: 0.35 }, W(k, 6).s - W(k, 3).s + 0.2, 'power2.inOut');
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX); const sv = svgLayer(H);
   scribble(sv, 180, 300, 62, 62, W(k, 6).s + 0.1, {});

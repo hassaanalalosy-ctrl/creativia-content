@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-22-xbox-green-marker",
+ "topic": "Why Xbox is green: Horace Luke's markers were taken, only green (and some blue) left; blue was PlayStation's, so the team drew in green and it stuck. The name was a DirectX Box placeholder; marketing's names were bad; the paid agency logo looked like the Heathrow Express logo in green, and was approved anyway.",
+ "category": "ألعاب · هوية بصرية",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة لون",
+ "music": "assets/music/zephiramusic-lofi-gaming-606302.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.2,
+ "sources": [
+  "https://www.timeextension.com/features/flashback-xbox-got-its-name-because-the-other-suggestions-were-fcking-appalling",
+  "https://destructoid.com/?p=167583",
+  "https://www.svg.com/1004185/the-real-reason-xboxs-logo-is-green",
+  "https://www.xboxygen.com/News/38876-Les-origines-du-logo-Xbox-je-n-avais-qu-un-marqueur-vert",
+  "https://meiobit.com/462504/xbox-a-escolha-do-nome-menos-pior/",
+  "https://news.microsoft.com/2001/11/15/xbox-erupts-on-the-scene/"
+ ],
+ "images": {
+  "console": "posts/2026-12-22-xbox-green-marker/img/console.png",
+  "duke": "posts/2026-12-22-xbox-green-marker/img/duke.jpg",
+  "hexlogo": "posts/2026-12-22-xbox-green-marker/img/hexlogo.png",
+  "hextrain": "posts/2026-12-22-xbox-green-marker/img/hextrain.jpg",
+  "pslogo": "posts/2026-12-22-xbox-green-marker/img/pslogo.png",
+  "directx": "posts/2026-12-22-xbox-green-marker/img/directx.png",
+  "xone": "posts/2026-12-22-xbox-green-marker/img/xone.jpg",
+  "x360": "posts/2026-12-22-xbox-green-marker/img/x360.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "ليش إكس بوكس أخضر؟ الجواب مو تصميم، الجواب قلم!",
+   "dur": 2,
+   "voice": "لِيش إِكس بوكس أَخضَر؟ الجَواب مو تَصميم، الجَواب قَلَم!"
+  },
+  {
+   "say": "سنة ألفين، مايكروسوفت تريد تدخل عالم الألعاب وتنافس سوني.",
+   "dur": 2,
+   "voice": "سَنة أَلفَين، مايكروسوفت تْريد تِدخُل عالَم الأَلعاب وتْنافِس سوني."
+  },
+  {
+   "say": "اسم الجهاز بالبداية جان مؤقت: دايركت إكس بوكس.",
+   "dur": 2,
+   "voice": "اِسِم الجِهاز بالبِداية چان مُؤَقَّت: دايرِكت إِكس بوكس."
+  },
+  {
+   "say": "قسم التسويق دوّر على اسم أحسن، وكل اقتراحاتهم طلعت فاشلة!",
+   "dur": 2,
+   "voice": "قِسِم التَّسويق دَوَّر عَلى اِسِم أَحسَن، وكُل اِقتِراحاتهُم طِلعَت فاشلة!"
+  },
+  {
+   "say": "فظل الاسم المؤقت: إكس بوكس.",
+   "dur": 2,
+   "voice": "فظَل الاِسِم المُؤَقَّت: إِكس بوكس."
+  },
+  {
+   "say": "بعدين إجا وقت الشعار، والمصمم هوراس لوك جاب أقلام جديدة.",
+   "dur": 2,
+   "voice": "بَعدين إِجا وَقت الشِّعار، والمُصَمِّم هوراس لوك جاب أَقلام جِديدة."
+  },
+  {
+   "say": "الكل أخذ منها، وما بقى غير أخضر وشوية أزرق.",
+   "dur": 2,
+   "voice": "الكُل أَخَذ مِنها، وما بِقى غير أَخضَر وشْوَيّة أَزرَق."
+  },
+  {
+   "say": "والأزرق مرفوض، لأنه لون بلايستيشن!",
+   "dur": 2,
+   "voice": "والأَزرَق مَرفوض، لِأَنّه لَون بلايستيشن!"
+  },
+  {
+   "say": "فرسم بالأخضر، اللون اللي محد يريده.",
+   "dur": 2,
+   "voice": "فرِسَم بالأَخضَر، اللَّون اللي مَحَّد يريدَه."
+  },
+  {
+   "say": "وشصار؟ الكل حبّه، والأخضر علك!",
+   "dur": 2,
+   "voice": "وشصار؟ الكُل حَبَّه، والأَخضَر عِلَق!"
+  },
+  {
+   "say": "وبعدين مايكروسوفت دفعت مئات آلاف الدولارات لشركة تحسّن الشعار.",
+   "dur": 2,
+   "voice": "وبَعدين مايكروسوفت دِفعَت مِئات آلاف الدّولارات لشَرِكة تحَسِّن الشِّعار."
+  },
+  {
+   "say": "والنتيجة؟ طلع يشبه شعار قطار مطار هيثرو بلندن!",
+   "dur": 2,
+   "voice": "والنَّتيجة؟ طِلَع يِشبَه شِعار قِطار مَطار هيثرو بلَندَن!"
+  },
+  {
+   "say": "الفريق كال: هذا شعار هيثرو بس أخضر، ووافقوا عليه!",
+   "dur": 2,
+   "voice": "الفَريق قال: هٰذا شِعار هيثرو بَس أَخضَر، ووافقوا عَلَيه!"
+  },
+  {
+   "say": "نزل الجهاز سنة ألفين وواحد، وصار الأخضر هوية إكس بوكس لليوم.",
+   "dur": 2,
+   "voice": "نِزَل الجِهاز سَنة أَلفَين وواحِد، وصار الأَخضَر هَويّة إِكس بوكس لليوم."
+  },
+  {
+   "say": "يعني أشهر لون بالألعاب إجا من قلم محد يريده!",
+   "dur": 2,
+   "voice": "يَعني أَشهَر لَون بالأَلعاب إِجا مِن قَلَم مَحَّد يريدَه!"
+  },
+  {
+   "say": "وانت فريق إكس بوكس الأخضر لو بلايستيشن الأزرق؟",
+   "dur": 2,
+   "voice": "وانتَ فَريق إِكس بوكس الأَخضَر لو بلايستيشن الأَزرَق؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": ""
+}

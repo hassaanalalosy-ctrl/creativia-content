@@ -9,7 +9,7 @@
  "music": "assets/music/gr0za-upbeat-upbeat-music-627570.mp3",
  "musicStart": 0,
  "voice": true,
- "coverAt": 1.6,
+ "coverAt": 4.9,
  "sources": [
   "https://en.wikipedia.org/wiki/Captain_America%27s_shield",
   "https://tombrevoort.com/2019/12/24/making-the-shield-into-captain-america/",
@@ -19,7 +19,18 @@
   "https://en.wikipedia.org/wiki/Pep_Comics",
   "https://bleedingcool.com/comics/archie-takes-over-with-pep-comics-41-up-for-auction"
  ],
- "images": {},
+ "images": {
+  "capshield": "posts/2026-12-23-captain-america-round-shield/img/capshield.png",
+  "cap1": "posts/2026-12-23-captain-america-round-shield/img/cap1.jpg",
+  "pep1": "posts/2026-12-23-captain-america-round-shield/img/pep1.jpg",
+  "pep36": "posts/2026-12-23-captain-america-round-shield/img/pep36.jpg",
+  "pep67": "posts/2026-12-23-captain-america-round-shield/img/pep67.jpg",
+  "simon": "posts/2026-12-23-captain-america-round-shield/img/simon.jpg",
+  "kirby": "posts/2026-12-23-captain-america-round-shield/img/kirby.jpg",
+  "archie": "posts/2026-12-23-captain-america-round-shield/img/archie.png",
+  "replica": "posts/2026-12-23-captain-america-round-shield/img/replica-1.jpg",
+  "cosplay": "posts/2026-12-23-captain-america-round-shield/img/cosplay-2.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {
@@ -97,5 +108,5 @@
    "dur": 3
   }
  ],
- "caption": ""
+ "caption": "لاحظت درع كابتن أمريكا مدوّر؟ بالبداية جان مثلث! ✦\n\nنهاية 1940 نزل أول عدد من «Captain America Comics» (تاريخ الغلاف مارس 1941)، من رسم جو سايمون وجاك كيربي لشركة Timely، اللي صارت بعدين Marvel. البطل يلبس العلم ويحمل درع مثلث مثل دروع الفرسان.\n\nالمشكلة؟ قبله بسنة، شركة MLJ نزّلت بطل اسمه «The Shield» (الدرع) بمجلة Pep Comics رقم 1 (يناير 1940)، وبدلته بالضبط بشكل الدرع المثلث. MLJ اعترضت واعتبرته تقليد، وTimely ما رادت مشاكل، فمن العدد الثاني (أبريل 1941) صار الدرع مدوّر: نجمة بيضة بالنص وحلقات حمرة وبيضة.\n\nوالمفارقة؟ بطل الدرع نفسه خسر غلاف مجلته لولد اسمه آرتشي سنة 1943، والشركة صار اسمها Archie Comics. واليوم الدرع المدوّر أشهر درع بعالم الأبطال.\n\nالدرس: أحياناً قيد صغير يصنع أقوى هوية.\n\nانت ويا المثلث 🔺 لو المدوّر 🔵؟\n\n@marvel @archiecomics\nالصور: Pep Comics (MLJ · Irv Novick · Bob Montana) · Captain America Comics #1 (Timely / Marvel) · Wikimedia Commons (RyC · Wyman Skaar)\nالمصادر: Wikipedia · Previews World · Tom Brevoort · We Minored in Film · Bleeding Cool\n\n#كريتيفيا #كوميكس #تصميم_شخصيات #مارفل #تصميم #CaptainAmerica #Marvel #ComicBooks"
 }

@@ -1,113 +1,96 @@
 [
   {
-    "name": "shieldhero",
-    "file": "shieldhero.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Cover_of_Pep_Comics_1_%28Jan._1940%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/Shield_(Archie_Comics)",
-    "bytes": 676330
+    "name": "cap1",
+    "file": "cap1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Captain_America_Comics-1_%28March_1941_Timely_Comics%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Captain_America_Comics-1_(March_1941_Timely_Comics).jpg",
+    "bytes": 86898,
+    "meta": {
+      "LicenseShortName": "Fair use",
+      "ImageDescription": "Cover of Captain America Comics #1 (Mar, 1941). Published by Timely Comics.  The debut of Captain America.  Art by Jack Kirby."
+    }
   },
   {
-    "name": "peps-1",
-    "file": "peps-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Cover_of_Pep_Comics_1_%28Jan._1940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Cover of Pep Comics 1 (Jan. 1940).jpg",
-    "bytes": 676330,
+    "name": "pep67",
+    "file": "pep67.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/PepNumber67.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:PepNumber67.jpg",
+    "bytes": 1047251,
     "meta": {
-      "Artist": "Irv Novick",
+      "Artist": "Al Fagaly",
       "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1940-01",
-      "ImageDescription": "Cover of Pep Comics 1 (Jan. 1940)"
+      "DateTimeOriginal": "1948-05",
+      "ImageDescription": "Archie Andrews and the gang on the cover of Pep number 67 (May 1948), artwork by Al Fagaly. By the late 40s, MLJ's superhero line was a fading memory and teen humor was the company's dominant genre."
     }
   },
   {
-    "name": "capshield",
-    "file": "capshield.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Captain_America%27s_shield.svg/3840px-Captain_America%27s_shield.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/Captain_America's_shield",
-    "bytes": 994927
-  },
-  {
-    "name": "replica-1",
-    "file": "replica-1.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cap%27s_shield_movie_replica_%2814234176472%29.jpg/3840px-Cap%27s_shield_movie_replica_%2814234176472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Cap's shield movie replica (14234176472).jpg",
-    "bytes": 1053109,
+    "name": "pep22-1",
+    "file": "pep22-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Cover_of_Pep_Comics_no._71_%28January_1949%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cover of Pep Comics no. 71 (January 1949).jpg",
+    "bytes": 2382405,
     "meta": {
-      "Artist": "RyC - Behind The Lens from San Francisco, United States of America",
-      "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2014-05-17 13:13",
-      "ImageDescription": "Cap's shield movie replica"
-    }
-  },
-  {
-    "name": "replica-2",
-    "file": "replica-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/7.24.19BrianMichaelBendisByLuigiNovi46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:7.24.19BrianMichaelBendisByLuigiNovi46.jpg",
-    "bytes": 993356,
-    "meta": {
-      "Artist": "Luigi Novi",
-      "LicenseShortName": "CC BY 4.0",
-      "DateTimeOriginal": "2019-07-24",
-      "ImageDescription": "Comics writer Brian Michael Bendis at a July 24, 2019 open book signing at Midtown Comics Downtown in Lower Manhattan. In the photo, Bendis is signing a fan's replica of Captain America's shield.\n\nThis photo was created by Luigi Novi. It is not in the public domain, and use of this file outside of t"
-    }
-  },
-  {
-    "name": "replica-3",
-    "file": "replica-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/7.24.19BrianMichaelBendisByLuigiNovi50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:7.24.19BrianMichaelBendisByLuigiNovi50.jpg",
-    "bytes": 968951,
-    "meta": {
-      "Artist": "Luigi Novi",
-      "LicenseShortName": "CC BY 4.0",
-      "DateTimeOriginal": "2019-07-24",
-      "ImageDescription": "Comics writer Brian Michael Bendis at a July 24, 2019 open book signing at Midtown Comics Downtown in Lower Manhattan. In the photo, Bendis is posing with a fan’s replica of Captain America's shield that he has just signed.\n\nThis photo was created by Luigi Novi. It is not in the public domain, and u"
-    }
-  },
-  {
-    "name": "replica-4",
-    "file": "replica-4.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Escudo_cap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Escudo cap.jpg",
-    "bytes": 61138,
-    "meta": {
-      "Artist": "J140781",
-      "LicenseShortName": "CC BY-SA 4.0",
-      "DateTimeOriginal": "2016-01-28",
-      "ImageDescription": "replica del escudo del Capitan America"
-    }
-  },
-  {
-    "name": "cap2-1",
-    "file": "cap2-1.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Index_of_every_story_published_in_British_comic_2000AD.pdf/page1-960px-Index_of_every_story_published_in_British_comic_2000AD.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Index of every story published in British comic 2000AD.pdf",
-    "bytes": 228542,
-    "meta": {
-      "Artist": "Richard2075",
-      "LicenseShortName": "CC BY-SA 3.0",
-      "DateTimeOriginal": "2023-09-17",
-      "ImageDescription": "This is an index of every story published in British comic 2000 AD from #1 in February 1977 to #2350 in September 2023."
-    }
-  },
-  {
-    "name": "cap2-2",
-    "file": "cap2-2.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/The_Stethoscope_Vol._2_No._20%2C_4_October_1944_%28IA_Stethoscope220441004%29.pdf/page1-1280px-The_Stethoscope_Vol._2_No._20%2C_4_October_1944_%28IA_Stethoscope220441004%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:The Stethoscope Vol. 2 No. 20, 4 October 1944 (IA Stethoscope220441004).pdf",
-    "bytes": 612871,
-    "meta": {
-      "Artist": "U.S. Naval Hospital Seattle",
+      "Artist": "Unknown cover artist",
       "LicenseShortName": "Public domain",
-      "ImageDescription": "CIVILIAN OFFICE FORMEDWAR CHEST DRIVE BEGINS OCTOBER 5Amundson Wins Hospital \"Blind Bogey\" Golf MeetJapanese Saber Becomes Letter OpenerTELEPHONE LOUNGE TO DOUBLE IN SIZEGardening Staff Fosters Nursery in Hospital ForestMeet Your Doctor ... Captain R. C. Lounsberry\"WILLIWAW\" VICTIM GETS SHIPSHAPE IN"
+      "DateTimeOriginal": "1949-01",
+      "ImageDescription": "Cover of Pep Comics no. 71 (January 1949). This is the last issue of Pep Comics that did not have copyright renewed, but not the last public domain issue as some in 1964-1966 were published with a defective copyright notice."
     }
   },
   {
-    "name": "cap2-3",
-    "file": "cap2-3.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_Grog_Ration_Vol._5_No._2_March-April_2010_%28IA_TheGrogRationVol5Number2MarApr2010%29.pdf/page1-960px-The_Grog_Ration_Vol._5_No._2_March-April_2010_%28IA_TheGrogRationVol5Number2MarApr2010%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:The Grog Ration Vol. 5 No. 2 March-April 2010 (IA TheGrogRationVol5Number2MarApr2010).pdf",
+    "name": "pep22-2",
+    "file": "pep22-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Cover_of_Pep_no._174_%28October_1964%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cover of Pep no. 174 (October 1964).jpg",
+    "bytes": 851051,
+    "meta": {
+      "Artist": "Cover artist: Bob White",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1964-10",
+      "ImageDescription": "Cover of Pep no. 174 (October 1964)"
+    }
+  },
+  {
+    "name": "pep22-3",
+    "file": "pep22-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cover_of_Laugh_Comics_no._182.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cover of Laugh Comics no. 182.jpg",
+    "bytes": 1232420,
+    "meta": {
+      "Artist": "According to Grand Comics Database:\nPencils:\t\nDan DeCarlo\nInks:\t\n?\nColors:\t\n?\n\nLetters:\t?",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "May 1966",
+      "ImageDescription": "Cover of Laugh Comics #182 (May 1966)"
+    }
+  },
+  {
+    "name": "pep41-1",
+    "file": "pep41-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/PepComics36a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:PepComics36a.jpg",
+    "bytes": 2416549,
+    "meta": {
+      "Artist": "Bob Montana",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1943-02",
+      "ImageDescription": "Archie Andrews with The Shield and The Hangman on the cover of Pep number 36 (MLJ, February 1943). Although Archie had debuted in 1941, it would be nearly two years before he appeared on the cover of the magazine."
+    }
+  },
+  {
+    "name": "pep41-2",
+    "file": "pep41-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bayfield_High_School_Yearbook_1955_-_DPLA_-_46a25d0d5e391d21176b46f5b42dd31d.pdf/page1-960px-Bayfield_High_School_Yearbook_1955_-_DPLA_-_46a25d0d5e391d21176b46f5b42dd31d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Bayfield High School Yearbook 1955 - DPLA - 46a25d0d5e391d21176b46f5b42dd31d.pdf",
+    "bytes": 279889,
+    "meta": {
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Bayfield High School Yearbook 1955, including students in grades first through twelfth, faculty, and staff."
+    }
+  },
+  {
+    "name": "capc2-1",
+    "file": "capc2-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_Grog_Ration_Vol._5_No._2_March-April_2010_%28IA_TheGrogRationVol5Number2MarApr2010%29.pdf/page1-960px-The_Grog_Ration_Vol._5_No._2_March-April_2010_%28IA_TheGrogRationVol5Number2MarApr2010%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:The Grog Ration Vol. 5 No. 2 March-April 2010 (IA TheGrogRationVol5Number2MarApr2010).pdf",
     "bytes": 185167,
     "meta": {
       "Artist": "U.S. Navy. Bureau of Medicine and Surgery",
@@ -116,76 +99,27 @@
     }
   },
   {
-    "name": "kirby",
-    "file": "kirby.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Jack-Kirby_art-of-jack-kirby_wyman-skaar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/Jack_Kirby",
-    "bytes": 529502
-  },
-  {
-    "name": "simon",
-    "file": "simon.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/JoeSimonatNYComicCon2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/Joe_Simon",
-    "bytes": 23311
-  },
-  {
-    "name": "archie",
-    "file": "archie.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Archie_on_the_cover_of_Archie_and_Me_no._1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/Archie_Andrews",
-    "bytes": 259695
-  },
-  {
-    "name": "cosplay-1",
-    "file": "cosplay-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Captain_America_and_Shield_Agent_cosplays_San_Diego_Comic_Con_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Captain America and Shield Agent cosplays San Diego Comic Con 2011.jpg",
-    "bytes": 292043,
+    "name": "capc2-2",
+    "file": "capc2-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Farm_credit_club_grapevine_%28IA_CAT11083488019%29.pdf/page1-960px-The_Farm_credit_club_grapevine_%28IA_CAT11083488019%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:The Farm credit club grapevine (IA CAT11083488019).pdf",
+    "bytes": 338621,
     "meta": {
-      "Artist": "PopCultureGeek.com",
-      "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2011-07-21",
-      "ImageDescription": "San Diego Comic-Con 2011 - Cosplays of Captain America and SHIELD agent"
+      "Artist": "United States. Farm Credit Administration",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Vol. 1, no. 1 omits title\n\nSubjects: Employees' magazines"
     }
   },
   {
-    "name": "cosplay-2",
-    "file": "cosplay-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2014_Dragon_Con_Cosplay_-_Captain_America_%2815120709731%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:2014 Dragon Con Cosplay - Captain America (15120709731).jpg",
-    "bytes": 1666768,
+    "name": "capc2-3",
+    "file": "capc2-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Yank%2C_the_Army_Weekly%2C_Vol._4%2C_No._3-_July_06%2C_1945_%28IA_1945-07-06YankMagazine%29.pdf/page1-960px-Yank%2C_the_Army_Weekly%2C_Vol._4%2C_No._3-_July_06%2C_1945_%28IA_1945-07-06YankMagazine%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Yank, the Army Weekly, Vol. 4, No. 3- July 06, 1945 (IA 1945-07-06YankMagazine).pdf",
+    "bytes": 264808,
     "meta": {
-      "Artist": "Amy from United States",
-      "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2014-08-29 14:26",
-      "ImageDescription": "Cosplay at Dragon Con 2014."
-    }
-  },
-  {
-    "name": "cosplay-3",
-    "file": "cosplay-3.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Cosplay_of_Female_Loki%2C_Hawkeye_and_Captain_America_at_the_2011_New_York_Comic_Con.jpg/3840px-Cosplay_of_Female_Loki%2C_Hawkeye_and_Captain_America_at_the_2011_New_York_Comic_Con.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Cosplay of Female Loki, Hawkeye and Captain America at the 2011 New York Comic Con.jpg",
-    "bytes": 1482367,
-    "meta": {
-      "Artist": "JoeInQueens from Queens, USA",
-      "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2011-10-13 20:04",
-      "ImageDescription": "Cosplay of Female Loki, Hawkeye and Captain America at the 2011 New York Comic Con"
-    }
-  },
-  {
-    "name": "cosplay-4",
-    "file": "cosplay-4.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Comic_Con_Experience_-_2014_-_Cosplay_Captain_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Comic Con Experience - 2014 - Cosplay Captain America.jpg",
-    "bytes": 189069,
-    "meta": {
-      "Artist": "Ricardo 清介 八木",
-      "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2014-12-06 17:13",
-      "ImageDescription": "Cosplay do personagem Capitão América na Comic Con Experience 2014"
+      "Artist": "United States. War Department\nUnited States. Armed Forces Information and Education Division\nUnited States. War Department. Special Services Division",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "This Week's Cover: \"On Omaha Beach, Normandy, where American troops invaded the Continent, French children now play hopscotch against a background of scuttled ships. For more of Cpl. Pat Coffey's pictures and a story of the Normandy beaches today, see pages 2, 3, 4 and 5.\"D+365 by Sgt. DeWitt Gilpin"
     }
   }
 ]

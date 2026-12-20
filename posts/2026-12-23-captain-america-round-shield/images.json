@@ -1,17 +1,7 @@
 [
- {"name": "cap1", "wiki": "Captain_America_Comics"},
- {"name": "cap1f", "file": "File:Captain America Comics 1.jpg", "site": "en.wikipedia.org"},
- {"name": "cap1s", "search": "Captain America Comics 1 1941 cover", "site": "commons.wikimedia.org", "n": 3},
- {"name": "shieldhero", "wiki": "Shield_(Archie_Comics)"},
- {"name": "pep1", "file": "File:Pep Comics 1.jpg", "site": "en.wikipedia.org"},
- {"name": "peps", "search": "Pep Comics 1940 Shield", "site": "commons.wikimedia.org", "n": 3},
- {"name": "capshield", "wiki": "Captain_America's_shield"},
- {"name": "replica", "search": "Captain America shield replica", "site": "commons.wikimedia.org", "n": 4},
- {"name": "cap2", "search": "Captain America Comics 2 1941", "site": "commons.wikimedia.org", "n": 3},
- {"name": "kirby", "wiki": "Jack_Kirby"},
- {"name": "simon", "wiki": "Joe_Simon"},
- {"name": "archie", "wiki": "Archie_Andrews"},
- {"name": "pep22", "search": "Pep Comics 22 Archie", "site": "commons.wikimedia.org", "n": 2},
- {"name": "capwiki", "wiki": "Captain_America"},
- {"name": "cosplay", "search": "Captain America cosplay shield", "site": "commons.wikimedia.org", "n": 4}
+ {"name": "cap1", "file": "File:Captain_America_Comics-1_(March_1941_Timely_Comics).jpg", "site": "en.wikipedia.org"},
+ {"name": "pep67", "file": "File:PepNumber67.jpg", "site": "en.wikipedia.org"},
+ {"name": "pep22", "search": "Pep Comics 22", "site": "en.wikipedia.org", "n": 3},
+ {"name": "pep41", "search": "Pep Comics 1943", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "capc2", "search": "Captain America Comics 2 April 1941", "site": "en.wikipedia.org", "n": 3}
 ]

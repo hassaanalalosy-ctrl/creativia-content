@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-23-captain-america-round-shield",
+ "topic": "Why Captain America's shield is round: Simon & Kirby's first shield (Captain America Comics #1, Dec 1940) was a triangular heater shield; MLJ's earlier hero The Shield (Pep Comics #1, Jan 1940) had a shield-shaped costume and MLJ objected, so Timely (later Marvel) made it round in issue #2. The Shield was later pushed off the Pep cover by Archie (1943) and MLJ became Archie Comics.",
+ "category": "كومكس · تصميم شخصيات",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة درع",
+ "music": "assets/music/gr0za-upbeat-upbeat-music-627570.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.6,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Captain_America%27s_shield",
+  "https://tombrevoort.com/2019/12/24/making-the-shield-into-captain-america/",
+  "https://www.previewsworld.com/Article/243670-The-Shield-Turns-80",
+  "https://weminoredinfilm.com/2014/04/03/why-the-shield-is-round-6-other-surprising-parts-of-captain-americas-74-year-comic-book-history/",
+  "https://en.wikipedia.org/wiki/Shield_(Archie_Comics)",
+  "https://en.wikipedia.org/wiki/Pep_Comics",
+  "https://bleedingcool.com/comics/archie-takes-over-with-pep-comics-41-up-for-auction"
+ ],
+ "images": {},
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت درع كابتن أمريكا مدوّر؟ بالبداية جان مثلث!",
+   "dur": 2,
+   "voice": "لاحَظِت دِرع كابتِن أَمريكا مْدَوَّر؟ بالبِداية چان مُثَلَّث!"
+  },
+  {
+   "say": "نهاية سنة ألف وتسعمية وأربعين، جو سايمون وجاك كيربي رسموا بطل جديد.",
+   "dur": 2,
+   "voice": "نِهايَة سَنَة أَلف وتِسعمِيّة وأَربَعين، جو سايمون وجاك كيربي رِسمَوا بَطَل جِديد."
+  },
+  {
+   "say": "كابتن أمريكا، يلبس العلم ويحمل درع شكله مثلث.",
+   "dur": 2,
+   "voice": "كابتِن أَمريكا، يِلبَس العَلَم ويِحمِل دِرع شَكلَه مُثَلَّث."
+  },
+  {
+   "say": "بس قبله بسنة، شركة إم إل جي عندها بطل اسمه الدرع.",
+   "dur": 2,
+   "voice": "بَس قَبلَه بسَنة، شَرِكة إِم إِل جي عِندها بَطَل اِسمَه الدِّرع."
+  },
+  {
+   "say": "وبدلته نفس شكل درع كابتن أمريكا بالضبط!",
+   "dur": 2,
+   "voice": "وبَدلَتَه نَفس شَكِل دِرع كابتِن أَمريكا بالضَّبُط!"
+  },
+  {
+   "say": "إم إل جي اعترضت: هذا تقليد!",
+   "dur": 2,
+   "voice": "إِم إِل جي اِعتِرضَت: هٰذا تَقليد!"
+  },
+  {
+   "say": "وتايملي، الشركة اللي صارت مارفل، ما رادت مشاكل.",
+   "dur": 2,
+   "voice": "وتايملي، الشَّرِكة اللي صارَت مارفِل، ما رادَت مَشاكِل."
+  },
+  {
+   "say": "فبالعدد الثاني، الدرع المثلث اختفى.",
+   "dur": 2,
+   "voice": "فبالعَدَد الثّاني، الدِّرع المُثَلَّث اِختِفى."
+  },
+  {
+   "say": "وطلع درع مدوّر: نجمة بيضة بالنص، وحلقات حمرة وبيضة.",
+   "dur": 2,
+   "voice": "وطِلَع دِرع مْدَوَّر: نَجمة بيضة بالنُّص، وحَلَقات حَمرة وبيضة."
+  },
+  {
+   "say": "وبطل الدرع؟ بعدها بسنتين، ولد اسمه آرتشي أخذ مكانه على الغلاف!",
+   "dur": 2,
+   "voice": "وبَطَل الدِّرع؟ بَعدها بسَنتَين، وَلَد اِسمَه آرتشي أَخَذ مَكانَه عَلى الغِلاف!"
+  },
+  {
+   "say": "وحتى الشركة غيّرت اسمها: آرتشي كوميكس!",
+   "dur": 2,
+   "voice": "وحَتّى الشَّرِكة غَيَّرَت اِسِمها: آرتشي كوميكس!"
+  },
+  {
+   "say": "اليوم محد يتذكر بطل الدرع، والدرع المدوّر صار أشهر درع بالعالم.",
+   "dur": 2,
+   "voice": "اليوم مَحَّد يِتذَكَّر بَطَل الدِّرع، والدِّرع المْدَوَّر صار أَشهَر دِرع بالعالَم."
+  },
+  {
+   "say": "يعني اعتراض صغير صنع أشهر شكل بعالم الأبطال!",
+   "dur": 2,
+   "voice": "يَعني اِعتِراض صغَيِّر صِنَع أَشهَر شَكِل بعالَم الأَبطال!"
+  },
+  {
+   "say": "وانت ويا المثلث لو المدوّر؟",
+   "dur": 2,
+   "voice": "وانتَ ويّا المُثَلَّث لو المْدَوَّر؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": ""
+}

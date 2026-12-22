@@ -1,125 +1,242 @@
 [
   {
-    "name": "moore",
-    "file": "moore.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
-    "bytes": 107419
+    "name": "camps-1",
+    "file": "camps-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Santa_Claus_in_Camp_%28from_Harper%27s_Weekly%29_MET_DP831805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa Claus in Camp (from Harper's Weekly) MET DP831805.jpg",
+    "bytes": 3845158,
+    "meta": {
+      "Artist": "Thomas Nast / Harper's Weekly",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "3 January 1863date QS:P571,+1863-01-03T00:00:00Z/11",
+      "ImageDescription": "Print; Prints"
+    }
   },
   {
-    "name": "nast81-1",
-    "file": "nast81-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Merry_Old_Santa_Claus_by_Thomas_Nast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Merry Old Santa Claus by Thomas Nast.jpg",
-    "bytes": 437778,
+    "name": "camps-2",
+    "file": "camps-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Santa_Claus_in_Camp_%28published_in_Harper%27s_Weekly%2C_January_3%2C_1863%29_MET_DP831803.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa Claus in Camp (published in Harper's Weekly, January 3, 1863) MET DP831803.jpg",
+    "bytes": 3361914,
     "meta": {
       "Artist": "Thomas Nast",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1881",
-      "ImageDescription": "Merry Old Santa Claus by Thomas Nast"
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "circa 1863date QS:P571,+1863-00-00T00:00:00Z/9,P1480,Q5727902",
+      "ImageDescription": "Print; Prints"
     }
   },
   {
-    "name": "nast81-2",
-    "file": "nast81-2.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Nast_Santa_cropped%2C_1881.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Nast Santa cropped, 1881.png",
-    "bytes": 262098,
+    "name": "camps-3",
+    "file": "camps-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Santa_Claus_in_camp_LCCN99400321.tif/lossy-page1-1920px-Santa_Claus_in_camp_LCCN99400321.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa Claus in camp LCCN99400321.tif",
+    "bytes": 1308999,
     "meta": {
-      "Artist": "Thomas Nast",
+      "Artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
       "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1881-01-01",
-      "ImageDescription": "Thomas Nast's most famous drawing, \"Merry Old Santa Claus\", from the January 1, 1881 edition of Harper's Weekly. Thomas Nast immortalized Santa Claus' current look with an initial illustration in an 1863 issue of Harper's Weekly, as part of a large illustration titled \"A Christmas Furlough\" in which"
+      "DateTimeOriginal": "1863",
+      "ImageDescription": "Title: Santa Claus in camp\nAbstract/medium: 1 print : wood engraving."
     }
   },
   {
-    "name": "nast81-3",
-    "file": "nast81-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/MerryOldSanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:MerryOldSanta.jpg",
-    "bytes": 252910,
+    "name": "puck-1",
+    "file": "puck-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Puck_Christmas_1902_-_Frank_A._Nankivell_1902_crop_The_Temptations_of_Saint_Nick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Puck Christmas 1902 - Frank A. Nankivell 1902 crop The Temptations of Saint Nick.jpg",
+    "bytes": 12241901,
     "meta": {
-      "Artist": "Thomas Nast",
+      "Artist": "Nankivell, Frank A. (Frank Arthur), 1869-1959, artist",
       "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1881-01-01",
-      "ImageDescription": "Thomas Nast's most famous drawing, \"Merry Old Santa Claus\", from the January 1, 1881 edition of Harper's Weekly. Thomas Nast immortalized Santa Claus' current look with an initial illustration in an 1863 issue of Harper's Weekly, as part of a large illustration titled \"A Christmas Furlough\" in which"
+      "DateTimeOriginal": "1902",
+      "ImageDescription": "Title: Puck Christmas 1902 / Frank A. Nankivell 1902.\nAbstract/medium: 1 print : chromolithograph."
     }
   },
   {
-    "name": "whiterock-1",
-    "file": "whiterock-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Santa_Claus_with_White_Rock_Ginger_Ale%2C_December_1923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Santa Claus with White Rock Ginger Ale, December 1923.jpg",
-    "bytes": 1907240,
+    "name": "puck-2",
+    "file": "puck-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Puck_Christmas_1902_-_Frank_A._Nankivell_1902._LCCN2010652186.jpg/3840px-Puck_Christmas_1902_-_Frank_A._Nankivell_1902._LCCN2010652186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Puck Christmas 1902 - Frank A. Nankivell 1902. LCCN2010652186.jpg",
+    "bytes": 4113133,
     "meta": {
-      "Artist": "Unknown authorUnknown author",
+      "Artist": "Nankivell, Frank A. (Frank Arthur), 1869-1959, artist",
       "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1923-12-13",
-      "ImageDescription": "Published in the December 13, 1923 edition of Life Magazine."
+      "DateTimeOriginal": "1902",
+      "ImageDescription": "Title: Puck Christmas 1902 / Frank A. Nankivell 1902.\nAbstract/medium: 1 print : chromolithograph."
     }
   },
   {
-    "name": "whiterock-2",
-    "file": "whiterock-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Santa_Claus_with_White_Rock_Ginger_Ale%2C_December_1923_Ad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Santa Claus with White Rock Ginger Ale, December 1923 Ad (cropped).jpg",
-    "bytes": 1675250,
+    "name": "puck-3",
+    "file": "puck-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/PuckMagazine24Dec1902.jpg/3840px-PuckMagazine24Dec1902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:PuckMagazine24Dec1902.jpg",
+    "bytes": 3659941,
     "meta": {
-      "Artist": "Unknown authorUnknown author",
+      "Artist": "Udo Keppler",
       "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1923-12-13",
-      "ImageDescription": "Published in the December 13, 1923 edition of Life Magazine."
+      "DateTimeOriginal": "1902",
+      "ImageDescription": "Title: Christmas in our new possessions / Kep.\nAbstract/medium: 1 print : chromolithograph."
     }
   },
   {
-    "name": "whiterock-3",
-    "file": "whiterock-3.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Santa_Fe_New_Mexican_1911-10-12.pdf/page1-1920px-Santa_Fe_New_Mexican_1911-10-12.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Santa Fe New Mexican 1911-10-12.pdf",
-    "bytes": 1943481,
+    "name": "puck-4",
+    "file": "puck-4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Puck_Christmas_1902_-_Frank_A._Nankivell_1902._LCCN2010652186.tif/lossy-page1-3840px-Puck_Christmas_1902_-_Frank_A._Nankivell_1902._LCCN2010652186.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Puck Christmas 1902 - Frank A. Nankivell 1902. LCCN2010652186.tif",
+    "bytes": 4146721,
     "meta": {
-      "Artist": "The Santa Fe New Mexican",
+      "Artist": "Nankivell, Frank A. (Frank Arthur), 1869-1959, artist",
       "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1911-10-12",
-      "ImageDescription": "Thursday, October 12, 1911 edition of the Santa Fe New Mexican."
+      "DateTimeOriginal": "1902",
+      "ImageDescription": "Title: Puck Christmas 1902 / Frank A. Nankivell 1902.\nAbstract/medium: 1 print : chromolithograph."
     }
   },
   {
-    "name": "prang-1",
-    "file": "prang-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Santa_Claus_detail_from_Christmas_by_Boston_Public_Library_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Santa Claus detail from Christmas by Boston Public Library (cropped).jpg",
-    "bytes": 126315,
+    "name": "sund-1",
+    "file": "sund-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Staty_av_Julius_Sundblom.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Staty av Julius Sundblom.jpg",
+    "bytes": 2759238,
     "meta": {
-      "Artist": "L. Prang &amp; Co. (publisher)",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1862",
-      "ImageDescription": "File name: 07_11_001462\nTitle: Christmas\nCreator/Contributor: L. Prang &amp; Co. (publisher)\nDate issued: \nCopyright date: 1862\nPhysical description note: \nGenre: Engravings; Montages\nLocation: Boston Public Library, Print Department\nRights: No known restrictions\n\nFlickr data on 2011-08-03:\n\nCamera:"
+      "Artist": "Erik Wannee",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2022-06-13 14:39:28",
+      "ImageDescription": "Statue of Julius Sundblom, in Mariehamn. In the background, the house of parliament of Åland is visible."
     }
   },
   {
-    "name": "prang-2",
-    "file": "prang-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Christmas_by_Boston_Public_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Christmas by Boston Public Library.jpg",
-    "bytes": 539279,
+    "name": "sund-2",
+    "file": "sund-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Haddon_Sundblom.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Haddon Sundblom.jpg",
+    "bytes": 82329,
     "meta": {
-      "Artist": "L. Prang &amp; Co. (publisher)",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1862",
-      "ImageDescription": "File name: 07_11_001462\nTitle: Christmas\nCreator/Contributor: L. Prang &amp; Co. (publisher)\nDate issued: \nCopyright date: 1862\nPhysical description note: \nGenre: Engravings; Montages\nLocation: Boston Public Library, Print Department\nRights: No known restrictions\n\nFlickr data on 2011-08-03:\n\nCamera:"
+      "Artist": "Unknown",
+      "LicenseShortName": "Fair use"
     }
   },
   {
-    "name": "prang-3",
-    "file": "prang-3.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Artists_of_Abraham_Lincoln_portraits_%28IA_artistxxxxxxxxx00linc%29.pdf/page1-960px-Artists_of_Abraham_Lincoln_portraits_%28IA_artistxxxxxxxxx00linc%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Artists of Abraham Lincoln portraits (IA artistxxxxxxxxx00linc).pdf",
-    "bytes": 30129,
+    "name": "sund-3",
+    "file": "sund-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Finnish_American_John_A_Sundblom_1952_%28485-OS%3B_JOKAHBL3D_C01-196%29.tif/lossy-page1-3840px-Finnish_American_John_A_Sundblom_1952_%28485-OS%3B_JOKAHBL3D_C01-196%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Finnish American John A Sundblom 1952 (485-OS; JOKAHBL3D C01-196).tif",
+    "bytes": 2818964,
     "meta": {
-      "Artist": "Lincoln Financial Foundation Collection",
+      "Artist": "Hugo Sundström",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "30 July 1952date QS:P571,+1952-07-30T00:00:00Z/11",
+      "ImageDescription": "Helsinki Summer Olympics 1952. Finnish American Mr. John A. Sundblom in Helsinki 30.7.1952."
+    }
+  },
+  {
+    "name": "sund-4",
+    "file": "sund-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Grave_of_Haddon_Hubbard_Sundblom_%281899%E2%80%931976%29_at_Memorial_Park_Cemetery%2C_Skokie%2C_IL.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Grave of Haddon Hubbard Sundblom (1899–1976) at Memorial Park Cemetery, Skokie, IL.jpg",
+    "bytes": 8649516,
+    "meta": {
+      "Artist": "Nick Number",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "2025-11-01 14:45:54",
+      "ImageDescription": "Grave of Haddon Hubbard Sundblom (1899–1976) at Memorial Park Cemetery, Skokie, IL"
+    }
+  },
+  {
+    "name": "cokesanta-1",
+    "file": "cokesanta-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Coca-Cola_Santa%2C_Omagh_-_geograph.org.uk_-_7926716.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Coca-Cola Santa, Omagh - geograph.org.uk - 7926716.jpg",
+    "bytes": 220001,
+    "meta": {
+      "Artist": "Kenneth  Allen",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2024-11-21",
+      "ImageDescription": "Coca-Cola Santa, Omagh"
+    }
+  },
+  {
+    "name": "cokesanta-2",
+    "file": "cokesanta-2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Coca-Cola_AI_ad_-_truck_with_misspelled_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Coca-Cola AI ad - truck with misspelled logo.png",
+    "bytes": 3693124,
+    "meta": {
+      "Artist": "Silverside AI for The Coca-Cola Company\n\nAI technologies used in the ad campaign include: Leonardo, Luma, Runway, Kling, Sora (OpenAI), and Minimax.",
       "LicenseShortName": "Public domain",
-      "ImageDescription": "From the files of the Lincoln Financial Foundation Collection\nExcerpts from newspapers and other sources\n18\nSubjects: Homer, Winslow, 1836-1910; Lincoln, Abraham, 1809-1865; Lincoln, Abraham, 1809-1865; Presidents in art; Engraving, American; Drawing, American; Presidents"
+      "DateTimeOriginal": "2024-11-15",
+      "ImageDescription": "Screenshot from the AI-assisted Coca-Cola holiday commercial \"Silver Santa\". This frame is an AI-generated image of a red truck trailer with a distorted version of the Coca-Cola logo misspelled as \"Coca-Coola\", awkwardly placed on the rear corner of the trailer, above the wheel and underride guard. "
+    }
+  },
+  {
+    "name": "cokesanta-3",
+    "file": "cokesanta-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Cafe_Coca_Cola-Santa_Ana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cafe Coca Cola-Santa Ana.jpg",
+    "bytes": 1073856,
+    "meta": {
+      "Artist": "PanameñaNeta",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "Taken on 23 June 2013, 10:18:31",
+      "ImageDescription": "This is a picture of the panamanian cultural heritage monument with the ID"
+    }
+  },
+  {
+    "name": "cokesanta-4",
+    "file": "cokesanta-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Caf%C3%A9_Coca_Cola_en_Santa_Ana.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Café Coca Cola en Santa Ana.JPG",
+    "bytes": 3682549,
+    "meta": {
+      "Artist": "Franco4444",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-09-25 13:26:14",
+      "ImageDescription": "This is a picture of the panamanian cultural heritage monument with the ID"
+    }
+  },
+  {
+    "name": "cokelogo",
+    "file": "cokelogo.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/3840px-Coca-Cola_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg",
+    "bytes": 286364,
+    "meta": {
+      "Artist": "The Coca-Cola Company",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "August 1946 (minor fixes afterwards – see file history below)",
+      "ImageDescription": "Wordmark of Coca-Cola, trademarked by The Coca-Cola Company, but because the logo is simply \"Coca-Cola\", there is no proof as to who originally wrote it. Master Penman Louis Madarasz (1859–1910) was said to have told one of his students that the work was his own. When the work was created, Madarasz "
+    }
+  },
+  {
+    "name": "wwi-1",
+    "file": "wwi-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Editor_and_Publisher_1918-01-05-_Vol_50_Iss_30_%28IA_sim_editor-publisher_1918-01-05_50_30%29.pdf/page1-1280px-The_Editor_and_Publisher_1918-01-05-_Vol_50_Iss_30_%28IA_sim_editor-publisher_1918-01-05_50_30%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:The Editor and Publisher 1918-01-05- Vol 50 Iss 30 (IA sim editor-publisher 1918-01-05 50 30).pdf",
+    "bytes": 364587,
+    "meta": {
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "The Editor and Publisher 1918-01-05: Volume 50, Issue 30.Digitized from IA1532303-01.Previous issue: sim_editor-publisher_1917-12-29_50_29.Next issue: sim_editor-publisher_1918-01-12_50_31.\n\nSubjects: Advertising And Public Relations; Communications; Journalism; Printing; Trade Journals; microfilm"
+    }
+  },
+  {
+    "name": "wwi-2",
+    "file": "wwi-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Enterprise_1918-12-13_%28IA_cssf_001205%29.pdf/page1-1920px-The_Enterprise_1918-12-13_%28IA_cssf_001205%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:The Enterprise 1918-12-13 (IA cssf 001205).pdf",
+    "bytes": 1929855,
+    "meta": {
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Note for IA: Image may appear dark, creased, or faded due to the nature of microfilm. Text folded, missing, or skewed is inherent to the original.Series Title: The Enterprise: South San FranciscoDescription: Local South San Francisco newspaper documenting the town's growth as an industrial center.Ad"
+    }
+  },
+  {
+    "name": "wwi-3",
+    "file": "wwi-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/The_Tropico_Herald_1918-12-28_%28IA_cgl_001397%29.pdf/page1-960px-The_Tropico_Herald_1918-12-28_%28IA_cgl_001397%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:The Tropico Herald 1918-12-28 (IA cgl 001397).pdf",
+    "bytes": 287521,
+    "meta": {
+      "Artist": "Oliver Co.",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "CA-R Notes for IA: Image may appear dark or faded due to the nature of microfilm. Some text runs off the page, inherent to the original.Series Title: The Glendale HeraldDescription: These newspapers document the earliest history of Glendale as an incorporated city and the later-annexed community of "
     }
   }
 ]

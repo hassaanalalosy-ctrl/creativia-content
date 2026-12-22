@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-25-santa-red-coke-myth",
+ "topic": "Why Santa wears red: the myth that Coca-Cola made him red. Moore's poem (1823) gave no colour; Thomas Nast drew him for ~30 years (stars & stripes 1863) and his coat turned red; red Santa on Puck's Christmas 1902 cover and a White Rock ad in Life (1923); Coca-Cola hired Haddon Sundblom in 1931 (D'Arcy, Archie Lee), model Lou Prentiss then himself in a mirror, until 1964 — Coke didn't invent the red, it made its version the one the world remembers.",
+ "category": "إعلان · هوية بصرية",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة إعلان",
+ "music": "assets/music/atlasaudio-upbeat-swing-625742.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 2.6,
+ "sources": [
+  "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas",
+  "https://snopes.com/cokelore/santa.asp",
+  "https://kgw.com/article/news/verify/holiday-verify/coca-cola-did-not-invent-santa-claus-modern-image-costume-red-suit/536-d4c9529c-e97d-48e5-92e2-912c7ee609fc",
+  "https://www.ripleys.com/stories/coca-cola-santa",
+  "https://commons.wikimedia.org/wiki/File:Santa_Claus_with_White_Rock_Ginger_Ale,_December_1923.jpg",
+  "https://commons.wikimedia.org/wiki/File:Puck_Christmas_1902_-_Frank_A._Nankivell_1902._LCCN2010652186.jpg"
+ ],
+ "images": {
+  "nast": "posts/2026-12-25-santa-red-coke-myth/img/nast81-1.jpg",
+  "moore": "posts/2026-12-25-santa-red-coke-myth/img/moore.png",
+  "camp": "posts/2026-12-25-santa-red-coke-myth/img/camps-1.jpg",
+  "puck": "posts/2026-12-25-santa-red-coke-myth/img/puck-1.jpg",
+  "whiterock": "posts/2026-12-25-santa-red-coke-myth/img/whiterock-1.jpg",
+  "sund": "posts/2026-12-25-santa-red-coke-myth/img/sund-2.jpg",
+  "cokesta": "posts/2026-12-25-santa-red-coke-myth/img/cokesanta-1.jpg",
+  "cokelogo": "posts/2026-12-25-santa-red-coke-myth/img/cokelogo.png"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "ليش بابا نويل لابس أحمر؟ الكل يكول: كوكاكولا!",
+   "dur": 2,
+   "voice": "لِيش بابا نُويل لابِس أَحمَر؟ الكُل يِقول: كوكاكولا!"
+  },
+  {
+   "say": "بس هاي القصة نصها غلط.",
+   "dur": 2,
+   "voice": "بَس هاي القِصّة نُصها غَلَط."
+  },
+  {
+   "say": "بقصيدة سنة ألف وثمنمية وثلاثة وعشرين، وصفوه شايب سمين وفرحان.",
+   "dur": 2,
+   "voice": "بقَصيدة سَنة أَلف وثمَنمِية وثَلاثة وعِشرين، وِصفوه شايِب سَمين وفَرحان."
+  },
+  {
+   "say": "بس ولا كلمة عن لون ملابسه!",
+   "dur": 2,
+   "voice": "بَس وَلا كِلمة عَن لَون مَلابسَه!"
+  },
+  {
+   "say": "سنة ألف وثمنمية وثلاثة وستين، الرسام توماس ناست لبّسه علم أمريكا.",
+   "dur": 2,
+   "voice": "سَنة أَلف وثمَنمِية وثَلاثة وسِتّين، الرَّسّام توماس ناسْت لَبَّسَه عَلَم أَمريكا."
+  },
+  {
+   "say": "ورسمه ثلاثين سنة، لحد ما صار قاطه أحمر.",
+   "dur": 2,
+   "voice": "ورِسَمَه ثلاثين سَنة، لِحَدّ ما صار قاطَه أَحمَر."
+  },
+  {
+   "say": "وبمجلة باك سنة ألف وتسعمية واثنين، بابا نويل أحمر على الغلاف!",
+   "dur": 2,
+   "voice": "وبمَجَلّة باك سَنة أَلف وتِسعمِية واثنَين، بابا نُويل أَحمَر عَلى الغِلاف!"
+  },
+  {
+   "say": "وسنة ألف وتسعمية وثلاثة وعشرين، شركة مشروبات ثانية حطته أحمر بإعلانها.",
+   "dur": 2,
+   "voice": "وسَنة أَلف وتِسعمِية وثَلاثة وعِشرين، شَرِكة مَشروبات ثانية حَطَّته أَحمَر بإعلانها."
+  },
+  {
+   "say": "يعني قبل كوكاكولا بثمن سنين!",
+   "dur": 2,
+   "voice": "يَعني قَبُل كوكاكولا بثمُن سِنين!"
+  },
+  {
+   "say": "سنة ألف وتسعمية وواحد وثلاثين، كوكاكولا طلبت من هادون سندبلوم يرسمه.",
+   "dur": 2,
+   "voice": "سَنة أَلف وتِسعمِية وواحِد وثَلاثين، كوكاكولا طِلبَت مِن هادون سَندبلوم يِرسِمَه."
+  },
+  {
+   "say": "رسم صديقه، بياع متقاعد، وبعدين رسم نفسه بالمراية!",
+   "dur": 2,
+   "voice": "رِسَم صَديقَه، بيّاع مِتقاعِد، وبَعدين رِسَم نَفسَه بالمْراية!"
+  },
+  {
+   "say": "وثلاث وثلاثين سنة، سانتا كوكاكولا بكل مجلة ولوحة إعلان.",
+   "dur": 2,
+   "voice": "وثلاث وثلاثين سَنة، سانتا كوكاكولا بكُل مَجَلّة ولَوحة إعلان."
+  },
+  {
+   "say": "فكوكاكولا ما اخترعت الأحمر، بس نسختها هي اللي علكت براس العالم.",
+   "dur": 2,
+   "voice": "فكوكاكولا ما اختِرعَت الأَحمَر، بَس نُسخِتها هِيَّ اللي عِلقَت براس العالَم."
+  },
+  {
+   "say": "الدرس: مو لازم تخترع الفكرة، المهم تكررها أحسن من الكل.",
+   "dur": 2,
+   "voice": "الدَّرس: مو لازِم تِختِرِع الفِكرة، المُهِم تكَرِّرها أَحسَن مِن الكُل."
+  },
+  {
+   "say": "وانت جنت مصدّق؟ اي لو لا؟",
+   "dur": 2,
+   "voice": "وانتَ چِنِت مْصَدِّق؟ إي لو لا؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "ليش بابا نويل لابس أحمر؟ الكل يكول كوكاكولا… بس القصة نصها غلط ✦\n\nقصيدة «A Visit from St. Nicholas» (1823) وصفت بابا نويل شايب سمين وفرحان، بس ما ذكرت لون ملابسه. بعدها الرسام Thomas Nast رسمه بمجلة Harper's Weekly سنة 1863 لابس نجوم وخطوط علم أمريكا، وظل يرسمه حوالي 30 سنة لحد ما صار قاطه أحمر.\n\nوقبل كوكاكولا بسنين، بابا نويل الأحمر جان على غلاف مجلة Puck بعيد الميلاد 1902، وبإعلان مشروب White Rock بمجلة Life سنة 1923.\n\nسنة 1931 وكالة D'Arcy طلبت لكوكاكولا رسومات من الرسام Haddon Sundblom. رسم صديقه Lou Prentiss (بياع متقاعد)، وبعد وفاته رسم نفسه بالمراية، وظل يرسم سانتا كوكاكولا لحد 1964. وكوكاكولا نفسها تكول إن قصة «الأحمر لون كوكاكولا» خرافة.\n\nالدرس: مو لازم تخترع الفكرة… المهم تكررها أحسن من الكل.\n\nانت جنت مصدّق القصة؟ 👍 لو 👎\n\n@cocacola\nالصور: Thomas Nast (Harper's Weekly 1863 · 1881) · Frank A. Nankivell (Puck 1902) · White Rock (Life 1923) · Troy Sentinel 1823 · Wikimedia Commons (geograph.org.uk)\nالمصادر: The Coca-Cola Company · Snopes · KGW Verify · Ripley's\n\nكل عام وانتم بخير 🎄\n\n#كريتيفيا #إعلان #ماركتنغ #هوية_بصرية #تصميم #CocaCola #SantaClaus #Advertising"
+}

@@ -47,9 +47,8 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   const p = pic('moore', 24, 206, 312, g); enter(p, T0(k) + 0.05, { x: 80, opacity: 0, rotation: 3 }, 0.6); sweep(p, W(k, 6).s);
   tl.to(p, { scale: 1.05, duration: T1(k) - T0(k) - 0.6, ease: 'none' }, T0(k) + 0.6);
   bracket(sv, 18, 200, 324, 232, W(k, 6).s - 0.05);
-  const n = year('1823', 112, W(k, 1).s - 0.1, 58); count(n, 1800, 1823, W(k, 1).s, 1.1);
-  tag('Troy Sentinel', 0, 176, W(k, 3).s, g, { ltr: true, css: 'left:180px;transform:translateX(-50%)' });
-  plate(k, 6, 9, { y: 446, size: 25, hero: { 9: 32 } });
+  const n = year('1823', 116, W(k, 1).s - 0.1, 48); count(n, 1800, 1823, W(k, 1).s, 1.1);
+  plate(k, 6, 9, { y: 440, size: 25, hero: { 9: 32 } }, [1]);
   end(k, g, 'flash');
 }
 // ===== 3 · …but not one word about the colour of his clothes =====
@@ -74,7 +73,7 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   camTo(f, W(k, 8).s - 0.4, { x: 0.66, y: 0.56, z: 2.3, shade: 0.2 }, 1.1, 'power2.inOut');
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX); const sv = svgLayer(H);
   scribble(sv, 180, 300, 70, 84, W(k, 9).s, {}); cue(W(k, 9).s, 'impact', 0.4);
-  tag('Harper\'s Weekly · 1863', 0, 166, T0(k) + 0.2, H, { ltr: true, css: 'left:180px;transform:translateX(-50%)', out: W(k, 8).s });
+  tag('Harper\'s Weekly · 1863', 0, 184, T0(k) + 0.2, H, { ltr: true, css: 'left:180px;transform:translateX(-50%)', out: W(k, 8).s });
   plate(k, 5, 7, { y: 112, size: 26, hero: { 7: 32 } });
   plate(k, 8, 10, { y: 446, size: 28, hero: { 9: 36 } });
   cut(f, T1(k) - 0.1);
@@ -86,8 +85,8 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   const b = pic('nast', 30, 206, 148, g); enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
   enter(b, W(k, 5).s - 0.15, { x: -60, opacity: 0, filter: 'blur(10px)' }, 0.6); sweep(b, W(k, 7).s);
   path(sv, 'M200 300 L184 300 M192 292 L184 300 L192 308', W(k, 4).s, 0.35, { width: 4 });
-  tag('1863', 0, 392, T0(k) + 0.3, g, { ltr: true, css: 'left:268px;transform:translateX(-50%)' });
-  tag('1881', 0, 392, W(k, 6).s, g, { ltr: true, css: 'left:104px;transform:translateX(-50%)' });
+  tag('1863', 0, 404, T0(k) + 0.3, g, { ltr: true, css: 'left:268px;transform:translateX(-50%)' });
+  tag('1881', 0, 404, W(k, 6).s, g, { ltr: true, css: 'left:104px;transform:translateX(-50%)' });
   cue(W(k, 7).s, 'impact', 0.45);
   say(k, 0, 2, { y: 112, size: 28, hero: { 1: 36 } });
   plate(k, 3, 7, { y: 446, size: 26, hero: { 7: 36 } });
@@ -100,9 +99,9 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   clipIn(f, T0(k) - 0.25, [110, 210, 140, 180, 14], 0.7);
   camTo(f, W(k, 8).s - 0.2, { x: 0.5, y: 0.5, z: 0.72, shade: 0.4 }, 1.2, 'power2.inOut'); cue(W(k, 8).s, 'pop', 0.4);
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX);
-  tag('Puck · 1902', 0, 166, T0(k) + 0.3, H, { ltr: true, css: 'left:180px;transform:translateX(-50%)' });
+  tag('Puck · 1902', 0, 184, T0(k) + 0.3, H, { ltr: true, css: 'left:180px;transform:translateX(-50%)' });
   plate(k, 0, 1, { y: 112, size: 28, hero: { 1: 34 } });
-  plate(k, 6, 10, { y: 446, size: 26, hero: { 8: 34 } });
+  plate(k, 6, 10, { y: 434, size: 26, hero: { 8: 34 } }, [1]);
   cut(f, T1(k) - 0.1);
 }
 // ===== 7 · 1923: another drinks company put him in red in its ad (White Rock, Life) =====
@@ -123,11 +122,11 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   const l = logo(26, 238, 110, g); enter(l, W(k, 2).s - 0.1, { y: 20, opacity: 0 }, 0.45); cue(W(k, 2).s, 'pop', 0.3);
   path(sv, 'M293 300 L81 300', T0(k) + 0.25, 1.0, { width: 4 });
   path(sv, 'M293 292 L293 308 M81 292 L81 308', T0(k) + 0.25, 0.3, { width: 4 });
-  tag('1923', 0, 314, T0(k) + 0.4, g, { ltr: true, css: 'left:293px;transform:translateX(-50%)' });
-  tag('1931', 0, 314, W(k, 2).s, g, { ltr: true, css: 'left:81px;transform:translateX(-50%)' });
-  const n = year('8', 330, W(k, 3).s - 0.1, 70); count(n, 0, 8, W(k, 3).s, 0.8); cue(W(k, 4).s, 'impact', 0.45);
+  tag('1923', 0, 322, T0(k) + 0.4, g, { ltr: true, css: 'left:293px;transform:translateX(-50%)' });
+  tag('1931', 0, 322, W(k, 2).s, g, { ltr: true, css: 'left:81px;transform:translateX(-50%)' });
+  const n = year('8', 352, W(k, 3).s - 0.1, 64, { css: 'left:130px;width:100px;text-align:center' }); count(n, 0, 8, W(k, 3).s, 0.8); cue(W(k, 4).s, 'impact', 0.45);
   say(k, 0, 2, { y: 112, size: 30 });
-  say(k, 3, 4, { y: 446, size: 30, hero: { 4: 36 } });
+  say(k, 3, 4, { y: 456, size: 30, hero: { 4: 36 } });
   end(k, g, 'flash');
 }
 // ===== 9 · 1931: Coca-Cola asked Haddon Sundblom to paint him =====
@@ -137,7 +136,7 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   tl.to(s, { y: -6, duration: 0.8, yoyo: true, repeat: 1, ease: 'sine.inOut' }, W(k, 10).s);
   const l = logo(105, 250, 150, g); enter(l, T0(k) + 0.1, { scale: 1.5, opacity: 0 }, 0.45, 'back.out(1.6)');
   tl.to(l, { opacity: 0, scale: 0.6, duration: 0.3, ease: 'power2.in' }, W(k, 8).s - 0.4);
-  const n = year('1931', 112, T0(k) + 0.1, 56, { out: W(k, 5).s - 0.3 }); count(n, 1923, 1931, T0(k) + 0.2, 1.0);
+  const n = year('1931', 120, T0(k) + 0.1, 56, { out: W(k, 5).s - 0.3 }); count(n, 1923, 1931, T0(k) + 0.2, 1.0);
   tag('Haddon Sundblom', 0, 372, W(k, 9).s, g, { ltr: true, css: 'left:180px;transform:translateX(-50%)' });
   say(k, 5, 7, { y: 112, size: 28, hero: { 5: 34 } });
   plate(k, 8, 10, { y: 446, size: 26 });
@@ -155,7 +154,7 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   enter(m, W(k, 5).s - 0.1, { scaleX: 0, opacity: 0 }, 0.55, 'back.out(1.4)'); cue(W(k, 5).s, 'whoosh', 0.35);
   tl.fromTo(im, { opacity: 0.4 }, { opacity: 1, duration: 0.4, immediateRender: true }, W(k, 7).s); cue(W(k, 7).s, 'pop', 0.35);
   plate(k, 0, 3, { y: 112, size: 25, hero: { 1: 30 } });
-  plate(k, 4, 7, { y: 446, size: 26, hero: { 7: 34 } });
+  plate(k, 4, 7, { y: 436, size: 26, hero: { 7: 34 } }, [1]);
   end(k, g, 'flash');
 }
 // ===== 11 · For 33 years, Coca-Cola's Santa was in every magazine and billboard =====
@@ -167,20 +166,20 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX);
   const n = el('div', 'solo hero bgp', '<span class="wi" dir="ltr">1931</span>', 'left:0;right:0;margin:auto;width:150px;text-align:center;top:112px;font-size:46px', H);
   fade(n, T0(k), 0.3); count(n, 1931, 1964, T0(k) + 0.2, W(k, 2).e - T0(k));
-  plate(k, 3, 8, { y: 446, size: 24, hero: { 4: 30 } }, [4]);
+  plate(k, 3, 8, { y: 436, size: 24, hero: { 4: 30 } }, [1]);
   cut(f, T1(k) - 0.1);
 }
 // ===== 12 · PAYOFF — Coke didn't invent the red, but its version stuck in the world's head =====
 {
   const k = 12, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k); cue(T0(k), 'riser', 0.3);
-  const row = [pic('whiterock', 250, 216, 86, g), pic('puck', 137, 216, 86, g), pic('nast', 24, 216, 86, g)];
+  const row = [pic('whiterock', 250, 222, 86, g), pic('puck', 137, 222, 86, g), pic('nast', 24, 222, 86, g)];
   row.forEach((p, i) => enter(p, T0(k) + 0.05 + i * 0.12, { y: 40, opacity: 0 }, 0.5));
   tl.to(row, { opacity: 0, scale: 0.7, filter: 'blur(6px)', duration: 0.4, ease: 'power2.in', stagger: 0.05 }, W(k, 4).s - 0.1);
-  const c = pic('cokesta', 80, 206, 200, g, { h: 210, pos: '22% 45%' });
+  const c = pic('cokesta', 85, 220, 190, g, { h: 186, pos: '22% 45%' });
   enter(c, W(k, 5).s - 0.1, { scale: 0.4, opacity: 0, rotation: -6 }, 0.7, 'back.out(1.4)');
   tl.to(c, { scale: 1.08, duration: 0.3, yoyo: true, repeat: 1 }, W(k, 8).s); cue(W(k, 8).s, 'impact', 0.5);
   plate(k, 0, 3, { y: 112, size: 25, hero: { 3: 32 } }, [1]);
-  plate(k, 4, 10, { y: 434, size: 23, hero: { 8: 30 } }, [6]);
+  plate(k, 4, 10, { y: 434, size: 24, hero: { 8: 30 } }, [3]);
   end(k, g, 'whip');
 }
 // ===== 13 · THE LESSON — you don't have to invent the idea; repeat it better than anyone =====
@@ -191,6 +190,7 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   say(k, 5, 9, { y: 300, size: 32, hero: { 6: 44 }, align: 'center' });
   [0, 1, 2].forEach(i => { const e = el('div', 'ghost', 'تكررها', 'left:0;right:0;text-align:center;top:' + (400 + i * 4) + 'px;font-size:40px', g); tl.fromTo(e, { opacity: 0, y: 0 }, { opacity: 0.18 - i * 0.05, y: 14 + i * 14, duration: 0.6, ease: 'power2.out', immediateRender: true }, W(k, 6).s + 0.1 + i * 0.12); });
   cue(W(k, 6).s, 'impact', 0.45);
+  tl.fromTo(TX, { scale: 1 }, { scale: 1.05, duration: T1(k) - T0(k), ease: 'none', immediateRender: false }, T0(k));
   end(k, g, 'flash');
 }
 // ===== 14 · YOUR CALL — did you believe it? yes or no =====

@@ -70,6 +70,7 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   const k = 4; tg(k);
   const f = full('camp', T0(k) - 0.25, T1(k) + 0.3, { x: 0.5, y: 0.5, z: 0.78, cx: 180, cy: 300, shade: 0.3 });
   iris(f, T0(k) - 0.25, 180, 300, 0.7);
+  camTo(f, T0(k) + 0.45, { x: 0.56, y: 0.52, z: 0.95 }, W(k, 8).s - 0.4 - T0(k) - 0.45, 'none');
   camTo(f, W(k, 8).s - 0.4, { x: 0.66, y: 0.56, z: 2.3, shade: 0.2 }, 1.1, 'power2.inOut');
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX); const sv = svgLayer(H);
   scribble(sv, 180, 300, 70, 84, W(k, 9).s, {}); cue(W(k, 9).s, 'impact', 0.4);
@@ -97,6 +98,7 @@ const zoomIn = (p, pos, s) => { const i = p.querySelector('img'); i.style.transf
   const k = 6; tg(k);
   const f = full('puck', T0(k) - 0.25, T1(k) + 0.3, { x: 0.5, y: 0.33, z: 1.7, cx: 180, cy: 300, shade: 0.3 });
   clipIn(f, T0(k) - 0.25, [110, 210, 140, 180, 14], 0.7);
+  camTo(f, T0(k) + 0.45, { x: 0.47, y: 0.36, z: 1.95 }, W(k, 8).s - 0.2 - T0(k) - 0.45, 'none');
   camTo(f, W(k, 8).s - 0.2, { x: 0.5, y: 0.5, z: 0.72, shade: 0.4 }, 1.2, 'power2.inOut'); cue(W(k, 8).s, 'pop', 0.4);
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX);
   tag('Puck · 1902', 0, 184, T0(k) + 0.3, H, { ltr: true, css: 'left:180px;transform:translateX(-50%)' });

@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-26-nintendo-playstation-betrayal",
+ "topic": "The Nintendo PlayStation: Sony built the SNES sound chip (Kutaragi), late-1988 deal for a CD add-on called Play Station; the contract gave Sony control of the disc format and its licensing; Yamauchi secretly negotiated with Philips; at CES June 1991 Sony announced it and the next day Nintendo announced Philips ('the greatest betrayal'); Sony went alone: PlayStation Dec 1994, first home console past 100M; Philips CD-i failed with poor Nintendo-character games; one known prototype found in an attic in 2015, sold for $360,000 at Heritage Auctions in 2020.",
+ "category": "ألعاب · تصميم منتجات",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة ألعاب",
+ "music": "assets/music/ikoliks_aj-upbeat-upbeat-music-628248.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.8,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+  "https://www.trustedreviews.com/opinion/the-story-of-the-snes-playstation-2934807",
+  "https://kotaku.com/nintendo-play-station-sells-at-auction-for-360-000-1842154345",
+  "https://gamesradar.com/uk/the-worlds-only-known-nintendo-playstation-has-sold-for-dollar360000"
+ ],
+ "images": {
+  "proto": "posts/2026-12-26-nintendo-playstation-betrayal/img/proto.jpg",
+  "protow": "posts/2026-12-26-nintendo-playstation-betrayal/img/protoa-3.jpg",
+  "protoback": "posts/2026-12-26-nintendo-playstation-betrayal/img/protob-2.jpg",
+  "snes": "posts/2026-12-26-nintendo-playstation-betrayal/img/snes-1.jpg",
+  "cdi": "posts/2026-12-26-nintendo-playstation-betrayal/img/cdi-2.jpg",
+  "ps1": "posts/2026-12-26-nintendo-playstation-betrayal/img/ps1-1.jpg",
+  "pslogo": "posts/2026-12-26-nintendo-playstation-betrayal/img/pslogo.png",
+  "nlogo": "posts/2026-12-26-nintendo-playstation-betrayal/img/nlogo.png",
+  "sonylogo": "posts/2026-12-26-nintendo-playstation-betrayal/img/sonylogo.png",
+  "philipslogo": "posts/2026-12-26-nintendo-playstation-betrayal/img/philipslogo.png",
+  "link": "posts/2026-12-26-nintendo-playstation-betrayal/img/zelda-1.png"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت هذا الجهاز؟ عليه اسم سوني، بس يشغل أشرطة نينتندو!",
+   "dur": 2,
+   "voice": "لاحِظِت هاذا الجِهاز؟ عَلَيه اِسِم سوني، بَس يشَغِّل أَشرِطة نينتِندو!"
+  },
+  {
+   "say": "سنة ألف وتسعمية وثمانية وثمانين، نينتندو وسوني صاروا شركاء.",
+   "dur": 2,
+   "voice": "سَنة أَلف وتِسعمِية وثمانية وثمانين، نينتِندو وسوني صاروا شُرَكاء."
+  },
+  {
+   "say": "سوني جانت مسوية شريحة الصوت لجهاز سوبر نينتندو.",
+   "dur": 2,
+   "voice": "سوني كانَت مسَوّية شَريحة الصَّوت لجِهاز سوبَر نينتِندو."
+  },
+  {
+   "say": "والاتفاق: سوني تسوي قارئ أقراص للجهاز، اسمه بلاي ستيشن.",
+   "dur": 2,
+   "voice": "والاتِّفاق: سوني تسَوّي قارِئ أَقراص لِلجِهاز، اِسمَه بلاي ستيشِن."
+  },
+  {
+   "say": "بس العقد يخلي سوني تتحكم بأرباح ألعاب الأقراص.",
+   "dur": 2,
+   "voice": "بَس العَقِد يخَلّي سوني تِتحَكَّم بأَرباح أَلعاب الأَقراص."
+  },
+  {
+   "say": "رئيس نينتندو ما عجبه هالشي، وبدا مفاوضات سرية ويا فيليبس.",
+   "dur": 2,
+   "voice": "رَئيس نينتِندو ما عِجبَه هالشّي، وبِدا مُفاوَضات سِرّية وِيّا فيليبس."
+  },
+  {
+   "say": "سنة ألف وتسعمية وواحد وتسعين، بأكبر معرض إلكترونيات، سوني أعلنت جهازها بكل فخر.",
+   "dur": 2,
+   "voice": "سَنة أَلف وتِسعمِية وواحِد وتِسعين، بأَكبَر مَعرَض إلِكترونيّات، سوني أَعلنَت جِهازها بكُل فَخُر."
+  },
+  {
+   "say": "وثاني يوم بالضبط، نينتندو أعلنت: شريكنا الجديد فيليبس!",
+   "dur": 2,
+   "voice": "وثاني يوم بالضَّبُط، نينتِندو أَعلنَت: شَريكنا الجِديد فيليبس!"
+  },
+  {
+   "say": "الصحافة سمتها أكبر خيانة بتاريخ الألعاب.",
+   "dur": 2,
+   "voice": "الصَّحافة سَمَّتها أَكبَر خيانة بتاريخ الأَلعاب."
+  },
+  {
+   "say": "سوني انقهرت، وقررت تسوي جهازها لوحدها.",
+   "dur": 2,
+   "voice": "سوني اِنقِهرَت، وقَرّرَت تسَوّي جِهازها لوَحَدها."
+  },
+  {
+   "say": "وسنة ألف وتسعمية وأربعة وتسعين، نزل بلايستيشن، بدون نينتندو!",
+   "dur": 2,
+   "voice": "وسَنة أَلف وتِسعمِية وأَربعة وتِسعين، نِزَل بلايستيشِن، بدون نينتِندو!"
+  },
+  {
+   "say": "وصار أول جهاز ألعاب بالبيت يبيع أكثر من مية مليون!",
+   "dur": 2,
+   "voice": "وصار أَوَّل جِهاز أَلعاب بالبيت يبيع أَكثَر مِن مِيّة مَليون!"
+  },
+  {
+   "say": "وفيليبس؟ جهازها فشل، وألعاب شخصيات نينتندو عليه طلعت سيئة.",
+   "dur": 2,
+   "voice": "وفيليبس؟ جِهازها فِشَل، وأَلعاب شَخصيّات نينتِندو عَلَيه طِلعَت سَيِّئة."
+  },
+  {
+   "say": "ومن الجهاز المشترك، ظلت نسخة وحدة، لكوها بعلية بيت سنة ألفين وخمسطعش.",
+   "dur": 2,
+   "voice": "ومِن الجِهاز المُشتَرَك، ظَلَّت نُسخة وَحدة، لِقوها بعِلّية بيت سَنة أَلفَين وخمُسطَعَش."
+  },
+  {
+   "say": "وانباعت بمزاد بثلاثمية وستين ألف دولار!",
+   "dur": 2,
+   "voice": "وانباعَت بمَزاد بثلاثمِية وسِتّين أَلف دولار!"
+  },
+  {
+   "say": "يعني نينتندو، بخيانة وحدة، صنعت أكبر منافس إلها!",
+   "dur": 2,
+   "voice": "يَعني نينتِندو، بخيانة وَحدة، صِنعَت أَكبَر مُنافِس إِلها!"
+  },
+  {
+   "say": "وانت فريق نينتندو لو فريق بلايستيشن؟",
+   "dur": 2,
+   "voice": "وإنتَ فَريق نينتِندو لو فَريق بلايستيشِن؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "شوف هذا الجهاز: عليه اسم سوني… بس يشغّل أشرطة نينتندو! ✦\n\nبنهاية الثمانينات نينتندو وسوني صاروا شركاء. سوني جانت مسوّية شريحة الصوت لجهاز سوبر نينتندو (المهندس Ken Kutaragi)، والاتفاق إنها تسوي للجهاز قارئ أقراص اسمه «Play Station». بس العقد يخلّي سوني تتحكم بصيغة الأقراص وأرباح ألعابها.\n\nرئيس نينتندو Hiroshi Yamauchi ما عجبه هالشي، وبدا مفاوضات سرية ويا Philips. بمعرض CES سنة 1991 سوني أعلنت جهازها… وثاني يوم نينتندو أعلنت إن شريكها الجديد Philips! الصحافة سمّتها «أكبر خيانة» بتاريخ الألعاب.\n\nسوني كمّلت لوحدها: PlayStation نزل باليابان بديسمبر 1994، وصار أول جهاز ألعاب منزلي يبيع أكثر من 100 مليون. أما Philips CD-i ففشل، وألعاب شخصيات نينتندو عليه طلعت سيئة.\n\nومن نسخ الجهاز المشترك (انصنع منها حوالي 200 لـ 300) ظلت نسخة وحدة معروفة، لكوها بعلّية بيت سنة 2015 وانباعت بمزاد Heritage Auctions سنة 2020 بـ 360,000 دولار.\n\nالدرس: الخصم اللي تطرده اليوم ممكن يصير أكبر منافس إلك باجر.\n\nانت فريق نينتندو لو بلايستيشن؟ 🍄 لو 🎮\n\n@nintendo @playstation\nالصور: Mats Lindh (Wikimedia Commons, CC BY 2.0) · Grayfell (CC BY-SA 4.0) · Evan-Amos (Wikimedia Commons) · Philips Interactive Media / Animation Magic (Link: The Faces of Evil)\nالمصادر: Wikipedia (Super NES CD-ROM) · Trusted Reviews · Kotaku · GamesRadar\n\n#كريتيفيا #ألعاب #بلايستيشن #نينتندو #قصة_تصميم #PlayStation #Nintendo #GamingHistory"
+}

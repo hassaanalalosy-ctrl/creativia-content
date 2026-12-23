@@ -31,7 +31,7 @@ const NEWS = '<rect x="1" y="1" width="148" height="108" rx="4" fill="#ECE6D6"/>
   camTo(f, W(k, 9).s + 0.2, { x: 0.5, y: 0.45, z: 1.05, shade: 0.55 }, T1(k) - W(k, 9).s, 'power2.inOut');
   plate(k, 0, 2, { y: 124, size: 32, hero: { 2: 40 } });
   plate(k, 3, 5, { y: 432, size: 27, hero: { 5: 36 }, out: W(k, 6).s - 0.34 });
-  plate(k, 6, 9, { y: 432, size: 27, hero: { 9: 36 } });
+  plate(k, 6, 9, { y: 432, size: 27, hero: { 9: 36 } }, [1]);
   cue(W(k, 9).s, 'impact', 0.45);
   cut(f, T1(k) - 0.1);
 }
@@ -41,7 +41,7 @@ const NEWS = '<rect x="1" y="1" width="148" height="108" rx="4" fill="#ECE6D6"/>
   const n = year('1988', 140, T0(k) + 0.1, 64); count(n, 1980, 1988, T0(k) + 0.2, 1.1);
   const a = white(pic('nlogo', 204, 250, 128, g, { fit: 'contain', h: 60 })); enter(a, W(k, 5).s - 0.1, { x: 70, opacity: 0 }, 0.5); cue(W(k, 5).s, 'pop', 0.35);
   const b = white(pic('sonylogo', 28, 250, 128, g, { fit: 'contain', h: 60 })); enter(b, W(k, 6).s - 0.1, { x: -70, opacity: 0 }, 0.5); cue(W(k, 6).s, 'pop', 0.35);
-  const pl = el('div', 'solo hero', '<span class="wi" dir="ltr">+</span>', 'left:160px;width:40px;text-align:center;top:252px;font-size:40px', g);
+  const pl = el('div', 'solo hero', '<span class="wi" dir="ltr">+</span>', 'left:168px;width:24px;text-align:center;top:252px;font-size:40px', g);
   enter(pl, W(k, 8).s - 0.1, { scale: 2.2, opacity: 0 }, 0.4, 'back.out(1.8)'); cue(W(k, 8).s, 'impact', 0.35);
   say(k, 0, 4, { y: 432, size: 23, out: W(k, 5).s - 0.3 });
   say(k, 5, 8, { y: 432, size: 27, hero: { 8: 34 } });
@@ -65,7 +65,7 @@ const NEWS = '<rect x="1" y="1" width="148" height="108" rx="4" fill="#ECE6D6"/>
   const doc = svgBox(DOC, 216, 210, 110, 138, g, '0 0 120 150'); enter(doc, T0(k) + 0.05, { y: 50, opacity: 0, rotation: 6 }, 0.55, 'back.out(1.3)'); cue(T0(k) + 0.2, 'pop', 0.3);
   const s = white(pic('sonylogo', 24, 252, 130, g, { fit: 'contain', h: 48 })); enter(s, W(k, 3).s - 0.1, { x: -60, opacity: 0 }, 0.5); cue(W(k, 3).s, 'pop', 0.35);
   path(sv, 'M206 280 L170 280', W(k, 4).s, 0.35, { width: 4, color: MINT });
-  const coins = ['$', '$', '$'].map((c, i) => { const n = el('div', 'solo hero', '<span class="wi" dir="ltr">$</span>', 'left:' + (40 + i * 40) + 'px;top:320px;font-size:30px', g); const t = W(k, 5).s + i * 0.15; enter(n, t, { y: -40, opacity: 0 }, 0.45, 'back.out(1.8)'); cue(t, 'tick', 0.3); return n; });
+  const coins = ['$', '$', '$'].map((c, i) => { const n = el('div', 'solo hero', '<span class="wi" dir="ltr">$</span>', 'left:' + (40 + i * 40) + 'px;top:334px;font-size:30px', g); const t = W(k, 5).s + i * 0.15; enter(n, t, { y: 20, opacity: 0 }, 0.45, 'back.out(1.8)'); cue(t, 'tick', 0.3); return n; });
   say(k, 0, 2, { y: 124, size: 30, hero: { 1: 36 } });
   say(k, 3, 7, { y: 432, size: 25, hero: { 5: 30 } });
   end(k, g, 'flash');
@@ -89,8 +89,8 @@ const NEWS = '<rect x="1" y="1" width="148" height="108" rx="4" fill="#ECE6D6"/>
   camTo(f, W(k, 5).s - 0.2, { x: 0.52, y: 0.6, z: 1.6, shade: 0.4 }, T1(k) - W(k, 5).s + 0.2, 'power2.inOut');
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX);
   year('1991', 200, T0(k) + 0.05, 56, { parent: H, out: W(k, 5).s - 0.3 });
-  plate(k, 0, 4, { y: 124, size: 24 });
-  plate(k, 5, 9, { y: 432, size: 26, hero: { 9: 34 } });
+  plate(k, 0, 4, { y: 124, size: 26 }, [2]);
+  plate(k, 5, 9, { y: 432, size: 26, hero: { 9: 34 } }, [2]);
   cue(W(k, 9).s, 'applause', 0.3);
   cut(f, T1(k) - 0.1);
 }
@@ -188,17 +188,17 @@ const NEWS = '<rect x="1" y="1" width="148" height="108" rx="4" fill="#ECE6D6"/>
   const f = full('proto', T0(k) - 0.25, T1(k) + 0.3, { x: 0.5, y: 0.45, z: 1.0, cx: 180, cy: 300, shade: 0.6 });
   iris(f, T0(k) - 0.25, 180, 300, 0.8); camTo(f, T0(k), { x: 0.13, y: 0.55, z: 2.6, shade: 0.4 }, T1(k) - T0(k), 'power1.inOut'); cue(T0(k), 'riser', 0.3);
   plate(k, 0, 3, { y: 124, size: 26, hero: { 2: 32 } });
-  plate(k, 4, 7, { y: 432, size: 27, hero: { 6: 36 } });
+  plate(k, 4, 7, { y: 432, size: 27, hero: { 6: 36 } }, [1]);
   cue(W(k, 6).s, 'impact', 0.5);
   cut(f, T1(k) - 0.1);
 }
 // ===== 15 · YOUR CALL — Nintendo or PlayStation? =====
 {
   const k = 15, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
-  const a = white(pic('nlogo', 196, 256, 140, g, { fit: 'contain', h: 70 })); enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
-  const b = white(pic('pslogo', 24, 248, 140, g, { fit: 'contain', h: 86 })); enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5);
-  word('نينتندو', 0, 352, 26, W(k, 2).s, { kash: false, hero: false, css: 'left:196px;width:140px;text-align:center;color:#FF6B6B', from: 1.3 });
-  word('بلايستيشن', 0, 352, 26, W(k, 5).s, { kash: false, hero: false, css: 'left:24px;width:140px;text-align:center;color:#5B9BFF', from: 1.3 });
+  const a = white(pic('nlogo', 196, 244, 140, g, { fit: 'contain', h: 70 })); enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
+  const b = white(pic('pslogo', 24, 236, 140, g, { fit: 'contain', h: 86 })); enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5);
+  word('نينتندو', 0, 360, 26, W(k, 2).s, { kash: false, hero: false, css: 'left:196px;width:140px;text-align:center;color:#FF6B6B', from: 1.3 });
+  word('بلايستيشن', 0, 360, 26, W(k, 5).s, { kash: false, hero: false, css: 'left:24px;width:140px;text-align:center;color:#5B9BFF', from: 1.3 });
   tl.to(a, { scale: 1.08, duration: 0.3, ease: 'back.out(2)' }, W(k, 2).s); tl.to(a, { scale: 1, duration: 0.3 }, W(k, 4).s); tl.to(b, { scale: 1.08, duration: 0.3, ease: 'back.out(2)' }, W(k, 5).s);
   cue(W(k, 2).s, 'pop', 0.3); cue(W(k, 5).s, 'pop', 0.3);
   say(k, 0, 5, { y: 124, size: 25 });

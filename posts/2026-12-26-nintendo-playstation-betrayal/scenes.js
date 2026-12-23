@@ -88,7 +88,7 @@ const NEWS = '<rect x="1" y="1" width="148" height="108" rx="4" fill="#ECE6D6"/>
   iris(f, T0(k) - 0.25, 180, 300, 0.75);
   camTo(f, W(k, 5).s - 0.2, { x: 0.52, y: 0.6, z: 1.6, shade: 0.4 }, T1(k) - W(k, 5).s + 0.2, 'power2.inOut');
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX);
-  year('1991', 200, T0(k) + 0.05, 56, { parent: H, out: W(k, 5).s - 0.3 });
+  year('1991', 226, T0(k) + 0.05, 56, { parent: H, out: W(k, 5).s - 0.3 });
   plate(k, 0, 4, { y: 124, size: 26 }, [2]);
   plate(k, 5, 9, { y: 432, size: 26, hero: { 9: 34 } }, [2]);
   cue(W(k, 9).s, 'applause', 0.3);

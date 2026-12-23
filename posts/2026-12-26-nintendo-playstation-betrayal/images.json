@@ -1,16 +1,12 @@
 [
- {"name": "proto", "wiki": "Super_NES_CD-ROM"},
- {"name": "protos", "search": "Nintendo PlayStation prototype", "site": "commons.wikimedia.org", "n": 4},
- {"name": "snes", "search": "SNES Mod1 Console Set", "site": "commons.wikimedia.org", "n": 3},
- {"name": "sfc", "search": "Super Famicom console", "site": "commons.wikimedia.org", "n": 3},
- {"name": "cdi", "search": "Philips CD-i 910 console", "site": "commons.wikimedia.org", "n": 3},
- {"name": "ps1", "search": "PlayStation console SCPH-1001", "site": "commons.wikimedia.org", "n": 3},
- {"name": "pslogo", "file": "File:PlayStation_logo.svg", "site": "commons.wikimedia.org"},
- {"name": "nlogo", "file": "File:Nintendo.svg", "site": "commons.wikimedia.org"},
- {"name": "sonylogo", "file": "File:Sony_logo.svg", "site": "commons.wikimedia.org"},
- {"name": "philipslogo", "file": "File:Philips_logo_new.svg", "site": "commons.wikimedia.org"},
- {"name": "ces", "search": "Consumer Electronics Show 1991 Chicago", "site": "commons.wikimedia.org", "n": 3},
- {"name": "chicago", "search": "McCormick Place Chicago", "site": "commons.wikimedia.org", "n": 2},
- {"name": "zelda", "search": "Link The Faces of Evil", "site": "en.wikipedia.org", "n": 2},
- {"name": "spc", "search": "Sony SPC700 chip", "site": "commons.wikimedia.org", "n": 2}
+ {"name": "protoa", "search": "Play Station prototype", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "protob", "search": "Nintendo PlayStation", "site": "en.wikipedia.org", "n": 4},
+ {"name": "protoc", "search": "PlayStation prototype", "site": "nintendo.fandom.com", "n": 4},
+ {"name": "protod", "wiki": "Nintendo_PlayStation", "site": "nintendo.fandom.com"},
+ {"name": "snes", "search": "Super Nintendo Entertainment System console", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "sfc", "search": "Super Famicom", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "cdi", "search": "CD-i 910", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "cdib", "search": "Philips CD-i", "site": "commons.wikimedia.org", "n": 3},
+ {"name": "spc", "search": "SPC700", "site": "commons.wikimedia.org", "n": 2},
+ {"name": "ces", "search": "Consumer Electronics Show 1990s", "site": "commons.wikimedia.org", "n": 3}
 ]

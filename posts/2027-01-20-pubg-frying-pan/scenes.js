@@ -37,13 +37,13 @@ const spark = (x, y, t, g) => { for (let i = 0; i < 9; i++) { const a = i * 0.7,
 const shots = (g, X, Y, t0, n, gap) => { for (let i = 0; i < n; i++) { const t = t0 + i * gap, dy = [-34, 18, -8, 34, -22][i % 5], b = svgBox(BUL, 380, Y + dy, 44, 18, g, '0 0 60 24'); tl.fromTo(b, { x: 0 }, { x: X - 380, duration: 0.24, ease: 'none', immediateRender: true }, t); tl.to(b, { x: X - 380 + 90, y: dy < 0 ? -130 : 120, rotation: 220, opacity: 0, duration: 0.45, ease: 'power1.out' }, t + 0.24); spark(X, Y + dy + 8, t + 0.24, g); } };
 // ===== 0 · HOOK =====
 {
-  const k = 0; tg(k, 0.0); const f = full('map', 0, T1(k) + 0.3, { x: 0.45, y: 0.45, z: 1.5, cx: 180, cy: 300, shade: 0.75 }); camTo(f, 0, { x: 0.55, z: 1.2 }, T1(k), 'none'); const g = GT(k), p = pan(56, 186, 156, g); tl.fromTo(p, { y: 120, rotation: -40, scale: 0.7 }, { y: 0, rotation: 0, scale: 1, duration: 0.6, ease: 'back.out(1.4)', immediateRender: true }, 0); shots(g, 200, 262, 0.75, 9, 0.42); tl.to(p, { x: -6, duration: 0.05, yoyo: true, repeat: 1 }, 0.99);
+  const k = 0; tg(k, 0.0); const f = full('map', 0, T1(k) + 0.3, { x: 0.45, y: 0.45, z: 1.5, cx: 180, cy: 300, shade: 0.75 }); camTo(f, 0, { x: 0.55, z: 1.2 }, T1(k), 'none'); const g = GT(k), p = pan(56, 212, 142, g); tl.fromTo(p, { y: 120, rotation: -40, scale: 0.7 }, { y: 0, rotation: 0, scale: 1, duration: 0.6, ease: 'back.out(1.4)', immediateRender: true }, 0); shots(g, 190, 274, 0.75, 9, 0.42); tl.to(p, { x: -6, duration: 0.05, yoyo: true, repeat: 1 }, 0.99);
   for (let i = 1; i < 9; i++) tl.to(p, { x: -6, duration: 0.05, yoyo: true, repeat: 1 }, 0.99 + i * 0.42);
   plate(k, 0, 4, { y: 124, size: 27, hero: { 2: 34, 4: 34 } }, [2]); plate(k, 5, 6, { y: 436, size: 32, hero: { 6: 42 } }); cue(W(k, 6).s, 'impact', 0.45); fadeOut(g, T1(k) - 0.25, 0.25); cut(f, T1(k) - 0.1);
 }
 // ===== 1 · Two mistakes in a row =====
 {
-  const k = 1, g = G(k); tg(k); const p = pan(112, 196, 136, g); enter(p, T0(k) + 0.05, { scale: 0.7, opacity: 0 }, 0.45); [[62, 214, '1'], [226, 214, '2']].forEach(([x, y, c], i) => { const n = div('left:' + x + 'px;top:' + (y + 50) + 'px;width:78px;height:78px;border-radius:50%;background:' + RED + ';text-align:center;font-weight:800;font-size:48px;line-height:78px;direction:ltr;box-shadow:0 10px 26px rgba(0,0,0,0.5)', g, c), t = W(k, 4).s - 0.1 + i * 0.35; enter(n, t, { scale: 0, opacity: 0, rotation: -40 }, 0.45, 'back.out(1.9)'); cue(t + 0.08, 'impact', 0.4); });
+  const k = 1, g = G(k); tg(k); const p = pan(126, 190, 108, g); enter(p, T0(k) + 0.05, { scale: 0.7, opacity: 0 }, 0.45); [[30, 178, '1'], [252, 178, '2']].forEach(([x, y, c], i) => { const n = div('left:' + x + 'px;top:' + (y + 50) + 'px;width:78px;height:78px;border-radius:50%;background:' + RED + ';text-align:center;font-weight:800;font-size:48px;line-height:78px;direction:ltr;box-shadow:0 10px 26px rgba(0,0,0,0.5)', g, c), t = W(k, 4).s - 0.1 + i * 0.35; enter(n, t, { scale: 0, opacity: 0, rotation: -40 }, 0.45, 'back.out(1.9)'); cue(t + 0.08, 'impact', 0.4); });
   say(k, 0, 2, { y: 124, size: 29, hero: { 2: 34 } }); say(k, 3, 6, { y: 436, size: 29, hero: { 4: 40 } }); end(k, g, 'flash', RED);
 }
 // ===== 2 · Brendan Greene and a Japanese film =====
@@ -52,13 +52,13 @@ const shots = (g, X, Y, t0, n, gap) => { for (let i = 0; i < n; i++) { const t =
 }
 // ===== 3 · He remembered a pan =====
 {
-  const k = 3, g = G(k); tg(k); const c = svgBox('<path d="M60 150Q10 146 14 98Q-8 58 40 42Q60 0 116 14Q168 -8 202 32Q262 30 262 84Q286 132 232 148Q206 172 160 156Q110 176 60 150Z" fill="rgba(239,247,241,0.95)"/><circle cx="66" cy="184" r="12" fill="rgba(239,247,241,0.95)"/><circle cx="46" cy="206" r="7" fill="rgba(239,247,241,0.95)"/>', 46, 204, 270, 212, g, '0 0 276 214'); enter(c, T0(k) + 0.05, { scale: 0.6, opacity: 0 }, 0.5, 'back.out(1.4)'); const p = pan(134, 212, 94, g); enter(p, W(k, 2).s - 0.05, { scale: 0.2, opacity: 0, rotation: -60 }, 0.5, 'back.out(1.7)'); cue(W(k, 3).s, 'pop', 0.4); tl.to(p, { rotation: 12, duration: 0.5, yoyo: true, repeat: 3, ease: 'sine.inOut' }, W(k, 3).s + 0.3);
+  const k = 3, g = G(k); tg(k); const c = svgBox('<path d="M60 150Q10 146 14 98Q-8 58 40 42Q60 0 116 14Q168 -8 202 32Q262 30 262 84Q286 132 232 148Q206 172 160 156Q110 176 60 150Z" fill="rgba(239,247,241,0.95)"/><circle cx="66" cy="184" r="12" fill="rgba(239,247,241,0.95)"/><circle cx="46" cy="206" r="7" fill="rgba(239,247,241,0.95)"/>', 46, 220, 256, 198, g, '0 0 276 214'); enter(c, T0(k) + 0.05, { scale: 0.6, opacity: 0 }, 0.5, 'back.out(1.4)'); const p = pan(130, 230, 86, g); enter(p, W(k, 2).s - 0.05, { scale: 0.2, opacity: 0, rotation: -60 }, 0.5, 'back.out(1.7)'); cue(W(k, 3).s, 'pop', 0.4); tl.to(p, { rotation: 12, duration: 0.5, yoyo: true, repeat: 3, ease: 'sine.inOut' }, W(k, 3).s + 0.3);
   say(k, 0, 3, { y: 122, size: 28, hero: { 3: 38 } }); say(k, 4, 5, { y: 436, size: 30, hero: { 5: 36 } }); end(k, g, 'whip');
 }
 // ===== 4 · There was no pan: it was a pot lid =====
 {
-  const k = 4, g = G(k), sv = marks(g); tg(k); const p = pan(204, 206, 110, g); enter(p, T0(k) + 0.05, { y: 40, opacity: 0 }, 0.45); path(sv, 'M206 214L312 350M312 214L206 350', W(k, 3).s, 0.35, { color: RED, width: 8 }); cue(W(k, 3).s, 'impact', 0.5); tl.to(p, { opacity: 0.4, duration: 0.3 }, W(k, 4).s);
-  const l = pic('lid', 24, 232, 164, g); enter(l, W(k, 6).s - 0.12, { x: -70, opacity: 0, rotation: -8 }, 0.5, 'back.out(1.4)'); cue(W(k, 6).s, 'pop', 0.45);
+  const k = 4, g = G(k), sv = marks(g); tg(k); const p = pan(206, 224, 104, g); enter(p, T0(k) + 0.05, { y: 40, opacity: 0 }, 0.45); path(sv, 'M208 232L308 362M308 232L208 362', W(k, 3).s, 0.35, { color: RED, width: 8 }); cue(W(k, 3).s, 'impact', 0.5); tl.to(p, { opacity: 0.4, duration: 0.3 }, W(k, 4).s);
+  const l = pic('lid', 24, 246, 160, g); enter(l, W(k, 6).s - 0.12, { x: -70, opacity: 0, rotation: -8 }, 0.5, 'back.out(1.4)'); cue(W(k, 6).s, 'pop', 0.45);
   say(k, 0, 4, { y: 124, size: 27, hero: { 2: 33, 3: 33 } }); say(k, 5, 7, { y: 434, size: 31, hero: { 6: 40, 7: 40 } }); end(k, g, 'flash');
 }
 // ===== 5 · Second: a pan that swats grenades =====
@@ -68,7 +68,7 @@ const shots = (g, X, Y, t0, n, gap) => { for (let i = 0; i < n; i++) { const t =
 }
 // ===== 6 · A test, then everyone went to sleep =====
 {
-  const k = 6, g = G(k); tg(k); const w = div('left:28px;top:210px;width:304px;height:176px;border-radius:14px;background:#0E1512;border:1.5px solid rgba(155,255,194,0.35);overflow:hidden;direction:ltr;text-align:left', g, '<div style="height:26px;background:#18231E;display:flex;gap:6px;align-items:center;padding-left:10px"><i style="width:9px;height:9px;border-radius:50%;background:#FF5F57"></i><i style="width:9px;height:9px;border-radius:50%;background:#FEBC2E"></i><i style="width:9px;height:9px;border-radius:50%;background:#28C840"></i></div>'); enter(w, T0(k) + 0.05, { y: 50, opacity: 0 }, 0.5);
+  const k = 6, g = G(k); tg(k); const w = div('left:28px;top:226px;width:304px;height:172px;border-radius:14px;background:#0E1512;border:1.5px solid rgba(155,255,194,0.35);overflow:hidden;direction:ltr;text-align:left', g, '<div style="height:26px;background:#18231E;display:flex;gap:6px;align-items:center;padding-left:10px"><i style="width:9px;height:9px;border-radius:50%;background:#FF5F57"></i><i style="width:9px;height:9px;border-radius:50%;background:#FEBC2E"></i><i style="width:9px;height:9px;border-radius:50%;background:#28C840"></i></div>'); enter(w, T0(k) + 0.05, { y: 50, opacity: 0 }, 0.5);
   ['item: frying_pan', 'collision = true', '// just a test'].forEach((s, i) => { const l = div('left:18px;top:' + (44 + i * 36) + 'px;font-family:monospace;font-size:20px;white-space:nowrap;color:' + ['#EFF7F1', '#2EE86B', '#7F9388'][i], w, s), t = [W(k, 0).s, W(k, 2).s, W(k, 4).s][i]; tl.fromTo(l, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: 0.5, ease: 'steps(12)', immediateRender: true }, t); cue(t + 0.1, 'tick', 0.35); });
   const d = div('inset:0;background:rgba(2,6,14,0.72)', w); fade(d, W(k, 6).s, 0.5); ['z', 'z', 'Z'].forEach((c, i) => { const z = div('left:' + (128 + i * 30) + 'px;top:' + (100 - i * 24) + 'px;font-weight:800;font-size:' + (26 + i * 12) + 'px;color:#9BFFC2', w, c); enter(z, W(k, 7).s - 0.1 + i * 0.16, { y: 16, opacity: 0 }, 0.35); });
   say(k, 0, 3, { y: 122, size: 28, hero: { 2: 35, 3: 35 } }); say(k, 4, 7, { y: 430, size: 28, hero: { 7: 36 } }); end(k, g, 'flash');
@@ -80,12 +80,12 @@ const shots = (g, X, Y, t0, n, gap) => { for (let i = 0; i < n; i++) { const t =
 }
 // ===== 8 · Players discover it stops every bullet, even on your back =====
 {
-  const k = 8; tg(k); const f = shot('helmet', k, { x: 0.5, y: 0.4, z: 1.0, shade: 0.6 }, { z: 1.15 }); const g = GT(k), p = pan(70, 206, 126, g); enter(p, T0(k) + 0.05, { scale: 0.5, opacity: 0 }, 0.45, 'back.out(1.5)'); shots(g, 188, 262, W(k, 2).s - 0.1, 7, 0.4);
+  const k = 8; tg(k); const f = shot('helmet', k, { x: 0.5, y: 0.4, z: 1.0, shade: 0.6 }, { z: 1.15 }); const g = GT(k), p = pan(70, 226, 118, g); enter(p, T0(k) + 0.05, { scale: 0.5, opacity: 0 }, 0.45, 'back.out(1.5)'); shots(g, 180, 280, W(k, 2).s - 0.1, 7, 0.4);
   plate(k, 0, 3, { y: 124, size: 26, hero: { 2: 32, 3: 32 } }, [1]); plate(k, 4, 8, { y: 432, size: 27, hero: { 8: 37 } }, [1]); fadeOut(g, T1(k) - 0.3, 0.25); cut(f, T1(k) - 0.1);
 }
 // ===== 9 · Greene was shocked, loved it, kept it =====
 {
-  const k = 9; tg(k); const f = shot('greene', k, { x: 0.45, y: 0.28, z: 1.5, shade: 0.45 }, { z: 1.2 }); cue(W(k, 1).s, 'impact', 0.45); const g = GT(k), h = div('left:40px;top:300px;width:90px;text-align:center;font-size:66px', g, '👍'); enter(h, W(k, 3).s - 0.1, { scale: 0, opacity: 0, rotation: -30 }, 0.5, 'back.out(1.9)'); cue(W(k, 3).s, 'pop', 0.45);
+  const k = 9; tg(k); const f = shot('greene', k, { x: 0.45, y: 0.28, z: 1.5, shade: 0.45 }, { z: 1.2 }); cue(W(k, 1).s, 'impact', 0.45); const g = GT(k), h = div('left:254px;top:330px;width:90px;text-align:center;font-size:66px', g, '👍'); enter(h, W(k, 3).s - 0.1, { scale: 0, opacity: 0, rotation: -30 }, 0.5, 'back.out(1.9)'); cue(W(k, 3).s, 'pop', 0.45);
   plate(k, 0, 1, { y: 124, size: 30, hero: { 1: 40 } }); plate(k, 2, 5, { y: 428, size: 28, hero: { 3: 36 } }, [1]); cut(f, T1(k) - 0.1);
 }
 // ===== 10 · The symbol of PUBG =====
@@ -95,13 +95,13 @@ const shots = (g, X, Y, t0, n, gap) => { for (let i = 0; i < n; i++) { const t =
 }
 // ===== 11 · Iraq's parliament voted to ban it; people kept playing =====
 {
-  const k = 11, g = G(k); tg(k); const ph = div('left:116px;top:206px;width:128px;height:196px;border-radius:22px;background:#0B0E0F;border:5px solid #3A4449;box-sizing:border-box;overflow:hidden;box-shadow:0 22px 44px rgba(0,0,0,0.55)', g, '<img src="' + IMG.map.src + '" style="width:100%;height:100%;object-fit:cover;opacity:0.85">'); enter(ph, T0(k) + 0.05, { y: 60, opacity: 0 }, 0.5); const p = pan(150, 236, 60, g); fade(p, T0(k) + 0.3);
-  const s = div('left:66px;top:262px;width:228px;height:74px;border:6px solid ' + RED + ';border-radius:14px;color:' + RED + ';font-weight:800;font-size:42px;line-height:60px;text-align:center;background:rgba(3,10,7,0.75)', g, 'محظورة'); tl.fromTo(s, { scale: 2.6, opacity: 0, rotation: -18 }, { scale: 1, opacity: 1, rotation: -8, duration: 0.35, ease: 'power4.in', immediateRender: true }, W(k, 4).s - 0.15); cue(W(k, 4).s + 0.18, 'impact', 0.6); tl.to(s, { y: 260, rotation: 30, opacity: 0, duration: 0.6, ease: 'power2.in' }, W(k, 6).s - 0.1); tl.to(ph, { rotation: 4, duration: 0.09, yoyo: true, repeat: 11 }, W(k, 7).s - 0.1); cue(W(k, 7).s, 'pop', 0.4);
+  const k = 11, g = G(k); tg(k); const ph = div('left:116px;top:220px;width:124px;height:186px;border-radius:22px;background:#0B0E0F;border:5px solid #3A4449;box-sizing:border-box;overflow:hidden;box-shadow:0 22px 44px rgba(0,0,0,0.55)', g, '<img src="' + IMG.map.src + '" style="width:100%;height:100%;object-fit:cover;opacity:0.85">'); enter(ph, T0(k) + 0.05, { y: 60, opacity: 0 }, 0.5); const p = pan(150, 248, 58, g); fade(p, T0(k) + 0.3);
+  const s = div('left:66px;top:274px;width:228px;height:74px;border:6px solid ' + RED + ';border-radius:14px;color:' + RED + ';font-weight:800;font-size:42px;line-height:60px;text-align:center;background:rgba(3,10,7,0.75)', g, 'محظورة'); tl.fromTo(s, { scale: 2.6, opacity: 0, rotation: -18 }, { scale: 1, opacity: 1, rotation: -8, duration: 0.35, ease: 'power4.in', immediateRender: true }, W(k, 4).s - 0.15); cue(W(k, 4).s + 0.18, 'impact', 0.6); tl.to(s, { y: 260, rotation: 30, opacity: 0, duration: 0.6, ease: 'power2.in' }, W(k, 6).s - 0.1); tl.to(ph, { rotation: 4, duration: 0.09, yoyo: true, repeat: 11 }, W(k, 7).s - 0.1); cue(W(k, 7).s, 'pop', 0.4);
   say(k, 0, 0, { y: 124, size: 36, hero: { 0: 44 }, out: W(k, 1).s - 0.24 }); say(k, 1, 4, { y: 124, size: 27, hero: { 4: 35 } }); say(k, 5, 7, { y: 434, size: 29, hero: { 7: 37 } }); end(k, g, 'whip');
 }
 // ===== 12 · PAYOFF =====
 {
-  const k = 12; tg(k); const f = shot('map', k, { x: 0.5, y: 0.5, z: 1.8, shade: 0.75 }, { z: 1.1 }); cue(T0(k), 'riser', 0.3); const g = GT(k), p = pan(112, 192, 136, g); enter(p, T0(k) + 0.05, { scale: 0.3, opacity: 0 }, 0.6, 'back.out(1.4)'); shots(g, 236, 256, W(k, 1).s, 4, 0.45);
+  const k = 12; tg(k); const f = shot('map', k, { x: 0.5, y: 0.5, z: 1.8, shade: 0.75 }, { z: 1.1 }); cue(T0(k), 'riser', 0.3); const g = GT(k), p = pan(114, 206, 130, g); enter(p, T0(k) + 0.05, { scale: 0.3, opacity: 0 }, 0.6, 'back.out(1.4)'); shots(g, 234, 268, W(k, 1).s, 4, 0.45);
   plate(k, 0, 3, { y: 124, size: 28, hero: { 1: 34, 2: 34 } }); plate(k, 4, 6, { y: 432, size: 31, hero: { 6: 44 } }); cue(W(k, 6).s, 'impact', 0.5); fadeOut(g, T1(k) - 0.3, 0.25); cut(f, T1(k) - 0.1);
 }
 // ===== 13 · PUBG or Fortnite? =====

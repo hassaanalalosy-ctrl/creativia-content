@@ -16,7 +16,26 @@
   "https://gamesradar.com/the-making-of-crash-bandicoot-25th-anniversary",
   "https://www.rollingstone.com/culture/culture-news/crash-bandicoot-at-20-an-oral-history-127814/"
  ],
- "images": {},
+ "images": {
+  "cover": "posts/2027-01-07-crash-no-neck/img/x_cover.jpg",
+  "crash": "posts/2027-01-07-crash-no-neck/img/x_crash.png",
+  "f1": "posts/2027-01-07-crash-no-neck/img/x_f1.png",
+  "f2": "posts/2027-01-07-crash-no-neck/img/x_f2.png",
+  "gavin": "posts/2027-01-07-crash-no-neck/img/x_gavin.jpg",
+  "legs": "posts/2027-01-07-crash-no-neck/img/x_legs.png",
+  "mario": "posts/2027-01-07-crash-no-neck/img/x_mario.jpg",
+  "pix": "posts/2027-01-07-crash-no-neck/img/x_pix.png",
+  "poly": "posts/2027-01-07-crash-no-neck/img/x_poly.png",
+  "red": "posts/2027-01-07-crash-no-neck/img/x_red.png",
+  "rubin": "posts/2027-01-07-crash-no-neck/img/x_rubin.jpg",
+  "screen": "posts/2027-01-07-crash-no-neck/img/x_screen.png",
+  "sonic": "posts/2027-01-07-crash-no-neck/img/x_sonic.jpg",
+  "tv": "posts/2027-01-07-crash-no-neck/img/x_tv.jpg",
+  "w1": "posts/2027-01-07-crash-no-neck/img/x_w1.jpg",
+  "w2": "posts/2027-01-07-crash-no-neck/img/x_w2.jpg",
+  "w3": "posts/2027-01-07-crash-no-neck/img/x_w3.jpg",
+  "wombat": "posts/2027-01-07-crash-no-neck/img/x_wombat.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

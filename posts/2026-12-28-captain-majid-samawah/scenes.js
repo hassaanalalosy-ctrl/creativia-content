@@ -26,6 +26,7 @@ function endCard() {
   enter(b.querySelector('.n'), T0(k) + 1.0, { y: 10, opacity: 0 }, 0.5);
 }
 const lastOut = (k, g) => { tl.to(TX, { opacity: 0, filter: 'blur(6px)', duration: 0.35, ease: 'power2.in' }, T1(k) - 0.4); tl.to(g, { opacity: 0, duration: 0.35 }, T1(k) - 0.35); };
+const flatPic = (n, x, y, w, g) => { const p = pic(n, x, y, w, g, { flat: true }); p.querySelector('.sweep').remove(); return p; };
 // Captain Majid on the water tankers of Samawah (2004). Engine 6, extra reel. The tanker is an illustration drawn here.
 const IMGT = (n, css) => '<img src="' + IMG[n].src + '" style="position:absolute;' + css + '">';
 // a water tanker, drawn at 320x150 (cab on the left, drives right to left); returns {n, st: sticker, wheels}
@@ -78,16 +79,16 @@ const road = (y, p) => div('left:-40px;width:440px;top:' + y + 'px;height:5px;bo
   tl.to(bl, { x: -166, rotation: -360, duration: 0.8, ease: 'power1.inOut' }, W(k, 6).s); tl.to(bl, { y: -26, duration: 0.4, yoyo: true, repeat: 1, ease: 'power2.out' }, W(k, 6).s);
   const t = W(k, 9).s - 0.1; [a, b, bl].forEach(n => fadeOut(n, t, 0.2));
   const p = pic('shot', 60, 200, 240, g); enter(p, t, { scale: 0.4, opacity: 0, rotation: -8 }, 0.55, 'back.out(1.5)'); cue(t + 0.1, 'impact', 0.45);
-  say(k, 0, 6, { y: 124, size: 25, dark: true, out: t - 0.1 }); say(k, 7, 8, { y: 350, size: 24, dark: true, out: t - 0.05 }); say(k, 9, 10, { y: 432, size: 36, dark: true, hero: { 9: 40, 10: 46 } });
+  say(k, 0, 6, { y: 124, size: 25, dark: true, out: t - 0.1 }); say(k, 7, 8, { y: 350, size: 24, dark: true, out: t - 0.32 }); say(k, 9, 10, { y: 432, size: 36, dark: true, hero: { 9: 40, 10: 46 } });
   tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1);
 }
 // ===== 4 · They think Majid is Arab — he is Tsubasa, from Japan =====
 {
   const k = 4, g = G(k); tg(k);
-  const sun = div('left:70px;top:206px;width:220px;height:220px;border-radius:50%;background:#D7263D', g); tl.fromTo(sun, { scale: 0 }, { scale: 1, duration: 0.6, ease: 'back.out(1.4)', immediateRender: true }, W(k, 6).s - 0.1); cue(W(k, 6).s, 'impact', 0.45);
-  const p = pic('japan', 72, 206, 216, g, { flat: true }); enter(p, T0(k) + 0.05, { y: 50, opacity: 0 }, 0.5);
-  const l = pic('jlogo', 104, 384, 152, g, { flat: true }); enter(l, W(k, 8).s - 0.1, { scale: 0.5, opacity: 0 }, 0.5, 'back.out(1.6)');
-  say(k, 0, 0, { y: 124, size: 38, hero: { 0: 46 }, out: W(k, 1).s - 0.25 }); say(k, 1, 4, { y: 124, size: 27, hero: { 4: 36 } });
+  const sun = div('left:80px;top:222px;width:200px;height:200px;border-radius:50%;background:#D7263D', g); tl.fromTo(sun, { scale: 0 }, { scale: 1, duration: 0.6, ease: 'back.out(1.4)', immediateRender: true }, W(k, 6).s - 0.1); cue(W(k, 6).s, 'impact', 0.45);
+  const p = flatPic('japan', 82, 226, 196, g); enter(p, T0(k) + 0.05, { y: 50, opacity: 0 }, 0.5);
+  const l = flatPic('jlogo', 110, 384, 140, g); enter(l, W(k, 8).s - 0.1, { scale: 0.5, opacity: 0 }, 0.5, 'back.out(1.6)');
+  say(k, 0, 0, { y: 124, size: 38, hero: { 0: 46 }, out: W(k, 1).s - 0.25 }); say(k, 1, 4, { y: 122, size: 25, hero: { 4: 32 } });
   say(k, 5, 8, { y: 456, size: 24, hero: { 8: 32 } }); end(k, g, 'whip');
 }
 // ===== 5 · The idea: put Majid on the water tankers =====
@@ -139,7 +140,7 @@ const road = (y, p) => div('left:-40px;width:440px;top:' + y + 'px;height:5px;bo
   tg(9); say(9, 0, 1, { y: 124, size: 28, hero: { 1: 36 }, out: W(9, 2).s - 0.25 }); say(9, 2, 5, { y: 124, size: 26 }); say(9, 6, 9, { y: 424, size: 26, hero: { 8: 32 } });
   // 10 · countdown
   tg(10); say(10, 0, 3, { y: 124, size: 27, hero: { 3: 36 } }); say(10, 4, 4, { y: 424, size: 26, out: W(10, 5).s - 0.05 });
-  const H = holder(); [['3', 5], ['2', 6], ['1', 7]].forEach(([c, i]) => { const t = W(10, i).s - 0.08; big(c, 236, t, 130, H, { out: i < 7 ? W(10, i + 1).s - 0.26 : T1(10) - 0.35, css: 'text-shadow:0 0 30px #000;' }); cue(t + 0.05, 'impact', 0.35); });
+  const H = holder(); [['3', 5], ['2', 6], ['1', 7]].forEach(([c, i]) => { const t = W(10, i).s - 0.08; big(c, 236, t, 130, H, { out: i < 7 ? W(10, i + 1).s - 0.26 : T1(10) - 0.35, css: 'filter:saturate(1.1) brightness(0.62);' }); cue(t + 0.05, 'impact', 0.35); });
   tl.to(sh, { scale: 1.02, duration: 0.2, yoyo: true, repeat: 1 }, W(10, 7).s);
   // 11 · the sheet falls
   const t = W(11, 0).s - 0.05; tl.to(sh, { y: 210, rotation: 8, opacity: 0, duration: 0.75, ease: 'power2.in' }, t); cue(t + 0.1, 'whoosh', 0.5);
@@ -153,7 +154,7 @@ const road = (y, p) => div('left:-40px;width:440px;top:' + y + 'px;height:5px;bo
   const b = div('left:30px;top:222px;width:300px;height:134px;border-radius:20px;background:rgba(6,16,11,0.92);border:1.5px solid rgba(155,255,194,0.3)', g); enter(b, T0(k) + 0.1, { y: 40, opacity: 0 }, 0.5);
   div('right:14px;top:14px;width:130px;text-align:center;font-weight:700;font-size:17px;color:#EFF7F1', b, 'أطفال السماوة'); div('left:14px;top:14px;width:130px;text-align:center;font-weight:700;font-size:17px;color:#EFF7F1', b, 'اليابانيين'); div('left:140px;top:56px;width:20px;text-align:center;font-weight:800;font-size:44px;color:#A3B8AB', b, '-');
   [['right:14px', 6], ['left:14px', 7]].forEach(([s, i]) => { const n = div(s + ';top:46px;width:130px;text-align:center;font-weight:800;font-size:66px;line-height:74px;color:#2EE86B', b, '0'); count(n, 0, 4, W(k, 5).s + (i - 6) * 0.2, W(k, i).s - W(k, 5).s + 0.1); tl.fromTo(n, { scale: 1 }, { scale: 1.25, duration: 0.16, yoyo: true, repeat: 1, immediateRender: false }, W(k, i).s + 0.05); cue(W(k, i).s, 'pop', 0.4); });
-  plate(k, 0, 4, { y: 124, size: 25, hero: { 2: 32 } }, [2]); plate(k, 5, 7, { y: 432, size: 28, hero: { 6: 34, 7: 34 } }); cut(f, T1(k) - 0.1);
+  plate(k, 0, 4, { y: 124, size: 25, hero: { 2: 32 } }, [2]); plate(k, 5, 7, { y: 432, size: 25, hero: { 6: 29, 7: 29 } }); cut(f, T1(k) - 0.1);
 }
 // ===== 13 · 26 tankers =====
 {
@@ -169,8 +170,8 @@ const road = (y, p) => div('left:-40px;width:440px;top:' + y + 'px;height:5px;bo
 }
 // ===== 15 · Majid or Bassam? =====
 {
-  const k = 15, g = G(k); tg(k); const p = pic('duo', 80, 190, 200, g, { flat: true }); enter(p, T0(k) + 0.05, { y: 50, opacity: 0 }, 0.55, 'back.out(1.3)');
-  word('ماجد', 0, 416, 32, W(k, 3).s, { kash: false, hero: false, css: 'left:186px;width:130px;text-align:center;color:#5B9BFF', from: 1.4 }); word('بسام', 0, 416, 32, W(k, 6).s, { kash: false, hero: false, css: 'left:44px;width:130px;text-align:center;color:#FF6B6B', from: 1.4 });
+  const k = 15, g = G(k); tg(k); const p = flatPic('duo', 88, 206, 184, g); enter(p, T0(k) + 0.05, { y: 50, opacity: 0 }, 0.55, 'back.out(1.3)');
+  word('ماجد', 0, 438, 32, W(k, 3).s, { kash: false, hero: false, css: 'left:186px;width:130px;text-align:center;color:#5B9BFF', from: 1.4 }); word('بسام', 0, 438, 32, W(k, 6).s, { kash: false, hero: false, css: 'left:44px;width:130px;text-align:center;color:#FF6B6B', from: 1.4 });
   cue(W(k, 3).s, 'pop', 0.35); cue(W(k, 6).s, 'pop', 0.35); say(k, 0, 6, { y: 118, size: 25 }); lastOut(k, g);
 }
 endCard();

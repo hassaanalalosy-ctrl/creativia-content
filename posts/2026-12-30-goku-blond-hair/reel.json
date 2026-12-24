@@ -17,28 +17,22 @@
   "https://www.kanzenshuu.com/wiki/Dragon_Ball_Z_Chapter_123"
  ],
  "images": {
-  "scream": "posts/2026-12-30-goku-blond-hair/img/base-3.jpg",
-  "screamb": "posts/2026-12-30-goku-blond-hair/img/ssj-8.jpg",
+  "mcolb": "posts/2026-12-30-goku-blond-hair/img/mcolb.jpg",
   "red": "posts/2026-12-30-goku-blond-hair/img/ssj-3.jpg",
   "back": "posts/2026-12-30-goku-blond-hair/img/ssj-7.jpg",
-  "side": "posts/2026-12-30-goku-blond-hair/img/ssj-4.jpg",
   "mbw": "posts/2026-12-30-goku-blond-hair/img/mangassj-1.jpg",
   "mcol": "posts/2026-12-30-goku-blond-hair/img/mangassj-2.jpg",
-  "mhair": "posts/2026-12-30-goku-blond-hair/img/mangag-1.jpg",
-  "mhair4": "posts/2026-12-30-goku-blond-hair/img/mangag-4.jpg",
-  "mscream": "posts/2026-12-30-goku-blond-hair/img/mangag-2.jpg",
+  "ink": "posts/2026-12-30-goku-blond-hair/img/hairink.png",
+  "inked": "posts/2026-12-30-goku-blond-hair/img/headink.jpg",
+  "blank": "posts/2026-12-30-goku-blond-hair/img/headblank.jpg",
+  "gface": "posts/2026-12-30-goku-blond-hair/img/gokuface.jpg",
   "tori": "posts/2026-12-30-goku-blond-hair/img/tori-1.jpg",
   "jump": "posts/2026-12-30-goku-blond-hair/img/jump-4.jpg",
   "jump3": "posts/2026-12-30-goku-blond-hair/img/jump-3.jpg",
   "jump5": "posts/2026-12-30-goku-blond-hair/img/jump-5.jpg",
   "frieza": "posts/2026-12-30-goku-blond-hair/img/frieza-3.jpg",
   "krillin": "posts/2026-12-30-goku-blond-hair/img/krillin-3.jpg",
-  "lee": "posts/2026-12-30-goku-blond-hair/img/brucelee.jpg",
-  "vol": "posts/2026-12-30-goku-blond-hair/img/vol-3.jpg",
-  "stand": "posts/2026-12-30-goku-blond-hair/img/base-4.jpg",
-  "mfrieza": "posts/2026-12-30-goku-blond-hair/img/mangassj-5.jpg",
-  "veg": "posts/2026-12-30-goku-blond-hair/img/vegeta-4.jpg",
-  "ssj3": "posts/2026-12-30-goku-blond-hair/img/ssj3-3.jpg"
+  "lee": "posts/2026-12-30-goku-blond-hair/img/leeface.jpg"
  },
  "scenesFile": "scenes.js",
  "scenes": [
@@ -122,5 +116,5 @@
    "dur": 3
   }
  ],
- "caption": "ليش شعر غوكو يصير أشقر من يتحول؟ الجواب مو بالقصة… الجواب بمكتب الرسام ✦\n\nدراغون بول جانت تنزل كل أسبوع بمجلة شونن جمب، أسود وأبيض. يعني شعر غوكو الأسود لازم ينملي حبر باليد بكل لقطة، وأكيرا تورياما جان عنده مساعد واحد، وأغلب وقته يروح على تسويد هالشعر.\n\nيوم 19 مارس 1991، بالفصل 317، فريزا قتل كريلن وغوكو تحوّل لأول مرة لسوبر سايان. وتورياما ترك الشعر أبيض بلا حبر: المساعد ارتاح، والتحول صار واضح بنظرة وحدة. ومن وصل للأنمي الملون، الأبيض صار ذهبي. وحتى نظرة عيونه، تورياما قال إنه أخذها من بروس لي.\n\nالدرس: القيد مو عدو الفكرة. أحياناً هو اللي يصنعها.\n\nانت تحب غوكو بالشعر الأسود لو الأشقر؟ 🖤 لو 💛\n\nالشخصيات والرسوم: Akira Toriyama · Bird Studio / Shueisha · Toei Animation (عبر Dragon Ball Wiki)\nصورة بروس لي: Wikimedia Commons\nالمصادر: Kotaku · SoraNews24 · ComicBook · Kanzenshuu\n\n#كريتيفيا #دراغون_بول #غوكو #أنمي #مانغا #تصميم_شخصيات #DragonBall #Goku #CharacterDesign"
+ "caption": "ليش شعر غوكو يصير أشقر من يتحول؟ الجواب مو بالقصة… الجواب بمكتب الرسام ✦\n\nدراغون بول جانت تنزل كل أسبوع بمجلة شونن جمب، أسود وأبيض. يعني شعر غوكو الأسود لازم ينملي حبر باليد بكل لقطة، وأكيرا تورياما جان عنده مساعد واحد، وأغلب وقته يروح على تسويد هالشعر.\n\nيوم 19 مارس 1991، بالفصل 317، فريزا قتل كريلن وغوكو تحوّل لأول مرة لسوبر سايان. وتورياما ترك الشعر أبيض بلا حبر: المساعد ارتاح، والتحول صار واضح بنظرة وحدة. ومن وصل للأنمي الملون، الأبيض صار ذهبي. وحتى نظرة عيونه، تورياما قال إنه أخذها من بروس لي.\n\nالدرس: القيد مو عدو الفكرة. أحياناً هو اللي يصنعها.\n\nانت تحب غوكو بالشعر الأسود لو الأشقر؟ 🖤 لو 💛\n\nالشخصيات والرسوم: Akira Toriyama · Bird Studio / Shueisha · Toei Animation (عبر Dragon Ball Wiki)\nصورة بروس لي: Wikimedia Commons · تسويد الشعر بالفيديو تعديل توضيحي من كريتيفيا\nالمصادر: Kotaku · SoraNews24 · ComicBook · Kanzenshuu\n\n#كريتيفيا #دراغون_بول #غوكو #أنمي #مانغا #تصميم_شخصيات #DragonBall #Goku #CharacterDesign"
 }

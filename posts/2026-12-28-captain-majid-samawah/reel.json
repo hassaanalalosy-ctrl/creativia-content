@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-28-captain-majid-samawah",
+ "topic": "Captain Majid (Captain Tsubasa) on Japanese water tankers in Samawah, 2004: Foreign Ministry official Yasuyuki Ebata found Iraqis believed Majid was an Arab player, got Shueisha's permission after a week of internal debate, solved the 50C heat with vinyl wrap stickers like Tokyo's Yamanote Line trains; unveiled 22 Oct 2004 under stapled bedsheets by a boy named Ali, 4-4 match, 26 tankers.",
+ "category": "أنمي · تصميم وتواصل",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة من العراق",
+ "music": "assets/music/kulakovka-upbeat-funk-614901.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.8,
+ "sources": [
+  "https://www.mofa.go.jp/mofaj/area/iraq/renraku_j_0412a.html",
+  "https://www.mofa.go.jp/mofaj/area/iraq/renraku_j_0412b.html",
+  "https://www.mofa.go.jp/mofaj/area/iraq/renraku_j_0412c.html",
+  "https://www.mofa.go.jp/announce/announce/2004/10/1026-2.html",
+  "https://www.japantimes.co.jp/news/2007/02/21/national/sdf-deploys-perky-mascot-to-boast-cuddly-image"
+ ],
+ "images": {
+  "peace": "posts/2026-12-28-captain-majid-samawah/img/tsub-6.jpg",
+  "team": "posts/2026-12-28-captain-majid-samawah/img/tsub-2.jpg",
+  "city": "posts/2026-12-28-captain-majid-samawah/img/samawah.jpg",
+  "kids": "posts/2026-12-28-captain-majid-samawah/img/kids-1.jpg",
+  "kid": "posts/2026-12-28-captain-majid-samawah/img/kids-6.jpg",
+  "kid2": "posts/2026-12-28-captain-majid-samawah/img/kids-5.jpg",
+  "kidsg": "posts/2026-12-28-captain-majid-samawah/img/kids-2.jpg",
+  "crowd": "posts/2026-12-28-captain-majid-samawah/img/kids-7.jpg",
+  "shot": "posts/2026-12-28-captain-majid-samawah/img/tsubk-4.jpg",
+  "shot3": "posts/2026-12-28-captain-majid-samawah/img/tsubk-3.jpg",
+  "stand": "posts/2026-12-28-captain-majid-samawah/img/tsubk-1.jpg",
+  "rival": "posts/2026-12-28-captain-majid-samawah/img/rival-2.jpg",
+  "bassam": "posts/2026-12-28-captain-majid-samawah/img/rival-4.jpg",
+  "duo": "posts/2026-12-28-captain-majid-samawah/img/field-3.jpg",
+  "nank": "posts/2026-12-28-captain-majid-samawah/img/nank-2.jpg",
+  "trophy": "posts/2026-12-28-captain-majid-samawah/img/nank-5.jpg",
+  "manga": "posts/2026-12-28-captain-majid-samawah/img/mang-1.jpg",
+  "japan": "posts/2026-12-28-captain-majid-samawah/img/tsub-4.jpg",
+  "jlogo": "posts/2026-12-28-captain-majid-samawah/img/stat-3.png"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت منو على هذا التنكر؟ الكابتن ماجد، بالسماوة!",
+   "dur": 2,
+   "voice": "لاحِظِت مِنو عَلى هاذا التَّنكَر؟ الكابتِن ماجِد، بالسَّماوة!"
+  },
+  {
+   "say": "سنة ألفين وأربعة، القوات اليابانية جانت بالسماوة، توزع مي على الناس.",
+   "dur": 2,
+   "voice": "سَنة أَلفَين وأَربعة، القُوّات اليابانِيّة كانَت بالسَّماوة، توَزِّع مَي عَلى النّاس."
+  },
+  {
+   "say": "وموظف ياباني اسمه إيباتا، يشوف الأطفال يركضون ورا سياراتهم ويلوحون.",
+   "dur": 2,
+   "voice": "ومُوَظَّف ياباني اِسمَه إيباتا، يشوف الأَطفال يِركضون وَرا سَيّاراتهُم ويلَوِّحون."
+  },
+  {
+   "say": "بيوم جان يسولف ويا عراقيين عن الكرة، وسمع اسم: كابتن ماجد!",
+   "dur": 2,
+   "voice": "بيوم كان يسولِف وِيّا عِراقِيّين عَن الكُرة، وسِمَع اِسِم: كابتِن ماجِد!"
+  },
+  {
+   "say": "انصدم! أغلبهم يحسبون ماجد عربي، وهو ياباني واسمه تسوباسا!",
+   "dur": 2,
+   "voice": "اِنصِدَم! أَغلَبهُم يِحسِبون ماجِد عَرَبي، وهُوَّ ياباني واِسمَه تسوباسا!"
+  },
+  {
+   "say": "فجتله فكرة: ليش ما نحط ماجد على تناكر المي؟",
+   "dur": 2,
+   "voice": "فَجَتلَه فِكرة: ليش ما نحُطّ ماجِد عَلى تَناكِر المَي؟"
+  },
+  {
+   "say": "الشركة صاحبة الرسمة ترددت أسبوع، وبالأخير وافقت علمود الأطفال.",
+   "dur": 2,
+   "voice": "الشَّرِكة صاحبة الرَّسمة تَرَدّدَت أُسبوع، وبالأَخير وافقَت عَلمود الأَطفال."
+  },
+  {
+   "say": "بس شلون ترسم ماجد بمكان حرارته فوق الخمسين؟",
+   "dur": 2,
+   "voice": "بَس شلون تِرسِم ماجِد بمَكان حَرارتَه فوق الخَمسين؟"
+  },
+  {
+   "say": "الحل: ستيكر ضخم، مثل اللي يغلف قطارات طوكيو!",
+   "dur": 2,
+   "voice": "الحَلّ: سْتيكَر ضَخُم، مِثل اللّي يغَلِّف قِطارات طوكيو!"
+  },
+  {
+   "say": "بيوم الافتتاح، غطوا التنكر بشراشف مدبسة، وربطوها من الهوا القوي.",
+   "dur": 2,
+   "voice": "بيوم الاِفتِتاح، غَطّوا التَّنكَر بشَراشِف مدَبَّسة، ورُبطوها مِن الهَوا القَوي."
+  },
+  {
+   "say": "وطفل عراقي اسمه علي، صاح: ثلاثة، اثنين، واحد!",
+   "dur": 2,
+   "voice": "وطِفل عِراقي اِسمَه عَلي، صاح: ثَلاثة، اِثنَين، واحِد!"
+  },
+  {
+   "say": "وقعت الشراشف، وطلع ماجد، والأطفال صاحوا من الفرح!",
+   "dur": 2,
+   "voice": "وُقعَت الشَّراشِف، وطِلَع ماجِد، والأَطفال صاحوا مِن الفَرَح!"
+  },
+  {
+   "say": "بعدها لعبوا مباراة ويا اليابانيين، وخلصت: أربعة أربعة!",
+   "dur": 2,
+   "voice": "بَعَدها لِعبوا مُباراة وِيّا اليابانِيّين، وخِلصَت: أَربعة أَربعة!"
+  },
+  {
+   "say": "وصاروا ستة وعشرين تنكر، يوصلون المي بالمثنى!",
+   "dur": 2,
+   "voice": "وصاروا سِتّة وعِشرين تَنكَر، يوَصّلون المَي بالمُثَنّى!"
+  },
+  {
+   "say": "يعني ستيكر واحد، قرب شعبين بلغة يفهمها كل طفل.",
+   "dur": 2,
+   "voice": "يَعني سْتيكَر واحِد، قَرَّب شَعبَين بلُغة يِفهَمها كُلّ طِفل."
+  },
+  {
+   "say": "وانت، جنت ويا ماجد لو ويا بسام؟",
+   "dur": 2,
+   "voice": "وإنتَ، كِنِت وِيّا ماجِد لو وِيّا بَسّام؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "الكابتن ماجد جان يوصّل المي بالسماوة… قصة صارت بالعراق سنة 2004 ✦\n\nالقوات اليابانية جانت بالمثنى توزع مي، وموظف بالخارجية اليابانية اسمه ياسويوكي إيباتا جان يسولف ويا عراقيين عن الكرة، وسمعهم يحچون عن «كابتن ماجد». اكتشف إن أغلبهم يحسبوه لاعب عربي، وهو شخصية يابانية: تسوباسا أوزورا، من رسم يويتشي تاكاهاشي.\n\nففكر يحطه على 26 تنكر مي رايحة هدية للمحافظة. دار النشر شويشا ناقشت الموضوع أسبوع ووافقت. والحرارة فوق الـ50، فاختاروا ستيكر ضخم مثل اللي يغلف قطارات طوكيو. يوم 22 أكتوبر 2004 غطوا أول تنكر بشراشف مدبسة ببعضها، وطفل اسمه علي عد «3، 2، 1» وطلع ماجد. وبعدها مباراة خلصت 4–4.\n\nالدرس: أقوى تصميم هو اللي يحچي بلغة الناس، مو بلغتك.\n\nانت جنت ويا ماجد لو ويا بسام؟ ⚽ واللي من السماوة: تتذكرون هالتناكر؟\n\nالشخصيات: Captain Tsubasa · Yoichi Takahashi / Shueisha · أنمي Tsuchida Production\nالتنكر بالفيديو رسم توضيحي من كريتيفيا. صور أطفال العراق أرشيفية (Wikimedia Commons)، مو من الافتتاح نفسه\nالمصادر: وزارة الخارجية اليابانية (يوميات Yasuyuki Ebata، ديسمبر 2004) · The Japan Times\n\n#كريتيفيا #كابتن_ماجد #السماوة #العراق #أنمي #قصة_تصميم #CaptainTsubasa #Iraq"
+}

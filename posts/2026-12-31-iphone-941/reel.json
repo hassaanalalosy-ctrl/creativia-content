@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-31-iphone-941",
+ "topic": "Why Apple ads always show 9:41: the 9 Jan 2007 Macworld keynote began at 9:00, the reveal was planned ~40 minutes in; the image clock was set to 9:42 to match the audience's watches; it landed almost exactly; for the 2010 iPad they set 9:41 (Scott Forstall to Jon Manning); Apple Watch shows 10:09, a minute before the watch-industry 10:10.",
+ "category": "تقنية · إعلان",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "تفصيلة مخفية",
+ "music": "assets/music/zephiramusic-lofi-house-611107.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.8,
+ "sources": [
+  "https://www.entrepreneur.com/article/239385",
+  "https://www.businessinsider.in/Heres-Why-The-Time-Is-Always-Set-To-941-In-Apple-Ads/articleshow/45041656.cms",
+  "https://www.slashgear.com/1454887/why-apple-ads-always-display-same-time",
+  "https://www.galaxus.ch/en/page/good-morning-why-its-always-0941-on-iphones-36550",
+  "https://thenextweb.com/news/always-941-apple-product-photos"
+ ],
+ "images": {
+  "stage": "posts/2026-12-31-iphone-941/img/jobsk.jpg",
+  "jobs": "posts/2026-12-31-iphone-941/img/jobsw.jpg",
+  "p1": "posts/2026-12-31-iphone-941/img/iphone1.png",
+  "p4": "posts/2026-12-31-iphone-941/img/iphone4.png",
+  "p6": "posts/2026-12-31-iphone-941/img/iphone6.png",
+  "p12": "posts/2026-12-31-iphone-941/img/iphone12.png",
+  "p17": "posts/2026-12-31-iphone-941/img/iphone17.png",
+  "ipad": "posts/2026-12-31-iphone-941/img/ipad1.jpg",
+  "jobpad": "posts/2026-12-31-iphone-941/img/jobp-2.jpg",
+  "forst": "posts/2026-12-31-iphone-941/img/forstall.jpg",
+  "mosc": "posts/2026-12-31-iphone-941/img/mosc-1.jpg",
+  "watch": "posts/2026-12-31-iphone-941/img/watch.jpg",
+  "aw": "posts/2026-12-31-iphone-941/img/aw-5.jpg",
+  "galaxy": "posts/2026-12-31-iphone-941/img/galaxy.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت الساعة بإعلانات الآيفون؟ دايماً تسعة وواحد وأربعين!",
+   "dur": 2,
+   "voice": "لاحِظِت السّاعة بإِعلانات الآيفون؟ دايماً تِسعة وواحِد وأَربعين!"
+  },
+  {
+   "say": "آيفون، آيباد، ماك… نفس الدقيقة من سنين!",
+   "dur": 2,
+   "voice": "آيفون، آيباد، ماك… نَفس الدَّقيقة مِن سنين!"
+  },
+  {
+   "say": "السر بدا بيوم واحد: تسعة يناير، ألفين وسبعة.",
+   "dur": 2,
+   "voice": "السِّرّ بِدا بيوم واحِد: تِسعة يَنايِر، أَلفَين وسَبعة."
+  },
+  {
+   "say": "ستيف جوبز طلع على المسرح، الساعة تسعة الصبح.",
+   "dur": 2,
+   "voice": "سْتيف جوبز طِلَع عَلى المَسرَح، السّاعة تِسعة الصُّبُح."
+  },
+  {
+   "say": "وعندهم قاعدة: المفاجأة الكبيرة تجي بعد أربعين دقيقة.",
+   "dur": 2,
+   "voice": "وعِندهُم قاعِدة: المُفاجَأة الكَبيرة تِجي بَعَد أَربعين دَقيقة."
+  },
+  {
+   "say": "وأرادوا الساعة بالصورة، تطابق الساعة بإيد الجمهور!",
+   "dur": 2,
+   "voice": "وأَرادوا السّاعة بالصّورة، تطابِق السّاعة بإيد الجُمهور!"
+  },
+  {
+   "say": "بس محد يضبط العرض بالثانية، فزادوا دقيقتين احتياط.",
+   "dur": 2,
+   "voice": "بَس مَحَّد يِضبُط العَرض بالثّانية، فَزادوا دَقيقتَين اِحتِياط."
+  },
+  {
+   "say": "وطلع الآيفون لأول مرة، والساعة بيه: تسعة واثنين وأربعين!",
+   "dur": 2,
+   "voice": "وطِلَع الآيفون لِأَوَّل مَرّة، والسّاعة بيه: تِسعة واِثنَين وأَربعين!"
+  },
+  {
+   "say": "وبالقاعة، جانت تقريباً نفس الدقيقة بالضبط!",
+   "dur": 2,
+   "voice": "وبالقاعة، كانَت تَقريباً نَفس الدَّقيقة بالضَّبُط!"
+  },
+  {
+   "say": "زين، ليش هسه صارت واحد وأربعين؟",
+   "dur": 2,
+   "voice": "زين، ليش هَسّه صارَت واحِد وأَربعين؟"
+  },
+  {
+   "say": "لأن بإعلان الآيباد، سنة ألفين وعشرة، نقصوا دقيقة وحدة.",
+   "dur": 2,
+   "voice": "لِأَن بإِعلان الآيباد، سَنة أَلفَين وعَشرة، نَقّصوا دَقيقة وَحدة."
+  },
+  {
+   "say": "ومن يومها، هالدقيقة صارت توقيع أبل السري!",
+   "dur": 2,
+   "voice": "ومِن يومها، هالدَّقيقة صارَت تَوقيع أَبِل السِّرّي!"
+  },
+  {
+   "say": "إلا ساعة أبل: وقتها عشرة وتسع دقايق!",
+   "dur": 2,
+   "voice": "إلّا ساعة أَبِل: وَقِتها عَشرة وتِسِع دَقايِق!"
+  },
+  {
+   "say": "لأن الساعات تنعرض على عشرة وعشرة، وأبل قبلهم بدقيقة!",
+   "dur": 2,
+   "voice": "لِأَن السّاعات تِنعِرِض عَلى عَشرة وعَشرة، وأَبِل قَبِلهُم بدَقيقة!"
+  },
+  {
+   "say": "يعني حتى الدقيقة، عندهم تصميم!",
+   "dur": 2,
+   "voice": "يَعني حَتّى الدَّقيقة، عِندهُم تَصميم!"
+  },
+  {
+   "say": "وانت، فريق آيفون لو فريق أندرويد؟",
+   "dur": 2,
+   "voice": "وإنتَ، فَريق آيفون لو فَريق أَندرويد؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "افتح أي إعلان آيفون وباوع الساعة: 9:41. دايماً! مو صدفة ✦\n\nيوم 9 يناير 2007، ستيف جوبز بدا عرضه الساعة 9 الصبح. فريق أبل يصمم العروض حتى المفاجأة الكبيرة تجي بعد حوالي 40 دقيقة، وأرادوا الساعة بصورة الجهاز تطابق ساعات الجمهور. ولأن محد يضبط العرض بالثانية، حطوا 9:42… وطلع الآيفون تقريباً بنفس الدقيقة.\n\nسكوت فورستال، مسؤول برنامج الآيفون وقتها، قال إن التقدير طلع دقيق، فبالآيباد سنة 2010 خلوها 9:41، وظلت لليوم.\n\nوالاستثناء: ساعة أبل، وقتها 10:09. شركات الساعات تعرض ساعاتها على 10:10 تقريباً، وأبل قبلهم بدقيقة.\n\nالدرس: الهوية مو بس شعار. ممكن تكون دقيقة وحدة تكررها كل مرة.\n\nانت فريق آيفون لو أندرويد؟ 🍎 لو 🤖\n\n@apple\nالصور: Wikimedia Commons · ستيف جوبز (Matthew Yohe، Blake Patterson، matt buchanan وغيرهم) · الأوقات على الشاشات مرسومة للتوضيح\nالمصادر: Entrepreneur · Business Insider · SlashGear · Galaxus · The Next Web\n\n#كريتيفيا #أبل #آيفون #إعلان #تفاصيل_مخفية #Apple #iPhone #SteveJobs #Design"
+}

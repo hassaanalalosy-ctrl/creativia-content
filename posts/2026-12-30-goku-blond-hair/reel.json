@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-30-goku-blond-hair",
+ "topic": "Why Super Saiyan hair is blond: Toriyama's only assistant spent his time inking Goku's black hair in the weekly b/w manga; the 1991 transformation (ch. 317, 19 Mar 1991) left the hair blank to save time and show the change; the anime made it gold; the glare is based on Bruce Lee.",
+ "category": "أنمي · تصميم شخصيات",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شخصية",
+ "music": "assets/music/hitslab-upbeat-upbeat-music-300654.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.8,
+ "sources": [
+  "https://comicbook.com/anime/news/dragon-ball-why-do-super-saiyans-have-blonde-hair",
+  "https://kotaku.com/the-reason-why-super-saiyan-hair-is-blond-1823914178",
+  "https://soranews24.com/2018/03/21/why-does-dragon-balls-goku-get-blond-hair-when-he-powers-up-editor-reveals-the-secret/",
+  "https://www.kanzenshuu.com/wiki/Dragon_Ball_Z_Chapter_123"
+ ],
+ "images": {
+  "scream": "posts/2026-12-30-goku-blond-hair/img/base-3.jpg",
+  "screamb": "posts/2026-12-30-goku-blond-hair/img/ssj-8.jpg",
+  "red": "posts/2026-12-30-goku-blond-hair/img/ssj-3.jpg",
+  "back": "posts/2026-12-30-goku-blond-hair/img/ssj-7.jpg",
+  "side": "posts/2026-12-30-goku-blond-hair/img/ssj-4.jpg",
+  "mbw": "posts/2026-12-30-goku-blond-hair/img/mangassj-1.jpg",
+  "mcol": "posts/2026-12-30-goku-blond-hair/img/mangassj-2.jpg",
+  "mhair": "posts/2026-12-30-goku-blond-hair/img/mangag-1.jpg",
+  "mhair4": "posts/2026-12-30-goku-blond-hair/img/mangag-4.jpg",
+  "mscream": "posts/2026-12-30-goku-blond-hair/img/mangag-2.jpg",
+  "tori": "posts/2026-12-30-goku-blond-hair/img/tori-1.jpg",
+  "jump": "posts/2026-12-30-goku-blond-hair/img/jump-4.jpg",
+  "jump3": "posts/2026-12-30-goku-blond-hair/img/jump-3.jpg",
+  "jump5": "posts/2026-12-30-goku-blond-hair/img/jump-5.jpg",
+  "frieza": "posts/2026-12-30-goku-blond-hair/img/frieza-3.jpg",
+  "krillin": "posts/2026-12-30-goku-blond-hair/img/krillin-3.jpg",
+  "lee": "posts/2026-12-30-goku-blond-hair/img/brucelee.jpg",
+  "vol": "posts/2026-12-30-goku-blond-hair/img/vol-3.jpg",
+  "stand": "posts/2026-12-30-goku-blond-hair/img/base-4.jpg",
+  "mfrieza": "posts/2026-12-30-goku-blond-hair/img/mangassj-5.jpg",
+  "veg": "posts/2026-12-30-goku-blond-hair/img/vegeta-4.jpg",
+  "ssj3": "posts/2026-12-30-goku-blond-hair/img/ssj3-3.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت شعر غوكو؟ من يتحول، يصير أشقر! ليش؟",
+   "dur": 2,
+   "voice": "لاحِظِت شَعَر غوكو؟ مِن يِتحَوَّل، يصير أَشقَر! ليش؟"
+  },
+  {
+   "say": "السر مو بقوته… السر بمكتب الرسام!",
+   "dur": 2,
+   "voice": "السِّرّ مو بقُوَّتَه… السِّرّ بمَكتَب الرَّسّام!"
+  },
+  {
+   "say": "أكيرا تورياما جان يرسم دراغون بول، وكل أسبوع لازم فصل جديد.",
+   "dur": 2,
+   "voice": "أَكيرا تورياما كان يِرسِم دراغون بول، وكُلّ أُسبوع لازِم فَصِل جِديد."
+  },
+  {
+   "say": "والمانغا تنطبع أسود وأبيض، بدون ألوان.",
+   "dur": 2,
+   "voice": "والمانغا تِنطِبِع أَسوَد وأَبيَض، بدون أَلوان."
+  },
+  {
+   "say": "يعني شعر غوكو الأسود، لازم ينملي حبر بكل لقطة!",
+   "dur": 2,
+   "voice": "يَعني شَعَر غوكو الأَسوَد، لازِم يِنمِلي حِبِر بكُلّ لَقطة!"
+  },
+  {
+   "say": "وتورياما عنده مساعد واحد بس!",
+   "dur": 2,
+   "voice": "وتورياما عِندَه مُساعِد واحِد بَس!"
+  },
+  {
+   "say": "وهالمساعد جان يضيع وقته كله، يسود بهالشعر.",
+   "dur": 2,
+   "voice": "وهالمُساعِد كان يضَيِّع وَقتَه كُلَّه، يسَوِّد بهالشَّعَر."
+  },
+  {
+   "say": "لحد سنة ألف وتسعمية وواحد وتسعين: فريزا قتل كريلن!",
+   "dur": 2,
+   "voice": "لَحَدّ سَنة أَلف وتِسعمِية وواحِد وتِسعين: فريزا قِتَل كريلِن!"
+  },
+  {
+   "say": "وغوكو انفجر من الغضب، وتورياما لازم يبين هالتحول.",
+   "dur": 2,
+   "voice": "وغوكو اِنفِجَر مِن الغَضَب، وتورياما لازِم يبَيِّن هالتَّحَوُّل."
+  },
+  {
+   "say": "فسوى أذكى حركة: ترك الشعر أبيض، بلا حبر!",
+   "dur": 2,
+   "voice": "فَسَوّى أَذكى حَرَكة: تِرَك الشَّعَر أَبيَض، بلا حِبِر!"
+  },
+  {
+   "say": "المساعد ارتاح، والتحول بين بنظرة وحدة.",
+   "dur": 2,
+   "voice": "المُساعِد اِرتاح، والتَّحَوُّل بَيَّن بنَظرة وَحدة."
+  },
+  {
+   "say": "ومن صار أنمي ملون، الأبيض صار ذهبي!",
+   "dur": 2,
+   "voice": "ومِن صار أَنِمي مُلَوَّن، الأَبيَض صار ذَهَبي!"
+  },
+  {
+   "say": "وحتى نظرة عيونه، أخذها من بروس لي!",
+   "dur": 2,
+   "voice": "وحَتّى نَظرة عيونَه، أَخَذها مِن بروس لي!"
+  },
+  {
+   "say": "يعني أشهر تحول بالأنمي، بدا حتى يوفر وقت وحبر!",
+   "dur": 2,
+   "voice": "يَعني أَشهَر تَحَوُّل بالأَنِمي، بِدا حَتّى يوَفِّر وَقِت وحِبِر!"
+  },
+  {
+   "say": "وانت، تحب غوكو بالشعر الأسود لو الأشقر؟",
+   "dur": 2,
+   "voice": "وإنتَ، تحِبّ غوكو بالشَّعَر الأَسوَد لو الأَشقَر؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "ليش شعر غوكو يصير أشقر من يتحول؟ الجواب مو بالقصة… الجواب بمكتب الرسام ✦\n\nدراغون بول جانت تنزل كل أسبوع بمجلة شونن جمب، أسود وأبيض. يعني شعر غوكو الأسود لازم ينملي حبر باليد بكل لقطة، وأكيرا تورياما جان عنده مساعد واحد، وأغلب وقته يروح على تسويد هالشعر.\n\nيوم 19 مارس 1991، بالفصل 317، فريزا قتل كريلن وغوكو تحوّل لأول مرة لسوبر سايان. وتورياما ترك الشعر أبيض بلا حبر: المساعد ارتاح، والتحول صار واضح بنظرة وحدة. ومن وصل للأنمي الملون، الأبيض صار ذهبي. وحتى نظرة عيونه، تورياما قال إنه أخذها من بروس لي.\n\nالدرس: القيد مو عدو الفكرة. أحياناً هو اللي يصنعها.\n\nانت تحب غوكو بالشعر الأسود لو الأشقر؟ 🖤 لو 💛\n\nالشخصيات والرسوم: Akira Toriyama · Bird Studio / Shueisha · Toei Animation (عبر Dragon Ball Wiki)\nصورة بروس لي: Wikimedia Commons\nالمصادر: Kotaku · SoraNews24 · ComicBook · Kanzenshuu\n\n#كريتيفيا #دراغون_بول #غوكو #أنمي #مانغا #تصميم_شخصيات #DragonBall #Goku #CharacterDesign"
+}

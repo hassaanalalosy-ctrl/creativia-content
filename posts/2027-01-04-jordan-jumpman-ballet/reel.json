@@ -1,0 +1,118 @@
+{
+ "id": "2027-01-04-jordan-jumpman-ballet",
+ "topic": "The Jumpman logo is a ballet leap: Co Rentmeester shot Jordan for LIFE in 1984 in a grand jete (wearing New Balance, not Nike); Nike paid $150 for transparencies, shot its own version over Chicago, paid $15,000 after a threat; the silhouette reached the Air Jordan III in 1988; Rentmeester sued in 2015 and lost (9th Cir. 2018, cert. denied 25 Mar 2019).",
+ "category": "هوية بصرية · رياضة",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة شعار",
+ "music": "assets/music/ikoliks_aj-upbeat-upbeat-music-628248.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.8,
+ "sources": [
+  "https://cdn.ca9.uscourts.gov/datastore/opinions/2018/02/27/15-35509.pdf",
+  "https://www.complex.com/sneakers/a/brendan-dunne/michael-jordan-wearing-new-balance-jumpman-nike-lawsuit",
+  "https://petapixel.com/2024/06/11/photographer-claims-nike-stole-iconic-michael-jordan-jumpman-air-jordan-jacobus-rentmeester-logo-in-documentary",
+  "https://www.dorsey.com/newsresources/blogs/tmca/2019/04/slam-dunk-for-nike--jumpman-logo-clear-of-copyrigh"
+ ],
+ "images": {
+  "logo": "posts/2027-01-04-jordan-jumpman-ballet/img/jumpman-1.png",
+  "life": "posts/2027-01-04-jordan-jumpman-ballet/img/life.jpg",
+  "nike": "posts/2027-01-04-jordan-jumpman-ballet/img/nikeph.jpg",
+  "unc": "posts/2027-01-04-jordan-jumpman-ballet/img/mjunc-1.jpg",
+  "aj1": "posts/2027-01-04-jordan-jumpman-ballet/img/aja-5.jpg",
+  "aj3": "posts/2027-01-04-jordan-jumpman-ballet/img/jumpman-3.jpg",
+  "tongue": "posts/2027-01-04-jordan-jumpman-ballet/img/jumpman-2.jpg",
+  "box": "posts/2027-01-04-jordan-jumpman-ballet/img/aja-4.jpg",
+  "mjp": "posts/2027-01-04-jordan-jumpman-ballet/img/aja-6.jpg",
+  "nb": "posts/2027-01-04-jordan-jumpman-ballet/img/nb-1.png",
+  "court": "posts/2027-01-04-jordan-jumpman-ballet/img/court-2.jpg",
+  "court1": "posts/2027-01-04-jordan-jumpman-ballet/img/court-1.jpg",
+  "bulls": "posts/2027-01-04-jordan-jumpman-ballet/img/mjd-4.jpg",
+  "mj1": "posts/2027-01-04-jordan-jumpman-ballet/img/mjd-1.jpg"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت شعار جوردن؟ هاي مو قفزة سلة… هاي قفزة باليه!",
+   "dur": 2,
+   "voice": "لاحِظِت شِعار جوردَن؟ هاي مو قَفزة سَلّة… هاي قَفزة باليه!"
+  },
+  {
+   "say": "سنة ألف وتسعمية وأربعة وثمانين، جوردن بعده لاعب جامعة.",
+   "dur": 2,
+   "voice": "سَنة أَلف وتِسعمِية وأَربعة وثَمانين، جوردَن بَعدَه لاعِب جامِعة."
+  },
+  {
+   "say": "مجلة لايف دزت المصور رينتميستر، يصوره قبل الأولمبياد.",
+   "dur": 2,
+   "voice": "مَجَلّة لايف دَزَّت المُصَوِّر رينتميستَر، يصَوِّرَه قَبل الأولِمبياد."
+  },
+  {
+   "say": "والمصور طلب منه يقفز مثل راقص باليه!",
+   "dur": 2,
+   "voice": "والمُصَوِّر طِلَب مِنَّه يِقفُز مِثل راقِص باليه!"
+  },
+  {
+   "say": "وركز على حذاءه: مو نايكي، هذا نيو بالانس!",
+   "dur": 2,
+   "voice": "ورَكِّز عَلى حِذاءَه: مو نايكي، هاذا نيو بالانس!"
+  },
+  {
+   "say": "نايكي عجبتها الصورة، ودفعت مية وخمسين دولار حتى تستعيرها.",
+   "dur": 2,
+   "voice": "نايكي عِجبَتها الصّورة، ودِفعَت مِيّة وخَمسين دولار حَتّى تِستَعيرها."
+  },
+  {
+   "say": "وبعدين صورت نسختها: نفس القفزة، بس وراه شيكاغو!",
+   "dur": 2,
+   "voice": "وبَعدين صَوّرَت نُسخَتها: نَفس القَفزة، بَس وَراه شيكاغو!"
+  },
+  {
+   "say": "المصور هدد بالمحكمة، فدفعوله خمسطعش ألف دولار.",
+   "dur": 2,
+   "voice": "المُصَوِّر هَدَّد بالمَحكَمة، فَدِفعولَه خمُسطَعَش أَلف دولار."
+  },
+  {
+   "say": "وبعدها القفزة صارت ظل أسود، ونزلت على جوردن ثلاثة!",
+   "dur": 2,
+   "voice": "وبَعَدها القَفزة صارَت ظِلّ أَسوَد، ونِزلَت عَلى جوردَن ثَلاثة!"
+  },
+  {
+   "say": "واليوم هالظل يبيع بمليارات الدولارات كل سنة!",
+   "dur": 2,
+   "voice": "واليوم هالظِّلّ يبيع بمِليارات الدولارات كُلّ سَنة!"
+  },
+  {
+   "say": "فسنة ألفين وخمسطعش، المصور رفع دعوى على نايكي!",
+   "dur": 2,
+   "voice": "فَسَنة أَلفَين وخمُسطَعَش، المُصَوِّر رِفَع دَعوى عَلى نايكي!"
+  },
+  {
+   "say": "والمحكمة قالت: القفزة فكرة، والفكرة محد يملكها.",
+   "dur": 2,
+   "voice": "والمَحكَمة قالَت: القَفزة فِكرة، والفِكرة مَحَّد يِملُكها."
+  },
+  {
+   "say": "وصلت للمحكمة العليا… ورفضت تسمعها!",
+   "dur": 2,
+   "voice": "وُصلَت لِلمَحكَمة العُليا… ورِفضَت تِسمَعها!"
+  },
+  {
+   "say": "يعني أشهر شعار بالسلة، أصله حركة باليه!",
+   "dur": 2,
+   "voice": "يَعني أَشهَر شِعار بالسَّلّة، أَصلَه حَرَكة باليه!"
+  },
+  {
+   "say": "وانت شتكول: إلهام لو سرقة؟",
+   "dur": 2,
+   "voice": "وإنتَ شتقول: إِلهام لو سِرقة؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "شعار جوردن مو قفزة سلة… هاي قفزة باليه! ✦\n\nسنة 1984، قبل الأولمبياد، مجلة LIFE دزت المصور Co Rentmeester يصور مايكل جوردن وهو بعده لاعب بجامعة نورث كارولاينا. المصور طلب منه يقفز بحركة الباليه grand jeté، وجوردن جان لابس New Balance، مو نايكي!\n\nنايكي دفعت 150 دولار حتى تستعير الصورة، وبعدين صورت نسختها ويا أفق شيكاغو. المصور هدد بدعوى، فدفعوا 15,000 دولار لاستعمال محدود سنتين. وبعدها القفزة صارت ظل أسود: Jumpman، ونزل على Air Jordan 3 سنة 1988.\n\nبـ 2015 المصور رفع دعوى. المحكمة قالت إن الوضعية فكرة محد يملكها، والصورتين تختلف بالتفاصيل. والاستئناف أيدها سنة 2018 (قاضيين مقابل واحد بموضوع الصورة)، والمحكمة العليا رفضت تنظر بيها سنة 2019.\n\nالدرس: الفكرة محد يملكها، التنفيذ هو اللي ينحمي.\n\nانت شتكول؟ إلهام 💡 لو سرقة 🚨؟\n\n@jumpman23 @nike @newbalance\nالصور: Co Rentmeester (LIFE، 1984) وNike (1985) من ملحق قرار المحكمة · Wikimedia Commons\nالمصادر: قرار محكمة الاستئناف الأمريكية 15-35509 · Complex · PetaPixel · Dorsey\n\n#كريتيفيا #هوية_بصرية #تصميم_شعارات #جوردن #نايكي #AirJordan #Jumpman #LogoDesign #Sneakers"
+}

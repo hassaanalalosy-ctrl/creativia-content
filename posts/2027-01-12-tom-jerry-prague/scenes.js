@@ -32,16 +32,16 @@ const FL = '<rect width="120" height="80" fill="#fff"/><rect y="40" width="120" 
 // ===== 0 · HOOK — the strange faces =====
 {
   const k = 0; tg(k, 0.0); const a = full('whale', 0, T1(k) + 0.3, { x: 0.45, y: 0.4, z: 1.25, cx: 180, cy: 290, shade: 0.4 }); camTo(a, 0, { z: 1.05 }, W(k, 5).s, 'power1.out'); const t = W(k, 5).s - 0.2, b = full('scare', t, T1(k) + 0.3, { x: 0.5, y: 0.45, z: 1.0, cx: 180, cy: 280, shade: 0.35 }); iris(b, t, 180, 280, 0.5); camTo(b, t, { z: 1.35 }, T1(k) - t, 'power2.out'); cue(t, 'whoosh', 0.45); cue(W(k, 7).s, 'impact', 0.5);
-  plate(k, 0, 4, { y: 124, size: 28, hero: { 3: 38, 4: 38 } }, [2]); plate(k, 5, 7, { y: 428, size: 28, hero: { 6: 36, 7: 40 } }); fadeOut(a.L, t + 0.6, 0.1); cut(b, T1(k) - 0.1);
+  plate(k, 0, 4, { y: 124, size: 28, hero: { 3: 38, 4: 38 } }, [2]); plate(k, 5, 7, { y: 428, size: 28, hero: { 6: 36, 7: 40 } }, [1]); fadeOut(a.L, t + 0.6, 0.1); cut(b, T1(k) - 0.1);
 }
 // ===== 1 · Same characters, different drawing =====
 {
-  const k = 1, g = G(k); tg(k); const a = pic('classic', 40, 206, 280, g, { h: 104 }), b = pic('odd', 40, 318, 280, g, { h: 104 }); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, W(k, 2).s - 0.15, { x: -80, opacity: 0 }, 0.5); cue(W(k, 2).s, 'pop', 0.4); tag('الأصلية', 252, 212, T0(k) + 0.4, div('inset:0', a.parentNode)); tag('الغريبة', 252, 324, W(k, 2).s + 0.2, div('inset:0', a.parentNode));
+  const k = 1, g = G(k); tg(k); const a = pic('classic', 40, 206, 280, g, { h: 104 }), b = pic('odd', 40, 318, 280, g, { h: 104 }); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, W(k, 2).s - 0.15, { x: -80, opacity: 0 }, 0.5); cue(W(k, 2).s, 'pop', 0.4); [[a, 'الأصلية', T0(k) + 0.4], [b, 'الغريبة', W(k, 2).s + 0.2]].forEach(([p, s, t]) => { const n = div('right:8px;top:8px;padding:2px 10px;border-radius:99px;background:rgba(3,10,7,0.82);font-size:13px;font-weight:700', p, s); fade(n, t); });
   say(k, 0, 1, { y: 124, size: 32, hero: { 1: 38 } }); say(k, 2, 7, { y: 440, size: 26, hero: { 3: 31, 4: 31 } }); end(k, g, 'flash');
 }
 // ===== 2 · Not from America: from Prague =====
 {
-  const k = 2; tg(k); const f = shot('scare', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.55 }, { x: 0.6, z: 1.25 }); const g = GT(k), fl = svgBox(FL, 110, 232, 140, 93, g, '0 0 120 80'); enter(fl, W(k, 6).s - 0.1, { scale: 0.3, opacity: 0, rotation: -12 }, 0.55, 'back.out(1.6)'); cue(W(k, 7).s, 'impact', 0.45);
+  const k = 2; tg(k); const f = shot('prague', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.55 }, { x: 0.6, z: 1.25 }); const g = GT(k), fl = svgBox(FL, 110, 232, 140, 93, g, '0 0 120 80'); enter(fl, W(k, 6).s - 0.1, { scale: 0.3, opacity: 0, rotation: -12 }, 0.55, 'back.out(1.6)'); cue(W(k, 7).s, 'impact', 0.45);
   plate(k, 0, 5, { y: 124, size: 26, hero: { 5: 33 } }, [2]); plate(k, 6, 8, { y: 432, size: 28, hero: { 8: 38 } }, []); cut(f, T1(k) - 0.1);
 }
 // ===== 3 · 1961: MGM hires Gene Deitch =====
@@ -51,8 +51,8 @@ const FL = '<rect width="120" height="80" fill="#fff"/><rect y="40" width="120" 
 }
 // ===== 4 · Behind the Iron Curtain =====
 {
-  const k = 4; tg(k); const f = shot('scare', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.65 }, { z: 1.2 }, { how: 'fade' }); const g = GT(k); for (let i = 0; i < 9; i++) { const b = div('left:' + (i * 41 - 2) + 'px;top:0;width:39px;height:640px;background:linear-gradient(90deg,#1A1F22,#3A4449 45%,#14181A);opacity:0.9', g); tl.fromTo(b, { y: -660 }, { y: -430, duration: 0.6, ease: 'bounce.out', immediateRender: true }, W(k, 3).s - 0.1 + Math.abs(i - 4) * 0.04); } cue(W(k, 3).s + 0.2, 'impact', 0.5);
-  plate(k, 0, 3, { y: 250, size: 27, hero: { 2: 32, 3: 34 } }, [1]); plate(k, 4, 6, { y: 432, size: 29, hero: { 5: 36, 6: 36 } }); cut(f, T1(k) - 0.1);
+  const k = 4; tg(k); const f = shot('spring', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.65 }, { z: 1.2 }, { how: 'fade' }); const g = GT(k); for (let i = 0; i < 9; i++) { const b = div('left:' + (i * 41 - 2) + 'px;top:0;width:39px;height:640px;background:linear-gradient(90deg,#1A1F22,#3A4449 45%,#14181A);opacity:0.9', g); tl.fromTo(b, { y: -660 }, { y: -430, duration: 0.6, ease: 'bounce.out', immediateRender: true }, W(k, 3).s - 0.1 + Math.abs(i - 4) * 0.04); } cue(W(k, 3).s + 0.2, 'impact', 0.5);
+  plate(k, 0, 3, { y: 250, size: 26, hero: { 2: 30, 3: 32 } }, [1, 2]); plate(k, 4, 6, { y: 432, size: 26, hero: { 5: 32, 6: 32 } }); cut(f, T1(k) - 0.1);
 }
 // ===== 5 · The animators had never seen the cartoon =====
 {
@@ -62,8 +62,8 @@ const FL = '<rect width="120" height="80" fill="#fff"/><rect y="40" width="120" 
 }
 // ===== 6 · Four prints to learn from =====
 {
-  const k = 6, g = G(k); tg(k); ['classic', 'cl2', 'cl3', 'cl5'].forEach((n, i) => { const x = i % 2 ? 24 : 190, y = 206 + Math.floor(i / 2) * 104, p = pic(n, x, y, 146, g, { h: 94 }), t = W(k, 1).s - 0.1 + i * 0.22; enter(p, t, { scale: 1.6, opacity: 0, rotation: i % 2 ? -8 : 8 }, 0.4); cue(t + 0.1, 'camera', 0.35); });
-  say(k, 0, 3, { y: 122, size: 28, hero: { 1: 36 } }); say(k, 4, 6, { y: 430, size: 28, hero: { 5: 36 } }); end(k, g, 'flash');
+  const k = 6, g = G(k); tg(k); ['classic', 'cl2', 'cl3', 'cl5'].forEach((n, i) => { const x = i % 2 ? 24 : 190, y = 222 + Math.floor(i / 2) * 100, p = pic(n, x, y, 146, g, { h: 94 }), t = W(k, 1).s - 0.1 + i * 0.22; enter(p, t, { scale: 1.6, opacity: 0, rotation: i % 2 ? -8 : 8 }, 0.4); cue(t + 0.1, 'camera', 0.35); });
+  say(k, 0, 3, { y: 122, size: 25, hero: { 1: 31 } }); say(k, 4, 6, { y: 430, size: 28, hero: { 5: 36 } }); end(k, g, 'flash');
 }
 // ===== 7 · Budget: $10,000 against $40,000+ =====
 {
@@ -77,11 +77,11 @@ const FL = '<rect width="120" height="80" fill="#fff"/><rect y="40" width="120" 
 }
 // ===== 9-10 · Names changed in the credits =====
 {
-  const g = group(T0(9) - 0.1, T1(10) + 0.1); const card = div('left:28px;top:206px;width:304px;height:206px;border-radius:14px;background:linear-gradient(160deg,#1C3F7A,#0E2247);box-shadow:0 24px 50px rgba(0,0,0,0.6);border:6px solid #E9D9A8;box-sizing:border-box;overflow:hidden', g); enter(card, T0(9) + 0.05, { y: 50, opacity: 0, scale: 0.92 }, 0.55);
+  const g = group(T0(9) - 0.1, T1(10) + 0.1); const card = div('left:28px;top:224px;width:304px;height:190px;border-radius:14px;background:linear-gradient(160deg,#1C3F7A,#0E2247);box-shadow:0 24px 50px rgba(0,0,0,0.6);border:6px solid #E9D9A8;box-sizing:border-box;overflow:hidden', g); enter(card, T0(9) + 0.05, { y: 50, opacity: 0, scale: 0.92 }, 0.55);
   div('left:0;right:0;top:14px;text-align:center;direction:ltr;font-weight:700;font-size:13px;letter-spacing:0.12em;color:#E9D9A8', card, 'ANIMATION');
   const row = (y, a, b, t) => { const A = div('left:0;right:0;top:' + y + 'px;text-align:center;direction:ltr;font-weight:800;font-size:25px;color:#fff', card, a), B = div('left:0;right:0;top:' + y + 'px;text-align:center;direction:ltr;font-weight:800;font-size:25px;color:#FFD84A', card, b), l = div('left:42px;width:208px;top:' + (y + 14) + 'px;height:4px;border-radius:2px;background:' + RED + ';transform-origin:0 50%', card); fade(A, T0(9) + 0.4, 0.3); tl.fromTo(l, { scaleX: 0 }, { scaleX: 1, duration: 0.3, immediateRender: true }, t); fadeOut(A, t + 0.35, 0.2); fadeOut(l, t + 0.35, 0.2); tl.fromTo(B, { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'back.out(1.6)', immediateRender: true }, t + 0.45); cue(t, 'tick', 0.4); cue(t + 0.5, 'pop', 0.4); };
-  row(60, 'Štěpán Koníček', 'Steven Konichek', W(10, 2).s - 0.35); row(122, 'Václav Lídl', 'Victor Little', W(10, 5).s - 0.35);
-  tg(9); say(9, 0, 3, { y: 124, size: 27, hero: { 3: 34 } }); say(9, 4, 7, { y: 432, size: 27, hero: { 5: 33 } }); tg(10); say(10, 0, 3, { y: 124, size: 28, hero: { 3: 38 } }); say(10, 4, 6, { y: 432, size: 28, hero: { 6: 38 } }); end(10, g, 'flash');
+  row(52, 'Štěpán Koníček', 'Steven Konichek', W(10, 2).s - 0.35); row(112, 'Václav Lídl', 'Victor Little', W(10, 5).s - 0.35);
+  tg(9); say(9, 0, 3, { y: 118, size: 26, hero: { 3: 32 } }); say(9, 4, 7, { y: 432, size: 27, hero: { 5: 33 } }); tg(10); say(10, 0, 3, { y: 118, size: 26, hero: { 3: 33 } }); say(10, 4, 6, { y: 432, size: 28, hero: { 6: 38 } }); end(10, g, 'flash');
 }
 // ===== 11 · 13 episodes, and a death threat =====
 {

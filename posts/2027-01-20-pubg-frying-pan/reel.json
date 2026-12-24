@@ -17,7 +17,12 @@
   "https://attackofthefanboy.com/news/pubg-creator-explains-the-origin-of-the-games-most-notorious-item-the-pan/",
   "https://www.middleeasteye.net/news/last-gamer-standing-iraqi-youth-vow-keep-playing-popular-pubg-game"
  ],
- "images": {},
+ "images": {
+  "map": "posts/2027-01-20-pubg-frying-pan/img/x_map.jpg",
+  "greene": "posts/2027-01-20-pubg-frying-pan/img/x_greene.jpg",
+  "lid": "posts/2027-01-20-pubg-frying-pan/img/x_lid.jpg",
+  "helmet": "posts/2027-01-20-pubg-frying-pan/img/x_helmet.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

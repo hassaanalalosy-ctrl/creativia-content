@@ -33,7 +33,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Arabic system fonts fallback
-        run: timeout 90 sudo apt-get install -y -qq fonts-noto-core >/dev/null || true
+        run: sudo timeout 90 apt-get install -y -qq fonts-noto-core >/dev/null || true
       - name: Install ffmpeg
         run: (command -v ffmpeg && command -v jq) || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null)
       - name: Render slides

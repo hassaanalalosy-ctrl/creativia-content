@@ -16,7 +16,16 @@
   "https://www.football-espana.net/2021/03/29/ronaldo-apologises-for-horrible-2002-world-cup-haircut-i-apologise-to-all-mothers",
   "https://sportbible.com/football/ronaldo-brazil-haircut-world-cup-2002-20221014"
  ],
- "images": {},
+ "images": {
+  "ball": "posts/2027-01-09-ronaldo-haircut/img/x_ball.jpg",
+  "cr": "posts/2027-01-09-ronaldo-haircut/img/x_cr.jpg",
+  "crowd": "posts/2027-01-09-ronaldo-haircut/img/x_crowd.jpg",
+  "cup": "posts/2027-01-09-ronaldo-haircut/img/x_cup.jpg",
+  "flagbr": "posts/2027-01-09-ronaldo-haircut/img/x_flagbr.png",
+  "now": "posts/2027-01-09-ronaldo-haircut/img/x_now.jpg",
+  "stadium": "posts/2027-01-09-ronaldo-haircut/img/x_stadium.jpg",
+  "young": "posts/2027-01-09-ronaldo-haircut/img/x_young.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

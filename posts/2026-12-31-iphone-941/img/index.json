@@ -1,218 +1,183 @@
 [
   {
-    "name": "jobsw",
-    "file": "jobsw.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Steve_Jobs_Headshot_2010_%28cropped_6%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/Steve_Jobs",
-    "bytes": 656440
-  },
-  {
-    "name": "iphone1",
-    "file": "iphone1.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IPhone_1st_Gen.svg/3840px-IPhone_1st_Gen.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
-    "bytes": 670956
-  },
-  {
-    "name": "iph1-1",
-    "file": "iph1-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Apple_Newton_and_iPhone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Apple Newton and iPhone.jpg",
-    "bytes": 1885220,
+    "name": "jobsk",
+    "file": "jobsk.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Steve_Jobs_presents_iPhone_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve Jobs presents iPhone (cropped).jpg",
+    "bytes": 488686,
     "meta": {
-      "Artist": "Blake Patterson from Alexandria, VA, USA",
+      "Artist": "Blake Patterson",
       "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2007-07-07 13:12",
-      "ImageDescription": "Two Apple mobile devices based on ARM processors.  162MHz on the Newton, 412MHz on the iPhone."
+      "DateTimeOriginal": "2007-01-09 12:44:15",
+      "ImageDescription": "MacWorld Conference &amp; Expo 2007 - San Francisco \n\nSteven P. Jobs present Apple's phone : the iPhone"
     }
   },
   {
-    "name": "iph1-2",
-    "file": "iph1-2.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IPhone_1st_Gen.svg/3840px-IPhone_1st_Gen.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:IPhone 1st Gen.svg",
-    "bytes": 670956,
+    "name": "jobp-1",
+    "file": "jobp-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Steve_Jobs_with_the_Apple_iPad_no_logo_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve Jobs with the Apple iPad no logo (cropped).jpg",
+    "bytes": 60469,
     "meta": {
-      "Artist": "Rafael Fernandez",
+      "Artist": "matt buchanan",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2010-01-27",
+      "ImageDescription": "Apple iPad Event"
+    }
+  },
+  {
+    "name": "jobp-2",
+    "file": "jobp-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Steve_Jobs_with_the_Apple_iPad_no_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve Jobs with the Apple iPad no logo.jpg",
+    "bytes": 374757,
+    "meta": {
+      "Artist": "matt buchanan",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2010-01-27 21:41:05",
+      "ImageDescription": "Steve Jobs while introducing the iPad in San Francisco on 27th January 2010. Version without watermark and with reduced noise in the background."
+    }
+  },
+  {
+    "name": "jobp-3",
+    "file": "jobp-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Steve_Jobs_at_Apple_iPad_Event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve Jobs at Apple iPad Event.jpg",
+    "bytes": 1005191,
+    "meta": {
+      "Artist": "matt buchanan",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2010-01-27 21:41:08",
+      "ImageDescription": "Steve Jobs while presenting the iPad in San Francisco on 27th January 2010"
+    }
+  },
+  {
+    "name": "jobp-4",
+    "file": "jobp-4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mitt_Romney-_iPad%2C_iPod_remind_me_of_Star_Trek_and_The_Jetsons.webm/1280px-Mitt_Romney-_iPad%2C_iPod_remind_me_of_Star_Trek_and_The_Jetsons.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitt Romney- iPad, iPod remind me of Star Trek and The Jetsons.webm",
+    "bytes": 54966,
+    "meta": {
+      "Artist": "nhprimary2012",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2011-12-12",
+      "ImageDescription": "Republican Presidential candidate Mitt Romney shows off his knowledge of pop culture at a December 11, 2011 campaign event in Hudson, NH. Talking about Steve Jobs, Romney said the iPod and iPad remind him of Star Trek and The Jetsons."
+    }
+  },
+  {
+    "name": "jobp-5",
+    "file": "jobp-5.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Steve_Brown%27s_bunyip%2C_and_other_stories_%28IA_stevebrownsbunyi00barr%29.pdf/page1-500px-Steve_Brown%27s_bunyip%2C_and_other_stories_%28IA_stevebrownsbunyi00barr%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve Brown's bunyip, and other stories (IA stevebrownsbunyi00barr).pdf",
+    "bytes": 178323,
+    "meta": {
+      "Artist": "Barry, John Arthur, 1850-1911",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Subjects:"
+    }
+  },
+  {
+    "name": "mosc-1",
+    "file": "mosc-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/WWDC_2011_-_Moscone_West_Exterior.jpg/3840px-WWDC_2011_-_Moscone_West_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:WWDC 2011 - Moscone West Exterior.jpg",
+    "bytes": 2040889,
+    "meta": {
+      "Artist": "This photo was taken by Anton Zelenov.\nPlease credit this with : Photo : Anton Zelenov in the immediate vicinity of the image.\nIf you use one of my photos, please email me (account needed) or leave me a short message on my discussion page.\nIt would be greatly appreciated.\nDo not copy this image ille",
       "LicenseShortName": "CC BY-SA 4.0",
-      "DateTimeOriginal": "2017-10-15",
-      "ImageDescription": "A vector render of the 1st generation iPhone."
+      "DateTimeOriginal": "2011-06-05 03:59:59",
+      "ImageDescription": "Moscone Center with Apple logo on it. WWDC 2011"
     }
   },
   {
-    "name": "iph1-3",
-    "file": "iph1-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sony_Rolly%2C_iPhones_and_%2C%2C%2C_cusumized_iPhone%3F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Sony Rolly, iPhones and ,,, cusumized iPhone?.jpg",
-    "bytes": 4092675,
+    "name": "mosc-2",
+    "file": "mosc-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moscone_Center.jpg/3840px-Moscone_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscone Center.jpg",
+    "bytes": 1219411,
     "meta": {
-      "Artist": "Yukiko Yamamoto from Meguro, Japan",
+      "Artist": "Guilhem Vellut",
       "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2007-10-05 20:10",
-      "ImageDescription": "Exif_JPEG_PICTURE"
+      "DateTimeOriginal": "2015-03-23 22:04:55",
+      "ImageDescription": "Moscone Center in San Francisco"
     }
   },
   {
-    "name": "iph1-4",
-    "file": "iph1-4.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Original_iPhone_docked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Original iPhone docked.jpg",
-    "bytes": 615394,
+    "name": "mosc-3",
+    "file": "mosc-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Moscone_Center_footbridge_over_Howard_Street.jpg/3840px-Moscone_Center_footbridge_over_Howard_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscone Center footbridge over Howard Street.jpg",
+    "bytes": 2013285,
     "meta": {
-      "Artist": "Andrew from London, UK",
-      "LicenseShortName": "CC BY-SA 2.0",
-      "DateTimeOriginal": "2008-03-03 15:27",
-      "ImageDescription": "Original iPhone in dock, restarting."
+      "Artist": "Lovelano",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "2021-11-09 10:02:33",
+      "ImageDescription": "This footbridge connects Moscone North (left) and Moscone South (right), two parts of Moscone Convention Center in downtown San Francisco.\nThe footbridge crosses Howard Street. This picture looks northeast down Howard Street."
     }
   },
   {
-    "name": "iphones-1",
-    "file": "iphones-1.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/The_Indian_Listener_Vol._I_No._9.pdf/page1-1280px-The_Indian_Listener_Vol._I_No._9.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/File:The Indian Listener Vol. I No. 9.pdf",
-    "bytes": 602174,
+    "name": "aw-1",
+    "file": "aw-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Apple_Watch_Sport.jpg/1920px-Apple_Watch_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple Watch Sport.jpg",
+    "bytes": 338636,
     "meta": {
-      "Artist": "The Indian Listener: The Indian State Broadcasting Service",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1936-04-22",
-      "ImageDescription": "The Indian Listener Vol. I No. 9"
+      "Artist": "thomersch",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "10 April 2015 (according to Exif data)",
+      "ImageDescription": "The 2015 introductional model of the Apple Watch Sport on display in the Apple Store in Dresden, Germany"
     }
   },
   {
-    "name": "iphones-2",
-    "file": "iphones-2.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/The_9-11_Commission_Report_%28Official_Government_Edition%29.djvu/page1-1280px-The_9-11_Commission_Report_%28Official_Government_Edition%29.djvu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/File:The 9-11 Commission Report (Official Government Edition).djvu",
-    "bytes": 29113,
+    "name": "aw-2",
+    "file": "aw-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Apple_Watch_Series_7%3B_January_2022_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple Watch Series 7; January 2022 (01).jpg",
+    "bytes": 12196088,
     "meta": {
-      "Artist": "National Commission on Terrorist Attacks Upon the United States",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "2004",
-      "ImageDescription": "Official Government Edition of the The 9/11 Commission Report"
+      "Artist": "MIKI Yoshihito",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2022-01-30 14:51:32",
+      "ImageDescription": "Apple Watch Series 7, made by Apple."
     }
   },
   {
-    "name": "iphones-3",
-    "file": "iphones-3.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Home_Movies_%28IA_homemovies08unse%29.pdf/page1-1280px-Home_Movies_%28IA_homemovies08unse%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/File:Home Movies (IA homemovies08unse).pdf",
-    "bytes": 239469,
+    "name": "aw-3",
+    "file": "aw-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Apple_Watch_back_sensors.jpg/3840px-Apple_Watch_back_sensors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple Watch back sensors.jpg",
+    "bytes": 859576,
     "meta": {
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "PREMARC/SERLOC merged record\n\nSubjects: motion pictures"
-    }
-  },
-  {
-    "name": "iphones-4",
-    "file": "iphones-4.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Immigration_-_DPLA_-_8357d490f85dd4b8e9897686969c964e.pdf/page1-960px-Immigration_-_DPLA_-_8357d490f85dd4b8e9897686969c964e.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/File:Immigration - DPLA - 8357d490f85dd4b8e9897686969c964e.pdf",
-    "bytes": 272454,
-    "meta": {
-      "Artist": "President (1981-1989 : Reagan). Office of the Chief of Staff. 1/20/1981-1/20/1989",
-      "LicenseShortName": "Public domain"
-    }
-  },
-  {
-    "name": "iphones-5",
-    "file": "iphones-5.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Job-110359_Report_Wikipedia_English_V2.pdf/page1-1280px-Job-110359_Report_Wikipedia_English_V2.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/File:Job-110359 Report Wikipedia English V2.pdf",
-    "bytes": 249820,
-    "meta": {
-      "Artist": "Manipande",
+      "Artist": "Mliu92",
       "LicenseShortName": "CC BY-SA 3.0",
-      "DateTimeOriginal": "2011-11-10",
-      "ImageDescription": "Report in English"
+      "DateTimeOriginal": "15 February 2022 (according to Exif data)",
+      "ImageDescription": "View of three different Apple Watches, showing the changes in rear/back sensors. L--R: Series 3, Series 5, Series 6"
     }
   },
   {
-    "name": "iphones-6",
-    "file": "iphones-6.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cross-platform_development_techniques_for_mobile_devices_%28IA_crossplatformdev1094537666%29.pdf/page1-960px-Cross-platform_development_techniques_for_mobile_devices_%28IA_crossplatformdev1094537666%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/File:Cross-platform development techniques for mobile devices (IA crossplatformdev1094537666).pdf",
-    "bytes": 131599,
+    "name": "aw-4",
+    "file": "aw-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Apple_Watch-yellow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple Watch-yellow.jpg",
+    "bytes": 62350,
     "meta": {
-      "Artist": "Mangosing, Arthiemarr M.",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Business and the military have become increasingly dependent on mobile technology in the last decade. The proliferation of mobile devices provides application developers a new and growing market for providing solutions. Mobile devices run on diverse platforms requiring differing constraints that the"
+      "Artist": "Wiyre Media",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "May 16, 2016",
+      "ImageDescription": "Apple watch with band"
     }
   },
   {
-    "name": "iphone17",
-    "file": "iphone17.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/IPhone_17_Vector.svg/3840px-IPhone_17_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/IPhone_17",
-    "bytes": 497407
-  },
-  {
-    "name": "iphone16",
-    "file": "iphone16.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/IPhone_16_Vector.svg/3840px-IPhone_16_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/IPhone_16",
-    "bytes": 415151
-  },
-  {
-    "name": "iphone15",
-    "file": "iphone15.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/3840px-IPhone_15_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/IPhone_15",
-    "bytes": 417145
-  },
-  {
-    "name": "iphone14",
-    "file": "iphone14.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/IPhone_14_vector.svg/3840px-IPhone_14_vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/IPhone_14",
-    "bytes": 438296
-  },
-  {
-    "name": "iphone12",
-    "file": "iphone12.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/IPhone_12_Blue.svg/3840px-IPhone_12_Blue.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/IPhone_12",
-    "bytes": 401401
-  },
-  {
-    "name": "iphone6",
-    "file": "iphone6.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/IPhone_6_Space_Gray.svg/3840px-IPhone_6_Space_Gray.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/IPhone_6",
-    "bytes": 370443
-  },
-  {
-    "name": "iphone4",
-    "file": "iphone4.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/IPhone_4_Mock_No_Shadow_PSD.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/IPhone_4",
-    "bytes": 658668
-  },
-  {
-    "name": "ipad1",
-    "file": "ipad1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/IPad-WiFi-1stGen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/IPad_(1st_generation)",
-    "bytes": 2376399
-  },
-  {
-    "name": "forstall",
-    "file": "forstall.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Scott_Forstall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/Scott_Forstall",
-    "bytes": 934386
-  },
-  {
-    "name": "watch",
-    "file": "watch.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Apple_Watch_Series_10.jpg/1920px-Apple_Watch_Series_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/Apple_Watch",
-    "bytes": 1054562
-  },
-  {
-    "name": "galaxy",
-    "file": "galaxy.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24",
-    "bytes": 4688277
+    "name": "aw-5",
+    "file": "aw-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/AppleWatch_Series_4_Nike_40mm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:AppleWatch Series 4 Nike 40mm.jpg",
+    "bytes": 1146575,
+    "meta": {
+      "Artist": "Dnkography",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2020-06-19 11:15:59",
+      "ImageDescription": "Nike Edition of Apple Watch Series 4"
+    }
   }
 ]

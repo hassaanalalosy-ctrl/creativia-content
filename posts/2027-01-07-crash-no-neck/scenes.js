@@ -38,7 +38,7 @@ const TV = (x, y, w, g) => { const h = w * 0.76, b = div('left:' + x + 'px;top:'
 // ===== 0 · HOOK =====
 {
   const k = 0, g = G(k); tg(k, 0.0); glow(g, 'rgba(255,122,26,0.4)'); const c = im('crash', 92, 200, 176, g); tl.fromTo(c, { scale: 0.75, y: 60 }, { scale: 1, y: 0, duration: 0.5, ease: 'back.out(1.6)', immediateRender: true }, 0); cue(0.1, 'whoosh', 0.4); tl.to(c, { rotation: 3, duration: 0.5, yoyo: true, repeat: 7, ease: 'sine.inOut' }, 0.6);
-  const sv = marks(g), t = W(k, 5).s; path(sv, 'M20 328H100', t - 0.1, 0.3, { color: YEL, width: 6 }); path(sv, 'M84 314L102 328L84 342', t + 0.1, 0.2, { color: YEL, width: 6 }); const q = div('left:22px;top:262px;width:56px;text-align:center;font-weight:800;font-size:54px;line-height:56px;color:' + YEL, g, '؟'); enter(q, t, { scale: 0, opacity: 0 }, 0.4, 'back.out(2)'); cue(t, 'impact', 0.5);
+  const sv = marks(g), t = W(k, 5).s; path(sv, 'M20 304H100', t - 0.1, 0.3, { color: YEL, width: 6 }); path(sv, 'M84 290L102 304L84 318', t + 0.1, 0.2, { color: YEL, width: 6 }); const q = div('left:22px;top:234px;width:56px;text-align:center;font-weight:800;font-size:54px;line-height:56px;color:' + YEL, g, '؟'); enter(q, t, { scale: 0, opacity: 0 }, 0.4, 'back.out(2)'); cue(t, 'impact', 0.5);
   say(k, 0, 5, { y: 116, size: 27, hero: { 2: 34, 5: 34 } }); say(k, 6, 8, { y: 512, size: 29, hero: { 7: 36 } }); end(k, g, 'whip');
 }
 // ===== 1 · The orange is a trick too =====
@@ -48,15 +48,15 @@ const TV = (x, y, w, g) => { const h = w * 0.76, b = div('left:' + x + 'px;top:'
 }
 // ===== 2 · 1994: a small studio vs Mario and Sonic =====
 {
-  const k = 2, g = G(k); tg(k); const a = pic('gavin', 186, 204, 142, g, { h: 178, pos: '50% 20%' }), b = pic('rubin', 32, 204, 142, g, { h: 178, pos: '50% 20%' }); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, T0(k) + 0.2, { x: -80, opacity: 0 }, 0.5); [[a, 'Andy Gavin'], [b, 'Jason Rubin']].forEach(([p, s]) => div('left:8px;bottom:8px;padding:2px 9px;border-radius:99px;background:rgba(3,10,7,0.85);font-size:12px;font-weight:700;direction:ltr', p, s));
-  const t = W(k, 7).s - 0.15; tl.to(a, { x: 40, opacity: 0, duration: 0.3 }, t); tl.to(b, { x: -40, opacity: 0, duration: 0.3 }, t); const m = white(pic('mario', 196, 204, 134, g)), s = pic('sonic', 30, 204, 134, g, { h: 178 }); enter(m, W(k, 8).s - 0.12, { y: 60, opacity: 0, rotation: 8 }, 0.45, 'back.out(1.6)'); enter(s, W(k, 9).s - 0.12, { y: 60, opacity: 0, rotation: -8 }, 0.45, 'back.out(1.6)'); cue(W(k, 8).s, 'pop', 0.45); cue(W(k, 9).s, 'pop', 0.45);
-  say(k, 0, 4, { y: 116, size: 26, hero: { 1: 31, 2: 31 } }); say(k, 5, 9, { y: 430, size: 27, hero: { 6: 33, 8: 35, 9: 35 } }); end(k, g, 'whip');
+  const k = 2, g = G(k); tg(k); const a = pic('gavin', 186, 222, 142, g, { h: 178, pos: '50% 20%' }), b = pic('rubin', 32, 222, 142, g, { h: 178, pos: '50% 20%' }); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, T0(k) + 0.2, { x: -80, opacity: 0 }, 0.5); [[a, 'Andy Gavin'], [b, 'Jason Rubin']].forEach(([p, s]) => div('left:8px;bottom:8px;padding:2px 9px;border-radius:99px;background:rgba(3,10,7,0.85);font-size:12px;font-weight:700;direction:ltr', p, s));
+  const t = W(k, 7).s - 0.15; tl.to(a, { x: 40, opacity: 0, duration: 0.3 }, t); tl.to(b, { x: -40, opacity: 0, duration: 0.3 }, t); const m = white(pic('mario', 196, 222, 134, g)), s = pic('sonic', 30, 222, 134, g, { h: 178 }); enter(m, W(k, 8).s - 0.12, { y: 60, opacity: 0, rotation: 8 }, 0.45, 'back.out(1.6)'); enter(s, W(k, 9).s - 0.12, { y: 60, opacity: 0, rotation: -8 }, 0.45, 'back.out(1.6)'); cue(W(k, 8).s, 'pop', 0.45); cue(W(k, 9).s, 'pop', 0.45);
+  say(k, 0, 4, { y: 112, size: 25, hero: { 1: 29, 2: 29 } }); say(k, 5, 9, { y: 440, size: 27, hero: { 6: 33, 8: 35, 9: 35 } }); end(k, g, 'whip');
 }
 // ===== 3 · Willie the Wombat =====
 {
-  const k = 3, g = G(k); tg(k); const w = pic('wombat', 60, 206, 240, g, { h: 190 }); enter(w, T0(k) + 0.05, { scale: 0.7, opacity: 0 }, 0.5, 'back.out(1.4)'); const t = W(k, 4).s - 0.1; tl.to(w, { scale: 0.4, x: 100, y: 60, opacity: 0, duration: 0.4 }, t);
-  ['w2', 'w3', 'w1'].forEach((n, i) => { const p = pic(n, i === 1 ? 96 : 48, 206, i === 1 ? 168 : 264, g, i === 1 ? {} : { h: 200 }); enter(p, t + 0.05 + i * 0.42, { x: i % 2 ? -260 : 260, rotation: 12, opacity: 0 }, 0.45); if (i < 2) fadeOut(p, t + 0.05 + (i + 1) * 0.42 + 0.2, 0.2); cue(t + 0.1 + i * 0.42, 'pop', 0.35); });
-  say(k, 0, 3, { y: 116, size: 27, hero: { 2: 33, 3: 33 } }); say(k, 4, 6, { y: 434, size: 30, hero: { 5: 38, 6: 38 } }); end(k, g, 'flash');
+  const k = 3, g = G(k); tg(k); const w = pic('wombat', 60, 218, 240, g, { h: 190 }); enter(w, T0(k) + 0.05, { scale: 0.7, opacity: 0 }, 0.5, 'back.out(1.4)'); const t = W(k, 4).s - 0.1; tl.to(w, { scale: 0.4, x: 100, y: 60, opacity: 0, duration: 0.4 }, t);
+  ['w2', 'w3', 'w1'].forEach((n, i) => { const p = pic(n, i === 1 ? 96 : 48, 218, i === 1 ? 168 : 264, g, i === 1 ? {} : { h: 200 }); enter(p, t + 0.05 + i * 0.42, { x: i % 2 ? -260 : 260, rotation: 12, opacity: 0 }, 0.45); if (i < 2) fadeOut(p, t + 0.05 + (i + 1) * 0.42 + 0.2, 0.2); cue(t + 0.1 + i * 0.42, 'pop', 0.35); });
+  say(k, 0, 3, { y: 114, size: 26, hero: { 2: 31, 3: 31 } }); say(k, 4, 6, { y: 446, size: 30, hero: { 5: 38, 6: 38 } }); end(k, g, 'flash');
 }
 // ===== 4 · The screen: only 240 lines =====
 {
@@ -67,18 +67,18 @@ const TV = (x, y, w, g) => { const h = w * 0.76, b = div('left:' + x + 'px;top:'
 // ===== 5 · Crash himself: ~50 pixels tall =====
 {
   const k = 5, g = G(k); tg(k); const a = im('crash', 110, 200, 128, g), b = im('pix', 110, 200, 128, g, PX); b.querySelector('img').style.cssText += PX; enter(a, T0(k) + 0.02, { scale: 0.7, opacity: 0 }, 0.45); const t = W(k, 3).s; tl.to(a, { opacity: 0, duration: 0.15 }, t); tl.fromTo(b, { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: true }, t); cue(t, 'click', 0.5);
-  const sv = marks(g); path(sv, 'M272 204V414M260 204H284M260 414H284', W(k, 3).s, 0.45, { color: YEL, width: 4 }); const n = div('left:286px;width:62px;top:288px;text-align:center;direction:ltr;font-weight:800;font-size:38px;line-height:42px;color:' + YEL, g, '~50'); enter(n, W(k, 5).s - 0.05, { scale: 1.8, opacity: 0 }, 0.4, 'back.out(1.6)'); cue(W(k, 5).s, 'impact', 0.5);
+  const sv = marks(g); path(sv, 'M272 204V414M260 204H284M260 414H284', W(k, 3).s, 0.45, { color: YEL, width: 4 }); const n = div('left:280px;width:66px;top:288px;text-align:center;direction:ltr;font-weight:800;font-size:29px;line-height:42px;color:' + YEL, g, '~50'); enter(n, W(k, 5).s - 0.05, { scale: 1.8, opacity: 0 }, 0.4, 'back.out(1.6)'); cue(W(k, 5).s, 'impact', 0.5);
   say(k, 0, 2, { y: 118, size: 29, hero: { 1: 37 } }); say(k, 3, 6, { y: 438, size: 28, hero: { 5: 35, 6: 35 } }); end(k, g, 'flash');
 }
 // ===== 6 · Bigger head, no neck =====
 {
-  const k = 6, g = G(k); tg(k); const bx = (x, n, w) => { const c = div('left:' + x + 'px;top:210px;width:146px;height:176px;border-radius:18px;background:rgba(255,255,255,0.07);border:1.5px solid rgba(155,255,194,0.28);box-sizing:border-box', g), i = im(n, (146 - w) / 2, 88 - w * IMG[n].h / IMG[n].w / 2, w, c); i.querySelector('img').style.cssText += PX; return c; }, a = bx(188, 'f1', 78), b = bx(26, 'f2', 132);
-  enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.45); enter(b, W(k, 0).s, { scale: 0.4, opacity: 0 }, 0.55, 'back.out(1.8)'); cue(W(k, 1).s, 'pop', 0.45); const sv = marks(g); path(sv, 'M204 226L318 370M318 226L204 370', W(k, 4).s - 0.1, 0.35, { color: RED, width: 7 }); cue(W(k, 4).s, 'impact', 0.45); tl.to(b, { scale: 1.06, borderColor: '#2EE86B', duration: 0.3 }, W(k, 5).s);
+  const k = 6, g = G(k); tg(k); const bx = (x, n, w) => { const c = div('left:' + x + 'px;top:224px;width:146px;height:176px;border-radius:18px;background:rgba(255,255,255,0.07);border:1.5px solid rgba(155,255,194,0.28);box-sizing:border-box', g), i = im(n, (146 - w) / 2, 88 - w * IMG[n].h / IMG[n].w / 2, w, c); i.querySelector('img').style.cssText += PX; return c; }, a = bx(188, 'f1', 78), b = bx(26, 'f2', 132);
+  enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.45); enter(b, W(k, 0).s, { scale: 0.4, opacity: 0 }, 0.55, 'back.out(1.8)'); cue(W(k, 1).s, 'pop', 0.45); const sv = marks(g); path(sv, 'M204 240L318 384M318 240L204 384', W(k, 4).s - 0.1, 0.35, { color: RED, width: 7 }); cue(W(k, 4).s, 'impact', 0.45); tl.to(b, { scale: 1.06, borderColor: '#2EE86B', duration: 0.3 }, W(k, 5).s);
   say(k, 0, 3, { y: 116, size: 28, hero: { 1: 35, 3: 35 } }); say(k, 4, 7, { y: 434, size: 28, hero: { 6: 34, 7: 34 } }); end(k, g, 'whip');
 }
 // ===== 7 · Red bleeds on old TVs =====
 {
-  const k = 7, g = G(k); tg(k); const tv = TV(46, 206, 268, g); enter(tv, T0(k) + 0.02, { y: 50, opacity: 0 }, 0.45); tv.sc.style.background = 'linear-gradient(180deg,#24506B,#1B3A2C)'; const r = im('red', 48, 6, 118, tv.sc), c = im('crash', 72, 6, 88, tv.sc); fade(r, T0(k) + 0.1); tl.to(r, { x: 5, duration: 0.06, yoyo: true, repeat: 9 }, W(k, 2).s); cue(W(k, 2).s, 'whoosh-soft', 0.4);
+  const k = 7, g = G(k); tg(k); const tv = TV(52, 220, 256, g); enter(tv, T0(k) + 0.02, { y: 50, opacity: 0 }, 0.45); tv.sc.style.background = 'linear-gradient(180deg,#24506B,#1B3A2C)'; const r = im('red', 44, 5, 114, tv.sc), c = im('crash', 68, 5, 85, tv.sc); fade(r, T0(k) + 0.1); tl.to(r, { x: 5, duration: 0.06, yoyo: true, repeat: 9 }, W(k, 2).s); cue(W(k, 2).s, 'whoosh-soft', 0.4);
   div('inset:0;background:repeating-linear-gradient(180deg,rgba(0,0,0,0.3) 0 1.4px,rgba(0,0,0,0) 1.4px 4px)', tv.sc); const t = W(k, 5).s; fadeOut(r, t, 0.2); tl.fromTo(c, { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(1.6)', immediateRender: true }, t + 0.05); cue(t + 0.1, 'pop', 0.5);
   say(k, 0, 4, { y: 116, size: 26, hero: { 1: 33, 2: 33 } }); const s = say(k, 5, 6, { y: 440, size: 30, hero: { 6: 40 } }); end(k, g, 'flash', ORG);
 }
@@ -101,7 +101,7 @@ const TV = (x, y, w, g) => { const h = w * 0.76, b = div('left:' + x + 'px;top:'
 }
 // ===== 11 · PAYOFF =====
 {
-  const k = 11, g = G(k); tg(k); cue(T0(k), 'riser', 0.3); const tv = TV(56, 206, 248, g); enter(tv, T0(k) + 0.02, { scale: 0.8, opacity: 0 }, 0.5); div('inset:0', tv.sc, '<img src="' + IMG.screen.src + '" style="width:100%;height:100%;' + PX + '">'); const t = W(k, 5).s, c = im('crash', 116, 198, 134, g); tl.fromTo(c, { scale: 0.22, y: 40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.6, ease: 'back.out(1.7)', immediateRender: true }, t - 0.1); tl.to(tv, { opacity: 0.45, duration: 0.4 }, t); cue(t + 0.1, 'impact', 0.55);
+  const k = 11, g = G(k); tg(k); cue(T0(k), 'riser', 0.3); const tv = TV(60, 222, 240, g); enter(tv, T0(k) + 0.02, { scale: 0.8, opacity: 0 }, 0.5); div('inset:0', tv.sc, '<img src="' + IMG.screen.src + '" style="width:100%;height:100%;' + PX + '">'); const t = W(k, 5).s, c = im('crash', 118, 214, 126, g); tl.fromTo(c, { scale: 0.22, y: 40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.6, ease: 'back.out(1.7)', immediateRender: true }, t - 0.1); tl.to(tv, { opacity: 0.45, duration: 0.4 }, t); cue(t + 0.1, 'impact', 0.55);
   say(k, 0, 2, { y: 118, size: 29, hero: { 1: 35, 2: 35 } }); say(k, 3, 8, { y: 440, size: 27, hero: { 6: 33, 7: 33 } }); end(k, g, 'flash', ORG);
 }
 // ===== 12 · Crash or Mario? =====

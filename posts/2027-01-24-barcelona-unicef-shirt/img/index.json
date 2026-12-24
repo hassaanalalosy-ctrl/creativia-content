@@ -1,15 +1,794 @@
 [
   {
-    "name": "cruyff-1",
-    "file": "cruyff-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Feyenoord_tegen_Barcelona_0-0%2C_Europacup_nr_5_scheidsrechter_Gl%C3%B6ckner%2C_nr_6%2C_Bestanddeelnr_927-5357.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Feyenoord tegen Barcelona 0-0, Europacup nr 5 scheidsrechter Glöckner, nr 6, Bestanddeelnr 927-5357.jpg",
-    "bytes": 1638432,
+    "name": "messi-1",
+    "file": "messi-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2011_FIFA_Club_World_Cup_FC_Barcelona_vs_Al_Sadd.jpg/3840px-2011_FIFA_Club_World_Cup_FC_Barcelona_vs_Al_Sadd.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:2011 FIFA Club World Cup FC Barcelona vs Al Sadd.jpg",
+    "bytes": 1851715,
     "meta": {
-      "Artist": "Rob Mieremet / Anefo",
+      "Artist": "Christopher Johnson",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2011-12-15 20:30:49",
+      "ImageDescription": "2011 FIFA Club World Cup FC Barcelona vs Al Sadd.jpg"
+    }
+  },
+  {
+    "name": "messi-2",
+    "file": "messi-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/ARG-BRA_2008_Olympic_semi-final.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:ARG-BRA 2008 Olympic semi-final.jpg",
+    "bytes": 658894,
+    "meta": {
+      "Artist": "Andre Kiwitz",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2008-08-19",
+      "ImageDescription": "Lionel Messi followed by Marcelo Vieira at the semi-final of the 2008 Olympic football tournament."
+    }
+  },
+  {
+    "name": "messi-3",
+    "file": "messi-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Cristiano_Ronaldo_and_Lionel_Messi_-_Portugal_vs_Argentina%2C_9th_February_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cristiano Ronaldo and Lionel Messi - Portugal vs Argentina, 9th February 2011.jpg",
+    "bytes": 6865320,
+    "meta": {
+      "Artist": "Fanny Schertzer",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2011-02-09 22:07:21",
+      "ImageDescription": "Portugal vs. Argentina, 9th February 2011"
+    }
+  },
+  {
+    "name": "messi-4",
+    "file": "messi-4.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Flag_of_Ecuador_%281900%E2%80%932009%29.svg/3840px-Flag_of_Ecuador_%281900%E2%80%932009%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of Ecuador (1900–2009).svg",
+    "bytes": 387658,
+    "meta": {
+      "Artist": "Original: Unknown author Vector:  Indoor-Fanatiker",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1860-09-26",
+      "ImageDescription": "Older version of the Flag of Ecuador"
+    }
+  },
+  {
+    "name": "messi-5",
+    "file": "messi-5.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Serbia_%282004%E2%80%932010%29.svg/3840px-Flag_of_Serbia_%282004%E2%80%932010%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of Serbia (2004–2010).svg",
+    "bytes": 504616,
+    "meta": {
+      "Artist": "See File history below for details.",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1882-1918[a];2004-2010[b]",
+      "ImageDescription": "Flag of Serbia"
+    }
+  },
+  {
+    "name": "messi-6",
+    "file": "messi-6.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Venezuela_%281930%E2%80%932006%29.svg/3840px-Flag_of_Venezuela_%281930%E2%80%932006%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of Venezuela (1930–2006).svg",
+    "bytes": 73822,
+    "meta": {
+      "Artist": "FXXX",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1930",
+      "ImageDescription": "Flag of the Republic of Venezuela (1930-2006)"
+    }
+  },
+  {
+    "name": "messi-7",
+    "file": "messi-7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/La_Masia_%28Can_Planas%29_%28Barcelona%29_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:La Masia (Can Planas) (Barcelona) - 1.jpg",
+    "bytes": 1461272,
+    "meta": {
+      "Artist": "MARIA ROSA FERRE",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2011-05-06",
+      "ImageDescription": "La Masia (Can Planas) (Barcelona)"
+    }
+  },
+  {
+    "name": "messi-8",
+    "file": "messi-8.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Leo_messi_barce_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Leo messi barce 2005.jpg",
+    "bytes": 742364,
+    "meta": {
+      "Artist": "Josep Tomàs",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2005-10-26",
+      "ImageDescription": "Leo Messi with FC Barcelona in the 2005-06 season against Málaga"
+    }
+  },
+  {
+    "name": "ron-1",
+    "file": "ron-1.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/State_flag_of_Venezuela_%281954%E2%80%932006%29.svg/3840px-State_flag_of_Venezuela_%281954%E2%80%932006%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of Venezuela (1954–2006).svg",
+    "bytes": 407911,
+    "meta": {
+      "Artist": "See File history below for details.",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "between 1954 and 2006",
+      "ImageDescription": "State Flag of Venezuela 1930-2006, New flag was introduced 9 March 2006."
+    }
+  },
+  {
+    "name": "ron-2",
+    "file": "ron-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ronaldinho-fcb-2005-2006-home-shirt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Ronaldinho-fcb-2005-2006-home-shirt.jpg",
+    "bytes": 395364,
+    "meta": {
+      "Artist": "Strologoff",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2011-01-10",
+      "ImageDescription": "Maillot domicile de Ronaldinho au FC Barcelone 2005-2006"
+    }
+  },
+  {
+    "name": "ron-3",
+    "file": "ron-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ronaldinho_11feb2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Ronaldinho 11feb2007.jpg",
+    "bytes": 180929,
+    "meta": {
+      "Artist": "Darz Mol",
+      "LicenseShortName": "CC BY-SA 2.5 es",
+      "DateTimeOriginal": "2007-02-11",
+      "ImageDescription": "Ronaldinho, FC Barcelona's player, during the match FC Barcelona-Racing de Santander."
+    }
+  },
+  {
+    "name": "ron-4",
+    "file": "ron-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ronaldinho_Belletti_and_Giuly_9dec2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Ronaldinho Belletti and Giuly 9dec2006.jpg",
+    "bytes": 305648,
+    "meta": {
+      "Artist": "Darz Mol",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2006-12-09",
+      "ImageDescription": "Ronaldinho, Futbol Club Barcelona's player, celebrates with Belletti and Giuly a goal against Real Sociedad."
+    }
+  },
+  {
+    "name": "ron-5",
+    "file": "ron-5.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/State_flag_of_Venezuela_%281954%E2%80%932006%29.svg/3840px-State_flag_of_Venezuela_%281954%E2%80%932006%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:State flag of Venezuela (1954–2006).svg",
+    "bytes": 407911,
+    "meta": {
+      "Artist": "See File history below for details.",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "between 1954 and 2006",
+      "ImageDescription": "State Flag of Venezuela 1930-2006, New flag was introduced 9 March 2006."
+    }
+  },
+  {
+    "name": "seas-1",
+    "file": "seas-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Rua_Bar%C3%A7a_-_Tricampi%C3%B3_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Rua Barça - Tricampió 2009.jpg",
+    "bytes": 3587234,
+    "meta": {
+      "Artist": "Eva Perales",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2009-05-28 19:56:57",
+      "ImageDescription": "The FC Barcelona team take an open-top bus around the streets of the city to celebrate winning the 2009 UEFA Champions League."
+    }
+  },
+  {
+    "name": "hist-1",
+    "file": "hist-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Barcelona_bombing_%281938%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Barcelona bombing (1938).jpg",
+    "bytes": 1217715,
+    "meta": {
+      "Artist": "Italian Airforce",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "7 April 2013, 21:31:07",
+      "ImageDescription": "Aerial bombing of Barcelona, 17 March 1938, by the Italian air force."
+    }
+  },
+  {
+    "name": "hist-2",
+    "file": "hist-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Camp_Nou_des_de_l%27helic%C3%B2pter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Camp Nou des de l'helicòpter.jpg",
+    "bytes": 1963372,
+    "meta": {
+      "Artist": "Jo",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2004-10-19",
+      "ImageDescription": "Vista Camp Nou"
+    }
+  },
+  {
+    "name": "hist-3",
+    "file": "hist-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cruyff1987.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cruyff1987.jpg",
+    "bytes": 1625235,
+    "meta": {
+      "Artist": "Rob Bogaerts for Anefo",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "1987-04-20",
+      "ImageDescription": "Persconferentie Ajax; Johan Cruyf; 20 april 1987"
+    }
+  },
+  {
+    "name": "hist-4",
+    "file": "hist-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/FC_Barcelona_1910.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:FC Barcelona 1910.jpg",
+    "bytes": 119791,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1910",
+      "ImageDescription": "A FC Barcelona squad, champion."
+    }
+  },
+  {
+    "name": "hist-5",
+    "file": "hist-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/FC_Barcelona_1927-1928.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:FC Barcelona 1927-1928.jpg",
+    "bytes": 2114639,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1928",
+      "ImageDescription": "The FC Barcelona team that defeated FC Real Sociedad in the 3rd. game played at Santander."
+    }
+  },
+  {
+    "name": "hist-6",
+    "file": "hist-6.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/FC_Barcelona_Team_2%2C_2011.jpg/3840px-FC_Barcelona_Team_2%2C_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:FC Barcelona Team 2, 2011.jpg",
+    "bytes": 2567208,
+    "meta": {
+      "Artist": "Christopher Johnson",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2011-12-18",
+      "ImageDescription": "FC Barcelona, Santos best 2011."
+    }
+  },
+  {
+    "name": "hist-7",
+    "file": "hist-7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Futbol_club_barcelona_-_notas_de_sport.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Futbol club barcelona - notas de sport.jpg",
+    "bytes": 55536,
+    "meta": {
+      "Artist": "Hans Gamper",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1899-10-22",
+      "ImageDescription": "Note published in the magazine Los Deportes. With it, Hans Gamper requested players for the team that later became the Futbol Club Barcelona. The text says: Sport notes - \"Our friend and partner, Mr. Kans Kamper, from the Foot-Vall Section of the &lt;&lt;Sociedad Los Deportes&gt;&gt; and former swis"
+    }
+  },
+  {
+    "name": "hist-8",
+    "file": "hist-8.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Halve_finale_Uefa-cup_PSV_tegen_Barcelona_3-0%2C_elftal_Barcelona%2C_Bestanddeelnr_929-6484.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Halve finale Uefa-cup PSV tegen Barcelona 3-0, elftal Barcelona, Bestanddeelnr 929-6484.jpg",
+    "bytes": 1869028,
+    "meta": {
+      "Artist": "Bert Verhoeff for Anefo",
       "LicenseShortName": "CC0",
-      "DateTimeOriginal": "1974-10-22",
-      "ImageDescription": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Feyenoord tegen Barcelona 0-0, Europacup; nr. 5 scheidsrechter Glöckner, nr. 6, 7, 8 elftal van Barcelona. Barcelona: Mora; Rife, Torres, Costas &amp; De la Cruz; Neeskens, Migueli en Asensi; Rexach, Cruyff en "
+      "DateTimeOriginal": "1978-03-29",
+      "ImageDescription": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Halve finale Uefa-cup PSV tegen Barcelona 3-0, elftal Barcelona. Staand v.l.n.r.: Pedro Artola, Pepito Ramos, Antonio de la Cruz, Johan Neeskens, Antonio Olmo, Migueli. Voorste rij: Carles Rexach, Johan Cruyff,"
+    }
+  },
+  {
+    "name": "hist-9",
+    "file": "hist-9.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Joan_Gamper_1910_year.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Joan Gamper 1910 year.jpg",
+    "bytes": 90549,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1910",
+      "ImageDescription": "Portrait of Joan Gamper, football pioneer, player and club president. He founded football clubs in Switzerland and Catalonia (Spain), most notably FC Barcelona. As club president, he helped establish FC Barcelona as one of the leading clubs in the world."
+    }
+  },
+  {
+    "name": "hist-10",
+    "file": "hist-10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Joan_Laporta_-_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Joan Laporta - 001.jpg",
+    "bytes": 4219338,
+    "meta": {
+      "Artist": "Mutari",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2008-07-06",
+      "ImageDescription": "Joan Laporta,  (born June 29, 1962 in Barcelona, Catalonia, Spain) is the president of Futbol Club Barcelona since 2003."
+    }
+  },
+  {
+    "name": "hist-11",
+    "file": "hist-11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/JosepLluis_Nunyez.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:JosepLluis Nunyez.JPG",
+    "bytes": 64359,
+    "meta": {
+      "Artist": "ca:user:amadalvarez",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2012-07-25",
+      "ImageDescription": "Josep Lluís Nuñez, ex-president del F.C. Barcelona (1978-2000), durant la cel·lebració dels 20 anys del JJOO de Barcelona"
+    }
+  },
+  {
+    "name": "hist-12",
+    "file": "hist-12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Josep_Samitier_-_Catalunya_Gr%C3%A0fica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Josep Samitier - Catalunya Gràfica.jpg",
+    "bytes": 66163,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1922",
+      "ImageDescription": "Josep Samitier a Catalunya Gràfica núm. 15 (1a quinzena juny 1922)"
+    }
+  },
+  {
+    "name": "hist-13",
+    "file": "hist-13.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/La_Masia_%28Can_Planas%29_%28Barcelona%29_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:La Masia (Can Planas) (Barcelona) - 1.jpg",
+    "bytes": 1461272,
+    "meta": {
+      "Artist": "MARIA ROSA FERRE",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2011-05-06",
+      "ImageDescription": "La Masia (Can Planas) (Barcelona)"
+    }
+  },
+  {
+    "name": "hist-14",
+    "file": "hist-14.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/LeoMessi.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:LeoMessi.JPG",
+    "bytes": 151497,
+    "meta": {
+      "Artist": "Elemaki",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2008-10-25",
+      "ImageDescription": "Messi ante el Almeria en el Nou Camp en el partido de la primera vuelta de La Liga 2008-09"
+    }
+  },
+  {
+    "name": "fcb-1",
+    "file": "fcb-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/039_men_at_work_UEFA_2009%2C_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:039 men at work UEFA 2009, Rome.jpg",
+    "bytes": 206045,
+    "meta": {
+      "Artist": "funnydae",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-05-27 23:25",
+      "ImageDescription": "Lionel Messi shoots from just outside the Manchester United penalty area during the 2009 UEFA Champions League Final"
+    }
+  },
+  {
+    "name": "fcb-2",
+    "file": "fcb-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/2012_2013_-_06_Xavi_Hern%C3%A1ndez.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:2012 2013 - 06 Xavi Hernández.jpg",
+    "bytes": 6542650,
+    "meta": {
+      "Artist": "Castroquini",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-11-03 19:31:49",
+      "ImageDescription": "Foto realizada por Javier Segura (@castroquini en Twitter)"
+    }
+  },
+  {
+    "name": "fcb-3",
+    "file": "fcb-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Al%C3%A8xia_Putellas_mural_163033.jpg/3840px-Al%C3%A8xia_Putellas_mural_163033.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Alèxia Putellas mural 163033.jpg",
+    "bytes": 1557980,
+    "meta": {
+      "Artist": "Manuel C.",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2022-08-26 16:30:34",
+      "ImageDescription": "The mural shows soccer player Alexia Putellas Segura. Behind the image of her, the following phrase in English is shown: \"Follow your dreams\". The player wears a Barcelona Football Club shirt and a superwoman cape, on the shirt as a shield the letter \"A\" is printed, which represents the player's nam"
+    }
+  },
+  {
+    "name": "fcb-4",
+    "file": "fcb-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Andr%C3%A9s_Iniesta_-_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Andrés Iniesta - 001.jpg",
+    "bytes": 736568,
+    "meta": {
+      "Artist": "Mutari",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2008-03-06",
+      "ImageDescription": "Andrés Iniesta (born 11 May 1984 in Fuentealbilla, Albacete) is a Spanish midfielder currently playing for FC Barcelona."
+    }
+  },
+  {
+    "name": "fcb-5",
+    "file": "fcb-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Barcelona_fc_lamina_elgrafico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Barcelona fc lamina elgrafico.jpg",
+    "bytes": 114125,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1926",
+      "ImageDescription": "Team of FC Barcelona, as shown on El Gráfico"
+    }
+  },
+  {
+    "name": "fcb-6",
+    "file": "fcb-6.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/CampNouMotto.jpg/3840px-CampNouMotto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:CampNouMotto.jpg",
+    "bytes": 2851546,
+    "meta": {
+      "Artist": "Zicarlo van Aalderen",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2015-06-10 17:40:01",
+      "ImageDescription": "Mes Que Un Club (FC Barcelona Motto)"
+    }
+  },
+  {
+    "name": "fcb-7",
+    "file": "fcb-7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Camp_Nou_during_El_Clasico_October_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Camp Nou during El Clasico October 2012.jpg",
+    "bytes": 3552564,
+    "meta": {
+      "Artist": "Jackpollock",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-10-07 19:48:19",
+      "ImageDescription": "The Camp Nou creating an enormous Senyera (Catalan flag) during the el clásico match between FC Barcelona and Real Madrid. October 2012"
+    }
+  },
+  {
+    "name": "fcb-8",
+    "file": "fcb-8.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Civil_Guards_Socis_Camp_Industria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Civil Guards Socis Camp Industria.jpg",
+    "bytes": 84655,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "between 1909 and 1922date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1909-00-00T00:00:00Z/9,P1326,+1922-00-00T00:00:00Z/9",
+      "ImageDescription": "Civil guards at the entrance of the FC Barcelona Socis, at Camp de La Industria"
+    }
+  },
+  {
+    "name": "fcb-9",
+    "file": "fcb-9.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Cruyff_a_la_banqueta_del_Camp_Nou.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cruyff a la banqueta del Camp Nou.jpg",
+    "bytes": 397312,
+    "meta": {
+      "Artist": "Laia from Reus, Catalonia",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-12-22 22:10",
+      "ImageDescription": "Cruyff a la banqueta del Camp Nou, com a entrenador de la selecció de Catalunya."
+    }
+  },
+  {
+    "name": "fcb-10",
+    "file": "fcb-10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/El_Camp_Nou_en_un_partido_de_la_Uefa_Champions_League.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:El Camp Nou en un partido de la Uefa Champions League.jpg",
+    "bytes": 866638,
+    "meta": {
+      "Artist": "Ayman.antar7",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2013-03-12 20:44:24",
+      "ImageDescription": "Camp Nou"
+    }
+  },
+  {
+    "name": "fcb-11",
+    "file": "fcb-11.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/FC_Barcelona_Team_2%2C_2011.jpg/3840px-FC_Barcelona_Team_2%2C_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:FC Barcelona Team 2, 2011.jpg",
+    "bytes": 2567208,
+    "meta": {
+      "Artist": "Christopher Johnson",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2011-12-18",
+      "ImageDescription": "FC Barcelona, Santos best 2011."
+    }
+  },
+  {
+    "name": "fcb-12",
+    "file": "fcb-12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/FC_Barcelona_vs_RCD_Espanyol_%282005-06%29_%2858%29_%28142178805%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:FC Barcelona vs RCD Espanyol (2005-06) (58) (142178805).jpg",
+    "bytes": 289485,
+    "meta": {
+      "Artist": "Josep Mª Bipolar Mosfet",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2005-05-06 22:27"
+    }
+  },
+  {
+    "name": "fcb-13",
+    "file": "fcb-13.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Flags%2C_Barcelona_%28P1170589%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Flags, Barcelona (P1170589).jpg",
+    "bytes": 3174985,
+    "meta": {
+      "Artist": "Matti Blume",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2024-02-03 12:18:09",
+      "ImageDescription": "Flags of Catalonia and the FC Barcelona at Camp Nou stadium, Barcelona"
+    }
+  },
+  {
+    "name": "fcb-14",
+    "file": "fcb-14.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Forcejeo_Real_Madrid_-_FC_Barcelona.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Forcejeo Real Madrid - FC Barcelona.jpg",
+    "bytes": 574061,
+    "meta": {
+      "Artist": "Alejandro Ramos",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2009-05-02 21:14",
+      "ImageDescription": "Los jugadores forcejean en un derby Real Madrid - Barça."
+    }
+  },
+  {
+    "name": "camp-1",
+    "file": "camp-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/BCN-EstadiOlimpic-4860.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:BCN-EstadiOlimpic-4860.jpg",
+    "bytes": 507202,
+    "meta": {
+      "Artist": "Amadalvarez",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2004-09",
+      "ImageDescription": "The Olympic Park in Barcelona with the Olympic Stadium, named Lluís Companys, in the foreground."
+    }
+  },
+  {
+    "name": "camp-2",
+    "file": "camp-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Barcelona_273.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Barcelona 273.JPG",
+    "bytes": 869120,
+    "meta": {
+      "Artist": "JoJan",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2010-09-24",
+      "ImageDescription": "Camp Nou, football stadium of F.C. Barcelona, Barcelona, Catalonia, Spain"
+    }
+  },
+  {
+    "name": "camp-3",
+    "file": "camp-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Barcelona_vs_Inter_2019_4.jpg/3840px-Barcelona_vs_Inter_2019_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Barcelona vs Inter 2019 4.jpg",
+    "bytes": 2679234,
+    "meta": {
+      "Artist": "kallerna",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2019-10-02 23:03:44",
+      "ImageDescription": "Barcelona vs. Inter @ Camp Nou"
+    }
+  },
+  {
+    "name": "camp-4",
+    "file": "camp-4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Camp_Nou_Panoramic_Interior_View.jpg/3840px-Camp_Nou_Panoramic_Interior_View.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Camp Nou Panoramic Interior View.jpg",
+    "bytes": 1485052,
+    "meta": {
+      "Artist": "Johannes Falke",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-09-12 11:58:07",
+      "ImageDescription": "A panoramic view of Camp Nou."
+    }
+  },
+  {
+    "name": "lap",
+    "file": "lap.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Joan_Laporta_in_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Joan_Laporta",
+    "bytes": 267039
+  },
+  {
+    "name": "cw-1",
+    "file": "cw-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/002_men_at_work_UEFA_2009%2C_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:002 men at work UEFA 2009, Rome.jpg",
+    "bytes": 379610,
+    "meta": {
+      "Artist": "funnydae",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-05-28 01:10",
+      "ImageDescription": "Manchester United players look on as the Barcelona team collect their medals at the end of the 2009 UEFA Champions League Final"
+    }
+  },
+  {
+    "name": "cw-2",
+    "file": "cw-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/019_men_at_work_UEFA_2009%2C_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:019 men at work UEFA 2009, Rome.jpg",
+    "bytes": 335626,
+    "meta": {
+      "Artist": "funnydae",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-05-28 00:15",
+      "ImageDescription": "Andrés Iniesta is challenged by Carlos Tévez and Nemanja Vidić on the edge of the Manchester United penalty area during the 2009 UEFA Champions League Final"
+    }
+  },
+  {
+    "name": "cw-3",
+    "file": "cw-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/021_men_at_work_UEFA_2009%2C_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:021 men at work UEFA 2009, Rome.jpg",
+    "bytes": 369855,
+    "meta": {
+      "Artist": "funnydae",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-05-28 00:12",
+      "ImageDescription": "Thierry Henry takes on Rio Ferdinand inside the Manchester United penalty area during the 2009 UEFA Champions League Final."
+    }
+  },
+  {
+    "name": "cw-4",
+    "file": "cw-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/035_men_at_work_UEFA_2009%2C_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:035 men at work UEFA 2009, Rome.jpg",
+    "bytes": 276458,
+    "meta": {
+      "Artist": "funnydae",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-05-27 23:31",
+      "ImageDescription": "Andrés Iniesta goes head-over-heels after being fouled by Anderson Luis de Abreu Oliveira on the edge of the Manchester United penalty area during the 2009 UEFA Champions League Final"
+    }
+  },
+  {
+    "name": "cw-5",
+    "file": "cw-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/039_men_at_work_UEFA_2009%2C_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:039 men at work UEFA 2009, Rome.jpg",
+    "bytes": 206045,
+    "meta": {
+      "Artist": "funnydae",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-05-27 23:25",
+      "ImageDescription": "Lionel Messi shoots from just outside the Manchester United penalty area during the 2009 UEFA Champions League Final"
+    }
+  },
+  {
+    "name": "cw-6",
+    "file": "cw-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/041_men_at_work_UEFA_2009%2C_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:041 men at work UEFA 2009, Rome.jpg",
+    "bytes": 347326,
+    "meta": {
+      "Artist": "funnydae",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2009-05-27 23:15",
+      "ImageDescription": "Thierry Henry picks the ball out of the net as Manchester United players contemplate Barcelona's first goal in the 2009 UEFA Champions League Final"
+    }
+  },
+  {
+    "name": "cl11-1",
+    "file": "cl11-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/FC_Barcelona_Team_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:FC Barcelona Team 2011.jpg",
+    "bytes": 5775914,
+    "meta": {
+      "Artist": "Christopher Johnson",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2011-12-18",
+      "ImageDescription": "FC Barcelona, Santos best 2011."
+    }
+  },
+  {
+    "name": "unc-1",
+    "file": "unc-1.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/01/A_coloured_voting_box.svg/3840px-A_coloured_voting_box.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:A coloured voting box.svg",
+    "bytes": 684752,
+    "meta": {
+      "LicenseShortName": "Cc-by-sa-3.0"
+    }
+  },
+  {
+    "name": "unc-2",
+    "file": "unc-2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Balance%2C_by_David.svg/3840px-Balance%2C_by_David.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Balance, by David.svg",
+    "bytes": 135818,
+    "meta": {
+      "Artist": "David",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2016-12-03",
+      "ImageDescription": "Icon of a scale"
+    }
+  },
+  {
+    "name": "unc-3",
+    "file": "unc-3.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/3840px-Commons-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Commons-logo.svg",
+    "bytes": 311904,
+    "meta": {
+      "LicenseShortName": "CC-BY-SA-3.0"
+    }
+  },
+  {
+    "name": "unc-4",
+    "file": "unc-4.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/3840px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of Europe.svg",
+    "bytes": 47074,
+    "meta": {
+      "Artist": "User:Verdy p, User:-xfi-, User:Paddu, User:Nightstallion, User:Funakoshi, User:Jeltz, User:Dbenbenn, User:Zscout370",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "The Flag of Europe is the flag and emblem of the European Union (EU) and Council of Europe (CoE). It consists of a circle of 12 golden (yellow) stars on a blue background. It was created in 1955 by the CoE and adopted by the EU, then the European Communities, in the 1980s.\nThe CoE and EU are distinc"
+    }
+  },
+  {
+    "name": "cr-1",
+    "file": "cr-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cruyff1974.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Cruyff1974.jpg",
+    "bytes": 1449396,
+    "meta": {
+      "Artist": "Bert Verhoeff for Anefo",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "1974-05-26",
+      "ImageDescription": "Oefeninterland Nederland tegen Argentinie 4-1; nr. 6, 7 Cruijff, kop"
+    }
+  },
+  {
+    "name": "cr-2",
+    "file": "cr-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/FC_Barcelona_op_Schiphol%2C_van_links_naar_rechts_Neesken_Michels_en_Cruijff_op_S%2C_Bestanddeelnr_928-7164.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:FC Barcelona op Schiphol, van links naar rechts Neesken Michels en Cruijff op S, Bestanddeelnr 928-7164.jpg",
+    "bytes": 1603819,
+    "meta": {
+      "Artist": "Bert Verhoeff for Anefo",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "1976-08-03",
+      "ImageDescription": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : FC Barcelona op Schiphol, van links naar rechts: Neesken Michels en Cruijff op Schiphol\nDatum : 3 augustus 1976\nLocatie : Noord-Holland, Schiphol\nPersoonsnaam : Cruijff, Johan, Fc Barcelona\nFotograaf : Verhoeff"
+    }
+  },
+  {
+    "name": "cr-3",
+    "file": "cr-3.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Flag_of_France_%281974%E2%80%932020%29.svg/3840px-Flag_of_France_%281974%E2%80%932020%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of France (1974–2020).svg",
+    "bytes": 10395,
+    "meta": {
+      "Artist": "This graphic was drawn by SKopp.",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2005-09-27",
+      "ImageDescription": "Flag of France"
+    }
+  },
+  {
+    "name": "cr-4",
+    "file": "cr-4.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Greece_%281970%E2%80%931975%29.svg/3840px-Flag_of_Greece_%281970%E2%80%931975%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of Greece (1970–1975).svg",
+    "bytes": 14201,
+    "meta": {
+      "Artist": "SeNeKa, redone by Johannes Rössel",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1970–1975",
+      "ImageDescription": "Flag of Greece (1970–1975), adopted by the Greek military Junta; Aspect ratio: 7:12"
     }
   }
 ]

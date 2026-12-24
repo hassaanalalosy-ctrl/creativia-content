@@ -1,0 +1,226 @@
+[
+  {
+    "name": "jumpman-1",
+    "file": "jumpman-1.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/37/Jumpman_logo.svg/3840px-Jumpman_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Jumpman logo.svg",
+    "bytes": 109217,
+    "meta": {
+      "LicenseShortName": "Fair use"
+    }
+  },
+  {
+    "name": "jumpman-2",
+    "file": "jumpman-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Jumpman_Logo_%2849688861737%29.jpg/3840px-Jumpman_Logo_%2849688861737%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Jumpman Logo (49688861737).jpg",
+    "bytes": 3023887,
+    "meta": {
+      "Artist": "Ajay Suresh from New York, NY, USA",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2020-03-22 14:22",
+      "ImageDescription": "Jumpman Logo"
+    }
+  },
+  {
+    "name": "jumpman-3",
+    "file": "jumpman-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Changement_de_logo_sur_les_Air_Jordan_III.jpg/3840px-Changement_de_logo_sur_les_Air_Jordan_III.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Changement de logo sur les Air Jordan III.jpg",
+    "bytes": 1472490,
+    "meta": {
+      "Artist": "HI 622",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2023-05-17",
+      "ImageDescription": "Au début des années 2000, suivant le désir de M. Jordan, le logo « Jumpman » remplace Nike et son Swoosh  à l'arrière des Air Jordan III."
+    }
+  },
+  {
+    "name": "jumpman-4",
+    "file": "jumpman-4.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/North_carolina_football_unif17.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:North carolina football unif17.png",
+    "bytes": 349275,
+    "meta": {
+      "Artist": "Fernando Martello",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2020-05-24",
+      "ImageDescription": "North Carolina uniforms with the \"argyle\", first re-introduced in 2015 but launched in 2017 with the \"jumpman\" logo of Jordan Brand."
+    }
+  },
+  {
+    "name": "mj",
+    "file": "mj.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Michael_Jordan",
+    "bytes": 186828
+  },
+  {
+    "name": "mjd-1",
+    "file": "mjd-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Michael_Jordan_dunk_contest_February_1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael Jordan dunk contest February 1985.jpg",
+    "bytes": 143617,
+    "meta": {
+      "Artist": "Uncredited",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1985-02-10",
+      "ImageDescription": "Michael Jordan at the 1985 NBA dunk contest"
+    }
+  },
+  {
+    "name": "mjd-2",
+    "file": "mjd-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Jordan_by_Lipofsky_16577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Jordan by Lipofsky 16577.jpg",
+    "bytes": 151055,
+    "meta": {
+      "Artist": "Steve Lipofsky www.Basketballphoto.com",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "1987",
+      "ImageDescription": "Chicago Bulls. Michael Jordan 1987-88"
+    }
+  },
+  {
+    "name": "mjd-3",
+    "file": "mjd-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Michael_Jordan_-_Laney_High_School_1980_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael Jordan - Laney High School 1980 - 02.jpg",
+    "bytes": 16218,
+    "meta": {
+      "Artist": "Emsley A. Laney High School",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1980",
+      "ImageDescription": "Emsley A. Laney High School junior Michael Jordan pictured performing a slam dunk as a member of the 1979-80 Laney Bucaneers boys' varsity basketball team."
+    }
+  },
+  {
+    "name": "mjd-4",
+    "file": "mjd-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Michael_Jordan_el_gr%C3%A1fico_3535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael Jordan el gráfico 3535.jpg",
+    "bytes": 462075,
+    "meta": {
+      "Artist": "Paul Sakuma",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1987",
+      "ImageDescription": "Michael Jordan dunk"
+    }
+  },
+  {
+    "name": "mjunc-1",
+    "file": "mjunc-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jordan_northcarolina_1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Jordan northcarolina 1983.jpg",
+    "bytes": 1998829,
+    "meta": {
+      "Artist": "AP Photo",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1983-02",
+      "ImageDescription": "Michael Jordan in action v the Vilanova Wildcats."
+    }
+  },
+  {
+    "name": "mjunc-2",
+    "file": "mjunc-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Duke_Chronicle_1983-03-18_page_20.jpg/3840px-Duke_Chronicle_1983-03-18_page_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Duke Chronicle 1983-03-18 page 20.jpg",
+    "bytes": 5543349,
+    "meta": {
+      "Artist": "Duke Chronicle",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2014-04-23 13:24:50",
+      "ImageDescription": "Scanned from a 1983 issue of the Duke Chronicle, the student newspaper of Duke University"
+    }
+  },
+  {
+    "name": "mjunc-3",
+    "file": "mjunc-3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Duke_Chronicle_1983-02-14_page_13.jpg/3840px-Duke_Chronicle_1983-02-14_page_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Duke Chronicle 1983-02-14 page 13.jpg",
+    "bytes": 4954686,
+    "meta": {
+      "Artist": "The Chronicle",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1983-02-14",
+      "ImageDescription": "Scanned from an issue of The Chronicle, the student newspaper of Duke University"
+    }
+  },
+  {
+    "name": "mjunc-4",
+    "file": "mjunc-4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/University_of_North_Carolina_catalogue_%28serial%29_%28IA_universityofnort19321933%29.pdf/page1-500px-University_of_North_Carolina_catalogue_%28serial%29_%28IA_universityofnort19321933%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:University of North Carolina catalogue (serial) (IA universityofnort19321933).pdf",
+    "bytes": 196554,
+    "meta": {
+      "Artist": "University of North Carolina (1793-1962)",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "Description based on: 1893/1894\n1891/1892 and 1892/1893 lack the word \"catalogue\" as part of title\nSubjects: University of North Carolina (1793-1962); University of North Carolina (1793-1962); University of North Carolina (1793-1962); Universities and colleges"
+    }
+  },
+  {
+    "name": "nb-1",
+    "file": "nb-1.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/New_Balance_logo.svg/3840px-New_Balance_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:New Balance logo.svg",
+    "bytes": 81613,
+    "meta": {
+      "Artist": "New Balance",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2008",
+      "ImageDescription": "US company New Balance logo."
+    }
+  },
+  {
+    "name": "nb-2",
+    "file": "nb-2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/New_Balance_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:New Balance logo.png",
+    "bytes": 21664,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "2026-01-12",
+      "ImageDescription": "New Balance logo.svg"
+    }
+  },
+  {
+    "name": "nb-3",
+    "file": "nb-3.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kit_body_NewBalance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Kit body NewBalance.png",
+    "bytes": 524,
+    "meta": {
+      "Artist": "Jajadelacouleuvrine",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "2026-01-31",
+      "ImageDescription": "New Balance logo"
+    }
+  },
+  {
+    "name": "court-1",
+    "file": "court-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/US_Supreme_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:US Supreme Court.JPG",
+    "bytes": 891522,
+    "meta": {
+      "Artist": "Photo by Mr. Kjetil Ree.",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2007-03-08",
+      "ImageDescription": "The Supreme Court of the United States. Washington, D.C."
+    }
+  },
+  {
+    "name": "court-2",
+    "file": "court-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama of United States Supreme Court Building at Dusk.jpg",
+    "bytes": 3141901,
+    "meta": {
+      "Artist": "Joe Ravi",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2011-10-10",
+      "ImageDescription": "Panorama of the west facade of United States Supreme Court Building at dusk in Washington, D.C., United States of America."
+    }
+  }
+]

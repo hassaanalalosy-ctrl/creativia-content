@@ -235,7 +235,7 @@ body{margin:0;background:#000}
 .pic{position:absolute;border-radius:12px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,0.55);outline:1px solid rgba(255,255,255,0.22);outline-offset:-1px;transform-style:preserve-3d;backface-visibility:hidden}
 .pic.flat{box-shadow:none;outline:none;border-radius:0}
 .pic img{width:100%;height:100%;display:block}
-.sweep{position:absolute;top:0;bottom:0;width:45%;background:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,0.25) 50%,rgba(255,255,255,0) 70%);transform:translateX(-160%);pointer-events:none}
+.sweep{position:absolute;left:0;top:0;bottom:0;width:45%;background:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,0.25) 50%,rgba(255,255,255,0) 70%);transform:translateX(-160%);pointer-events:none}
 /* full-bleed */
 .full{position:absolute;inset:0;overflow:hidden;visibility:hidden;background:#000}
 .fbg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(24px) brightness(0.4) saturate(1.2)}

@@ -16,7 +16,14 @@
   "https://www.videogameschronicle.com/news/konami-signs-juventus-fc-exclusively-for-efootball-pes",
   "https://global.espn.com/football/story/_/id/37630417/juventus-return-fifa-23-years-being-replaced-game-generic-piemonte-calcio"
  ],
- "images": {},
+ "images": {
+  "booth": "posts/2027-01-08-pes-fake-names/img/x_booth.jpg",
+  "carlos": "posts/2027-01-08-pes-fake-names/img/x_carlos.jpg",
+  "pes6": "posts/2027-01-08-pes-fake-names/img/x_pes6.jpg",
+  "fifa": "posts/2027-01-08-pes-fake-names/img/x_fifa.jpg",
+  "ronaldo": "posts/2027-01-08-pes-fake-names/img/x_ronaldo.jpg",
+  "fc": "posts/2027-01-08-pes-fake-names/img/x_fc.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

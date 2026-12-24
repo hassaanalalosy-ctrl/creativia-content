@@ -16,7 +16,19 @@
   "https://geekdad.com/2015/06/the-gene-deitch-collection/",
   "https://english.radio.cz/node/8126279"
  ],
- "images": {},
+ "images": {
+  "whale": "posts/2027-01-12-tom-jerry-prague/img/x_whale.jpg",
+  "scare": "posts/2027-01-12-tom-jerry-prague/img/x_scare.jpg",
+  "classic": "posts/2027-01-12-tom-jerry-prague/img/x_classic.jpg",
+  "cl2": "posts/2027-01-12-tom-jerry-prague/img/x_cl2.jpg",
+  "cl3": "posts/2027-01-12-tom-jerry-prague/img/x_cl3.jpg",
+  "cl5": "posts/2027-01-12-tom-jerry-prague/img/x_cl5.jpg",
+  "odd": "posts/2027-01-12-tom-jerry-prague/img/x_odd.jpg",
+  "dicky": "posts/2027-01-12-tom-jerry-prague/img/x_dicky.jpg",
+  "collect": "posts/2027-01-12-tom-jerry-prague/img/x_collect.jpg",
+  "deitch": "posts/2027-01-12-tom-jerry-prague/img/x_deitch.jpg",
+  "car": "posts/2027-01-12-tom-jerry-prague/img/x_odd.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

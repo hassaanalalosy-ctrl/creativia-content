@@ -64,7 +64,7 @@ const road = (y, p) => div('left:-40px;width:440px;top:' + y + 'px;height:5px;bo
 }
 // ===== 2 · Ebata sees the kids run after the cars =====
 {
-  const k = 2; tg(k); const f = shot('kids', k, { x: 0.3, y: 0.5, z: 1.05 }, { x: 0.55, z: 1.2 }, { ix: 300 });
+  const k = 2; tg(k); const f = shot('kids', k, { x: 0.3, y: 0.5, z: 1.05 }, { x: 0.55, z: 1.2 });
   plate(k, 0, 3, { y: 124, size: 26, hero: { 3: 36 } }, [1]); plate(k, 4, 9, { y: 414, size: 25, hero: { 5: 30 } }, [1, 3]);
   const H = holder(); tag('صورة أرشيفية · العراق 2005', 24, 366, T0(k) + 0.4, H); cut(f, T1(k) - 0.1);
 }

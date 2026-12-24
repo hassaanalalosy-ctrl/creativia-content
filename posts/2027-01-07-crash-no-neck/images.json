@@ -1,0 +1,73 @@
+[
+{
+"name": "cb",
+"page": "Crash_Bandicoot",
+"site": "crashbandicoot.fandom.com",
+"n": 14
+},
+{
+"name": "cg",
+"page": "Crash_Bandicoot_(video_game)",
+"site": "crashbandicoot.fandom.com",
+"n": 10
+},
+{
+"name": "ww",
+"page": "Willie_the_Wombat",
+"site": "crashbandicoot.fandom.com",
+"n": 6
+},
+{
+"name": "cw",
+"page": "Crash_Bandicoot_(character)",
+"n": 6
+},
+{
+"name": "cv",
+"page": "Crash_Bandicoot_(video_game)",
+"n": 6
+},
+{
+"name": "ban",
+"page": "Eastern_barred_bandicoot",
+"match": "jpe?g",
+"n": 3
+},
+{
+"name": "wom",
+"page": "Common_wombat",
+"match": "jpe?g",
+"n": 4
+},
+{
+"name": "ps",
+"wiki": "PlayStation_(console)"
+},
+{
+"name": "crt",
+"search": "CRT television 1990s",
+"site": "commons.wikimedia.org",
+"n": 4
+},
+{
+"name": "son",
+"page": "Sonic_the_Hedgehog_(character)",
+"n": 2
+},
+{
+"name": "mar",
+"page": "Mario",
+"n": 2
+},
+{
+"name": "gav",
+"page": "Andy_Gavin",
+"n": 2
+},
+{
+"name": "cs",
+"search": "Crash Bandicoot 1996 gameplay",
+"site": "crashbandicoot.fandom.com",
+"n": 10
+}
+]

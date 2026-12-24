@@ -1,0 +1,71 @@
+[
+{
+"name": "nt",
+"page": "Nokia_tune",
+"n": 4
+},
+{
+"name": "tar",
+"page": "Francisco_Tárrega",
+"match": "jpe?g|png",
+"n": 5
+},
+{
+"name": "n33",
+"page": "Nokia_3310",
+"n": 4
+},
+{
+"name": "n21",
+"page": "Nokia_2110",
+"n": 3
+},
+{
+"name": "n10",
+"page": "Nokia_1011",
+"n": 3
+},
+{
+"name": "n11",
+"wiki": "Nokia_1100"
+},
+{
+"name": "chop",
+"wiki": "Frédéric_Chopin"
+},
+{
+"name": "nc",
+"cat": "Category:Nokia 3310",
+"n": 8
+},
+{
+"name": "git",
+"search": "Antonio de Torres guitar",
+"site": "commons.wikimedia.org",
+"n": 4
+},
+{
+"name": "key",
+"search": "telegraph key morse",
+"site": "commons.wikimedia.org",
+"n": 4
+},
+{
+"name": "conn",
+"search": "Nokia Connecting People logo",
+"site": "commons.wikimedia.org",
+"n": 4
+},
+{
+"name": "ip",
+"search": "iPhone 2007 first generation",
+"site": "commons.wikimedia.org",
+"n": 3
+},
+{
+"name": "sam",
+"search": "Samsung SGH E250",
+"site": "commons.wikimedia.org",
+"n": 3
+}
+]

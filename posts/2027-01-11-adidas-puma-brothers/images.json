@@ -1,0 +1,61 @@
+[
+{
+"name": "d",
+"page": "Dassler_brothers_feud",
+"n": 10
+},
+{
+"name": "a",
+"page": "Adidas",
+"n": 12
+},
+{
+"name": "p",
+"page": "Puma_(brand)",
+"n": 12
+},
+{
+"name": "h",
+"page": "Herzogenaurach",
+"match": "jpe?g",
+"n": 8
+},
+{
+"name": "ad",
+"page": "Adolf_Dassler",
+"n": 6
+},
+{
+"name": "rd",
+"page": "Rudolf_Dassler",
+"n": 6
+},
+{
+"name": "pele",
+"page": "Pelé",
+"match": "jpe?g",
+"n": 12
+},
+{
+"name": "k",
+"page": "Karhu_(sports_brand)",
+"n": 5
+},
+{
+"name": "cat",
+"cat": "Category:Dassler family",
+"n": 8
+},
+{
+"name": "sam",
+"search": "Adidas Samba shoe",
+"site": "commons.wikimedia.org",
+"n": 3
+},
+{
+"name": "sue",
+"search": "Puma Suede shoe",
+"site": "commons.wikimedia.org",
+"n": 3
+}
+]

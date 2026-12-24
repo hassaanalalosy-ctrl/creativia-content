@@ -24,14 +24,14 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 0 · HOOK — today's yellow shirt, then the forgotten white one =====
 {
   const k = 0; tg(k, 0.0);
-  const f = full('match', 0, T1(k) + 0.3, { x: 0.71, y: 0.55, z: 1.9, cx: 200, cy: 300, shade: 0.3 });
+  const f = full('match', 0, T1(k) + 0.3, { x: 0.52, y: 0.5, z: 1.8, cx: 180, cy: 300, shade: 0.3 });
   camTo(f, 0, { z: 2.1 }, W(k, 4).s, 'power1.out');
   camTo(f, W(k, 4).s - 0.1, { z: 1.4, shade: 0.72 }, 0.8, 'power3.inOut');
   plate(k, 0, 3, { y: 124, size: 29, hero: { 3: 38 } }, [1]);
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX);
-  const s = pic('shirt50', 96, 222, 168, H); enter(s, W(k, 4).s - 0.1, { x: 120, opacity: 0, rotation: 8 }, 0.6); cue(W(k, 4).s, 'whoosh-soft', 0.35);
+  const s = pic('shirt50', 100, 240, 160, H); enter(s, W(k, 4).s - 0.1, { x: 120, opacity: 0, rotation: 8 }, 0.6); cue(W(k, 4).s, 'whoosh-soft', 0.35);
   tl.to(s, { rotation: -2, duration: 1.4, ease: 'sine.inOut' }, W(k, 5).s);
-  plate(k, 4, 7, { y: 432, size: 27, hero: { 7: 38 } });
+  plate(k, 4, 7, { y: 432, size: 27, hero: { 7: 38 } }, [1]);
   cue(W(k, 7).s, 'impact', 0.45);
   cut(f, T1(k) - 0.1);
 }
@@ -61,12 +61,12 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 3 · Brazil only needs a draw — and scores first =====
 {
   const k = 3, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
-  const board = el('div', 'card', '', 'position:absolute;left:30px;top:224px;width:300px;height:116px;border-radius:18px;background:rgba(255,255,255,0.07);outline:1px solid rgba(255,255,255,0.18)', g);
+  const board = el('div', 'card holder', '', 'position:absolute;left:30px;top:224px;width:300px;height:116px;border-radius:18px;background:rgba(255,255,255,0.07);outline:1px solid rgba(255,255,255,0.18)', g);
   enter(board, T0(k) + 0.05, { y: 40, opacity: 0, scale: 0.9 }, 0.5);
-  const br = pic('flagbr', 226, 250, 84, g, { h: 59 }); const uy = pic('flaguy', 50, 250, 84, g, { h: 59 });
+  const br = pic('flagbr', 202, 30, 80, board, { h: 56 }); const uy = pic('flaguy', 18, 30, 80, board, { h: 56 });
   enter(br, T0(k) + 0.2, { x: 40, opacity: 0 }, 0.45); enter(uy, T0(k) + 0.3, { x: -40, opacity: 0 }, 0.45);
-  const sb = el('div', 'solo hero', '<span class="wi" dir="ltr">0</span>', 'left:180px;width:30px;text-align:center;top:250px;font-size:46px', g);
-  const su = el('div', 'solo', '<span class="wi" dir="ltr">0</span>', 'left:150px;width:30px;text-align:center;top:250px;font-size:46px;color:#EFF7F1', g);
+  const sb = el('div', 'solo hero', '<span class="wi" dir="ltr">0</span>', 'left:156px;width:30px;text-align:center;top:28px;font-size:46px', board);
+  const su = el('div', 'solo', '<span class="wi" dir="ltr">0</span>', 'left:114px;width:30px;text-align:center;top:28px;font-size:46px;color:#EFF7F1', board);
   fade(sb, T0(k) + 0.35); fade(su, T0(k) + 0.35);
   tl.to(sb, { scale: 1.12, duration: 0.25, yoyo: true, repeat: 1 }, W(k, 3).s);
   count(sb, 0, 1, W(k, 6).s - 0.05, 0.2); tl.fromTo(sb, { scale: 1.8 }, { scale: 1, duration: 0.5, ease: 'back.out(2)', immediateRender: false }, W(k, 6).s - 0.05); cue(W(k, 6).s, 'impact', 0.5);
@@ -77,12 +77,12 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 4 · Uruguay turns it around: 2-1 (Ghiggia's goal, full screen) =====
 {
   const k = 4; tg(k);
-  const f = full('goal', T0(k) - 0.2, T1(k) + 0.3, { x: 0.6, y: 0.5, z: 1.0, cx: 180, cy: 300, shade: 0.5 });
+  const f = full('goal', T0(k) - 0.2, T1(k) + 0.3, { x: 0.78, y: 0.5, z: 1.3, cx: 180, cy: 300, shade: 0.58 });
   clipIn(f, T0(k) - 0.2, [60, 220, 240, 180, 14], 0.6);
-  camTo(f, T0(k) + 0.4, { x: 0.82, y: 0.55, z: 1.5 }, T1(k) - T0(k), 'power1.inOut');
+  camTo(f, T0(k) + 0.4, { x: 0.84, y: 0.55, z: 1.6 }, T1(k) - T0(k), 'power1.inOut');
   plate(k, 0, 2, { y: 124, size: 29, hero: { 1: 36 } });
   const H = el('div', 'holder', '', 'position:absolute;inset:0', TX);
-  big('1 – 2', 250, W(k, 4).s - 0.1, 64, H, UYB); cue(W(k, 4).s, 'impact', 0.55);
+  big('2 – 1', 250, W(k, 4).s - 0.1, 64, H, UYB); cue(W(k, 4).s, 'impact', 0.55);
   plate(k, 3, 5, { y: 432, size: 28, hero: { 4: 36, 5: 36 } });
   tl.to(f.L, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1, UYB);
 }
@@ -102,9 +102,9 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 6 · The white shirt is blamed: no flag colours =====
 {
   const k = 6, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = marks(g); tg(k);
-  const s = pic('shirt50', 160, 214, 176, g); enter(s, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
-  const fl = pic('flagbr', 24, 252, 100, g); enter(fl, W(k, 5).s - 0.1, { x: -50, opacity: 0 }, 0.45); cue(W(k, 5).s, 'pop', 0.35);
-  const ne = el('div', 'solo', '<span class="wi" dir="ltr" style="color:#FF5A5A">≠</span>', 'left:124px;width:36px;text-align:center;top:262px;font-size:40px', g);
+  const s = pic('shirt50', 162, 232, 160, g); enter(s, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5);
+  const fl = pic('flagbr', 16, 270, 92, g); enter(fl, W(k, 5).s - 0.1, { x: -50, opacity: 0 }, 0.45); cue(W(k, 5).s, 'pop', 0.35);
+  const ne = el('div', 'solo', '<span class="wi" dir="ltr" style="color:#FF5A5A">≠</span>', 'left:122px;width:28px;text-align:center;top:280px;font-size:40px', g);
   enter(ne, W(k, 6).s - 0.08, { scale: 2, opacity: 0 }, 0.4, 'back.out(1.8)'); cue(W(k, 6).s, 'impact', 0.45);
   tl.to(s, { x: -3, duration: 0.05, yoyo: true, repeat: 5 }, W(k, 0).s + 0.1);
   say(k, 0, 2, { y: 124, size: 29, hero: { 2: 36 } });
@@ -124,7 +124,7 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 8 · The rule: the four colours of the flag =====
 {
   const k = 8, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
-  const fl = pic('flagbr', 110, 196, 140, g); enter(fl, W(k, 3).s - 0.1, { y: -30, opacity: 0 }, 0.5);
+  const fl = pic('flagbr', 110, 196, 140, g); enter(fl, T0(k) + 0.1, { y: -30, opacity: 0 }, 0.5);
   [BGR, YEL, BBL, '#FFFFFF'].forEach((c, i) => { const d = el('div', 'tile', '', 'position:absolute;top:318px;left:' + (262 - i * 64) + 'px;width:46px;height:46px;border-radius:50%;background:' + c + ';box-shadow:0 8px 20px rgba(0,0,0,0.45)', g); const t = W(k, 4).s + i * 0.22; enter(d, t, { scale: 0, opacity: 0 }, 0.45, 'back.out(2)'); cue(t, 'pop', 0.3); });
   say(k, 0, 2, { y: 124, size: 28, hero: { 0: 34 } });
   say(k, 3, 5, { y: 432, size: 28, hero: { 5: 36 } });
@@ -152,9 +152,9 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 10 · Aldyr Schlee's design: yellow, green trim, blue shorts =====
 {
   const k = 10, g = group(T0(k) - 0.1, T1(k) + 0.1), sv = marks(g); tg(k);
-  const p = pic('shirt58', 150, 196, 176, g, { h: 216, pos: '50% 8%' }); enter(p, W(k, 3).s - 0.1, { x: 60, opacity: 0 }, 0.55); cue(W(k, 3).s, 'pop', 0.35); sweep(p, W(k, 5).s);
-  tag('Aldyr Garcia Schlee', 24, 200, W(k, 1).s, g, { ltr: true });
-  bracket(sv, 196, 192, 94, 58, W(k, 6).s, { color: MINT, width: 3 });
+  const p = pic('shirt58', 176, 200, 150, g, { h: 190, pos: '50% 8%' }); enter(p, W(k, 3).s - 0.1, { x: 60, opacity: 0 }, 0.55); cue(W(k, 3).s, 'pop', 0.35); sweep(p, W(k, 5).s);
+  tag('Aldyr Schlee', 16, 206, W(k, 1).s, g, { ltr: true });
+  bracket(sv, 206, 194, 90, 54, W(k, 6).s, { color: MINT, width: 3 });
   const sh = svgBox('<path d="M4 2 H44 L46 30 L28 30 L24 14 L20 30 L2 30 Z" fill="' + BBL + '" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>', 50, 300, 56, 40, g, '0 0 48 32');
   enter(sh, W(k, 8).s - 0.1, { x: -40, opacity: 0 }, 0.45); cue(W(k, 8).s, 'pop', 0.3);
   say(k, 0, 2, { y: 124, size: 30, hero: { 1: 36, 2: 36 } });
@@ -164,7 +164,7 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 11 · TWIST — Aldyr supports Uruguay =====
 {
   const k = 11, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
-  const fl = pic('flaguy', 70, 220, 220, g); enter(fl, W(k, 3).s - 0.12, { scale: 1.5, opacity: 0, filter: 'blur(10px)' }, 0.55, 'back.out(1.4)'); cue(W(k, 3).s, 'impact', 0.55);
+  const fl = pic('flaguy', 70, 220, 220, g); enter(fl, W(k, 2).s - 0.12, { scale: 1.5, opacity: 0, filter: 'blur(10px)' }, 0.55, 'back.out(1.4)'); cue(W(k, 3).s, 'impact', 0.55); tl.to(fl, { scale: 1.1, duration: 0.25, yoyo: true, repeat: 1 }, W(k, 4).s);
   tl.to(fl, { rotationY: 10, duration: 1, ease: 'sine.inOut', yoyo: true, repeat: 1 }, W(k, 4).s);
   say(k, 0, 1, { y: 124, size: 30, hero: { 1: 38 } });
   say(k, 2, 4, { y: 432, size: 29, hero: { 4: 36 } });
@@ -184,7 +184,7 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 // ===== 13 · Five World Cups in the yellow era — the five stars =====
 {
   const k = 13, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
-  const p = pic('cbf', 124, 190, 112, g, { fit: 'contain', css: 'background:#0B1410' }); enter(p, T0(k) + 0.05, { y: 40, opacity: 0 }, 0.55);
+  const p = pic('cbf', 128, 204, 104, g, { fit: 'contain', css: 'background:#0B1410' }); enter(p, T0(k) + 0.05, { y: 40, opacity: 0 }, 0.55);
   const n = el('div', 'solo hero', '<span class="wi" dir="ltr">0</span>', 'left:254px;width:80px;text-align:center;top:250px;font-size:64px', g);
   enter(n, W(k, 6).s - 0.1, { scale: 1.6, opacity: 0 }, 0.4); count(n, 0, 5, W(k, 6).s, 0.7, v => Math.round(v) + '×'); cue(W(k, 6).s, 'impact', 0.5);
   tl.to(p, { scale: 1.08, duration: 0.3, yoyo: true, repeat: 1, ease: 'power2.out' }, W(k, 6).s + 0.1);
@@ -196,8 +196,8 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 {
   const k = 14; tg(k);
   const f = full('match', T0(k) - 0.25, T1(k) + 0.3, { x: 0.5, y: 0.45, z: 1.0, cx: 180, cy: 300, shade: 0.6 });
-  iris(f, T0(k) - 0.25, 180, 300, 0.8); camTo(f, T0(k), { x: 0.71, y: 0.55, z: 2.0, shade: 0.45 }, T1(k) - T0(k), 'power1.inOut'); cue(T0(k), 'riser', 0.3);
-  plate(k, 0, 4, { y: 124, size: 26, hero: { 2: 32 } });
+  iris(f, T0(k) - 0.25, 180, 300, 0.8); camTo(f, T0(k), { x: 0.52, y: 0.5, z: 1.9, shade: 0.45 }, T1(k) - T0(k), 'power1.inOut'); cue(T0(k), 'riser', 0.3);
+  plate(k, 0, 4, { y: 124, size: 26, hero: { 2: 32 } }, [2]);
   plate(k, 5, 8, { y: 432, size: 28, hero: { 8: 36 } });
   cue(W(k, 8).s, 'impact', 0.5);
   cut(f, T1(k) - 0.1);

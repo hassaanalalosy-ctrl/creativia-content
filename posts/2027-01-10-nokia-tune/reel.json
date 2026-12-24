@@ -17,7 +17,18 @@
   "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/",
   "https://www.gsmarena.com/counterclockwise_nokia_tune_iphone_marimba_and_the_popularity_of_ringtones-news-25264.php"
  ],
- "images": {},
+ "images": {
+  "close": "posts/2027-01-10-nokia-tune/img/x_close.jpg",
+  "cover": "posts/2027-01-10-nokia-tune/img/x_cover.jpg",
+  "guitar": "posts/2027-01-10-nokia-tune/img/x_guitar.jpg",
+  "logo": "posts/2027-01-10-nokia-tune/img/x_logo.png",
+  "n1011": "posts/2027-01-10-nokia-tune/img/x_n1011.jpg",
+  "n2110": "posts/2027-01-10-nokia-tune/img/x_n2110.jpg",
+  "n2110s": "posts/2027-01-10-nokia-tune/img/x_n2110s.jpg",
+  "phone": "posts/2027-01-10-nokia-tune/img/x_phone.png",
+  "tarrega": "posts/2027-01-10-nokia-tune/img/x_tarrega.jpg",
+  "se": "posts/2027-01-10-nokia-tune/img/x_se.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

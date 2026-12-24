@@ -16,7 +16,19 @@
   "https://www.irishexaminer.com/sport/soccer/arid-20139129.html",
   "https://www.sportskeeda.com/football/from-unicef-rakuten-how-fc-barcelona-sold-soul"
  ],
- "images": {},
+ "images": {
+  "blank": "posts/2027-01-24-barcelona-unicef-shirt/img/x_blank.jpg",
+  "old1": "posts/2027-01-24-barcelona-unicef-shirt/img/x_old1.jpg",
+  "old2": "posts/2027-01-24-barcelona-unicef-shirt/img/x_old2.jpg",
+  "old3": "posts/2027-01-24-barcelona-unicef-shirt/img/x_old3.jpg",
+  "old4": "posts/2027-01-24-barcelona-unicef-shirt/img/x_old4.jpg",
+  "unicef": "posts/2027-01-24-barcelona-unicef-shirt/img/x_unicef.jpg",
+  "mes": "posts/2027-01-24-barcelona-unicef-shirt/img/x_mes.jpg",
+  "messi": "posts/2027-01-24-barcelona-unicef-shirt/img/x_messi.jpg",
+  "qatar": "posts/2027-01-24-barcelona-unicef-shirt/img/x_qatar.jpg",
+  "unicefc": "posts/2027-01-24-barcelona-unicef-shirt/img/x_unicefc.jpg",
+  "qatarc": "posts/2027-01-24-barcelona-unicef-shirt/img/x_qatarc.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

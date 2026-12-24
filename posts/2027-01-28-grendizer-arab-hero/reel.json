@@ -16,7 +16,19 @@
   "https://www.animenewsnetwork.com/interest/2022-12-16/life-size-grendizer-in-saudi-arabia-unveiled-as-world-largest-metal-statue/.192974",
   "https://www.mutualimages-journal.org/index.php/mi/article/download/9-2/69"
  ],
- "images": {},
+ "images": {
+  "hero": "posts/2027-01-28-grendizer-arab-hero/img/x_hero.jpg",
+  "grfly": "posts/2027-01-28-grendizer-arab-hero/img/x_grfly.jpg",
+  "mz": "posts/2027-01-28-grendizer-arab-hero/img/x_mz.jpg",
+  "beirut": "posts/2027-01-28-grendizer-arab-hero/img/x_beirut.jpg",
+  "beirut2": "posts/2027-01-28-grendizer-arab-hero/img/x_beirut2.jpg",
+  "duke": "posts/2027-01-28-grendizer-arab-hero/img/x_duke.jpg",
+  "vega": "posts/2027-01-28-grendizer-arab-hero/img/x_vega.jpg",
+  "tv": "posts/2027-01-28-grendizer-arab-hero/img/x_tv.jpg",
+  "manga": "posts/2027-01-28-grendizer-arab-hero/img/x_manga.jpg",
+  "gu": "posts/2027-01-28-grendizer-arab-hero/img/x_gu.jpg",
+  "grman": "posts/2027-01-28-grendizer-arab-hero/img/x_grman.png"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

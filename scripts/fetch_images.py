@@ -3,11 +3,13 @@ Reads posts/<id>/images.json: a list of entries, each with "name" and one of
   {"wiki": "Page_title"}                      -> the page's main image on English Wikipedia
   {"file": "File:Name.jpg", "site": "en.wikipedia.org"} -> one file page (any MediaWiki site)
   {"search": "query", "site": "gta.fandom.com", "n": 4}   -> top n File: search hits, saved as name-1..n
+  {"page": "Page_title", "site": "...", "match": "regex", "n": 5}  -> images used on a wiki page (file name filtered by regex)
+  {"cat": "Category:Name", "site": "commons.wikimedia.org", "match": "regex", "n": 5} -> files of a category
   {"url": "https://..."}                     -> direct download
 Writes posts/<id>/img/index.json with what was saved and where it came from.
 Usage: python3 scripts/fetch_images.py <post-id>
 """
-import json, os, re, sys, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 LAST_META = {}
 MAX_WIDTH = 2400  # ask MediaWiki for a resized copy, not the original
@@ -18,8 +20,16 @@ UA = {"User-Agent": "CreativiaBot/1.0 (https://instagram.com/creativia.mag)"}
 
 def get(url):
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read(), r.headers.get("content-type", "")
+    for i in range(5):  # Wikimedia answers 429 when asked too fast: wait as told, then try again
+        try:
+            time.sleep(0.4)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read(), r.headers.get("content-type", "")
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or i == 4:
+                raise
+            ra = e.headers.get("Retry-After", "")
+            time.sleep(min(60, int(ra) if ra.isdigit() else 5 * (i + 1)))
 
 
 def api(site, **params):
@@ -91,9 +101,24 @@ def main():
                     save(out, name, url, index, "https://%s/wiki/%s" % (site, e["file"]))
                 else:
                     print("file not found", e["file"])
+            elif "page" in e or "cat" in e:
+                site = e.get("site", "en.wikipedia.org" if "page" in e else "commons.wikimedia.org")
+                if "page" in e:
+                    q = api(site, action="query", titles=e["page"], prop="images", imlimit=500, redirects=1)
+                    files = [x["title"] for x in (q.get("query", {}).get("pages") or [{}])[0].get("images", [])]
+                else:
+                    q = api(site, action="query", list="categorymembers", cmtitle=e["cat"], cmtype="file", cmlimit=500)
+                    files = [x["title"] for x in q.get("query", {}).get("categorymembers", [])]
+                files = [t for t in files if re.search(e.get("match", r"\.(jpe?g|png|webp|svg)$"), t, re.I)]
+                print(name, len(files), "files", files[:30], q.get("error", ""))
+                for i, t in enumerate(files[:e.get("n", 4)], 1):
+                    url = file_url(site, t)
+                    if url:
+                        save(out, "%s-%d" % (name, i), url, index, "https://%s/wiki/%s" % (site, t))
             elif "search" in e:
                 site = e.get("site", "en.wikipedia.org")
                 q = api(site, action="query", list="search", srsearch=e["search"], srnamespace=6, srlimit=e.get("n", 4))
+                print(name, "hits", len(q.get("query", {}).get("search", [])), q.get("error", ""))
                 for i, hit in enumerate(q.get("query", {}).get("search", []), 1):
                     url = file_url(site, hit["title"])
                     if url:

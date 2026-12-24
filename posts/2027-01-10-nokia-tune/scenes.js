@@ -88,7 +88,7 @@ const rings = (g, x, y, t, n, gap) => { for (let i = 0; i < n; i++) { const r = 
 const mor = [[0, 1], [2, 1], [4, 1], [8, 3], [12, 3], [18, 1], [20, 1], [22, 1]];
 {
   const k = 9, g = G(k); tg(k); const p = im('phone', 136, 200, 86, g); enter(p, T0(k) + 0.05, { y: 60, opacity: 0 }, 0.5); const e = div('left:234px;top:210px;width:66px;height:46px;border-radius:8px;background:#EFF7F1', g, '<svg width="66" height="46" viewBox="0 0 66 46"><path d="M4 5L33 27L62 5" fill="none" stroke="#1B6B41" stroke-width="5" stroke-linejoin="round"/></svg>'); enter(e, W(k, 4).s - 0.05, { scale: 0, opacity: 0 }, 0.45, 'back.out(1.9)');
-  const t0 = W(k, 5).e + 0.3; cue(t0, 'morse-sms', 0.6); mor.forEach(([a, d]) => { tl.to(e, { scale: 1.22, backgroundColor: '#FFD84A', duration: 0.04 }, t0 + a * 0.1); tl.to(e, { scale: 1, backgroundColor: '#EFF7F1', duration: 0.05 }, t0 + (a + d) * 0.1); }); buzz(p, t0, 2.4);
+  const t0 = W(k, 5).e + 0.3; cue(t0, 'morse-sms', 0.3); mor.forEach(([a, d]) => { tl.to(e, { scale: 1.22, backgroundColor: '#FFD84A', duration: 0.04 }, t0 + a * 0.1); tl.to(e, { scale: 1, backgroundColor: '#EFF7F1', duration: 0.05 }, t0 + (a + d) * 0.1); }); buzz(p, t0, 2.4);
   mor.forEach(([a, d], i) => { const x = 62 + a * 10.6, q = div('left:' + x + 'px;top:418px;width:' + d * 10.6 + 'px;height:10.6px;border-radius:6px;background:#FFD84A', g); fade(q, t0 + a * 0.1, 0.05); });
   say(k, 0, 2, { y: 122, size: 32, hero: { 1: 40 } }); say(k, 3, 5, { y: 458, size: 31, hero: { 5: 42 } }); end(k, g, 'whip');
 }

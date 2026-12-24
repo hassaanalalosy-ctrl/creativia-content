@@ -91,12 +91,12 @@ const TV = (x, y, w, g) => { const h = w * 0.76, b = div('left:' + x + 'px;top:'
 }
 // ===== 9 · Dark gloves keep the hands visible =====
 {
-  const k = 9, g = G(k); tg(k); const c = im('crash', 100, 200, 134, g); enter(c, T0(k) + 0.02, { scale: 0.8, opacity: 0 }, 0.4); const sv = marks(g); [[118, 324], [218, 346]].forEach(([x, y], i) => { path(sv, 'M' + (x + 26) + ' ' + y + 'A26 26 0 1 1 ' + (x + 25.9) + ' ' + (y - 1), W(k, 1).s - 0.1 + i * 0.2, 0.4, { color: YEL, width: 5 }); cue(W(k, 1).s + i * 0.2, 'pop', 0.4); }); tl.to(c, { filter: 'brightness(1.12)', duration: 0.3 }, W(k, 3).s);
+  const k = 9, g = G(k); tg(k); const c = im('crash', 100, 200, 134, g); enter(c, T0(k) + 0.02, { scale: 0.8, opacity: 0 }, 0.4); const sv = marks(g); [[118, 324], [218, 346]].forEach(([x, y], i) => { path(sv, 'M' + (x + 26) + ' ' + y + 'A26 26 0 1 1 ' + (x + 25.9) + ' ' + (y - 1), W(k, 1).s - 0.1 + i * 0.2, 0.4, { color: YEL, width: 5 }); cue(W(k, 1).s + i * 0.2, 'pop', 0.4); });
   say(k, 0, 1, { y: 122, size: 31, hero: { 0: 38, 1: 38 } }); say(k, 2, 7, { y: 444, size: 27, hero: { 3: 34, 5: 34 } }); end(k, g, 'flash');
 }
 // ===== 10 · Short trousers: the ankles flickered =====
 {
-  const k = 10, g = G(k); tg(k); const c = im('legs', 86, 206, 188, g); c.querySelector('img').style.cssText += PX; enter(c, T0(k) + 0.02, { y: 60, opacity: 0 }, 0.45); const fl = div('left:0;right:0;top:70%;height:14%;background:repeating-linear-gradient(90deg,rgba(255,255,255,0.9) 0 6px,rgba(255,122,26,0.9) 6px 12px);mix-blend-mode:screen', c); tl.set(fl, { opacity: 0 }, 0); for (let i = 0; i < 10; i++) tl.set(fl, { opacity: i % 2 ? 0 : 0.55 }, W(k, 4).s + i * 0.1); cue(W(k, 6).s, 'tick', 0.5);
+  const k = 10, g = G(k); tg(k); const c = im('legs', 86, 206, 188, g); c.querySelector('img').style.cssText += PX; enter(c, T0(k) + 0.02, { y: 60, opacity: 0 }, 0.45); const fl = div('inset:0', c, [[28, 17], [57, 19]].map(q => '<div style="position:absolute;left:' + q[0] + '%;width:' + q[1] + '%;top:70.5%;height:9%;background:#FFF3DC"></div>').join('')); tl.set(fl, { opacity: 0 }, 0); for (let i = 0; i < 10; i++) tl.set(fl, { opacity: i % 2 ? 0 : 0.8 }, W(k, 4).s + i * 0.1); cue(W(k, 6).s, 'tick', 0.5);
   say(k, 0, 2, { y: 122, size: 30, hero: { 1: 36, 2: 36 } }); say(k, 3, 7, { y: 440, size: 28, hero: { 6: 36 } }); end(k, g, 'whip');
 }
 // ===== 11 · PAYOFF =====

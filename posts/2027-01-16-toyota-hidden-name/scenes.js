@@ -107,7 +107,7 @@ const six = (g, y, sz, gap) => { const wd = 'TOYOTA', w = 46, x0 = 180 - (6 * w 
 }
 // ===== 13 · Toyota or Nissan? =====
 {
-  const k = 13, g = G(k); tg(k); const a = pic('hilux', 40, 204, 280, g, { h: 116 }), b = pic('patrol', 40, 386, 280, g, { h: 118 }); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, T0(k) + 0.15, { x: -80, opacity: 0 }, 0.5); [[a, 2], [b, 5]].forEach(([n, i]) => { tl.to(n, { filter: 'brightness(1.25)', duration: 0.25, yoyo: true, repeat: 1 }, W(k, i).s); cue(W(k, i).s, 'pop', 0.35); });
+  const k = 13, g = G(k); tg(k); const a = pic('hilux', 40, 204, 280, g, { h: 116 }), b = pic('patrol', 40, 386, 280, g, { h: 118 }); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, T0(k) + 0.15, { x: -80, opacity: 0 }, 0.5); [[a, 2], [b, 5]].forEach(([n, i]) => { tl.fromTo(n, { filter: 'brightness(1)' }, { filter: 'brightness(1.25)', duration: 0.25, yoyo: true, repeat: 1, immediateRender: false }, W(k, i).s); cue(W(k, i).s, 'pop', 0.35); });
   word('تويوتا', 0, 338, 26, W(k, 2).s, { kash: false, hero: false, css: 'left:0;right:0;text-align:center;color:#2EE86B', from: 1.4 }); word('نيسان', 0, 524, 26, W(k, 5).s, { kash: false, hero: false, css: 'left:0;right:0;text-align:center;color:#FFD84A', from: 1.4 }); say(k, 0, 5, { y: 114, size: 25 }); lastOut(k, g);
 }
 endCard();

@@ -104,7 +104,7 @@ const YB = '#F8D12E';
 }
 // ===== 13 · R9 or CR7? =====
 {
-  const k = 13, g = G(k); tg(k); const a = pic('young', 192, 204, 144, g, { h: 200 }), b = pic('cr', 24, 204, 144, g, { h: 200, pos: '50% 12%' }); enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5); enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5); [[a, 1], [b, 4]].forEach(([n, i]) => { tl.to(n, { filter: 'brightness(1.25)', duration: 0.25, yoyo: true, repeat: 1 }, W(k, i).s); cue(W(k, i).s, 'pop', 0.35); });
+  const k = 13, g = G(k); tg(k); const a = pic('young', 192, 204, 144, g, { h: 200 }), b = pic('cr', 24, 204, 144, g, { h: 200, pos: '50% 12%' }); enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5); enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5); [[a, 1], [b, 4]].forEach(([n, i]) => { tl.fromTo(n, { filter: 'brightness(1)' }, { filter: 'brightness(1.25)', duration: 0.25, yoyo: true, repeat: 1, immediateRender: false }, W(k, i).s); cue(W(k, i).s, 'pop', 0.35); });
   word('البرازيلي', 0, 430, 28, W(k, 2).s, { kash: false, hero: false, css: 'left:192px;width:144px;text-align:center;color:' + YB, from: 1.2 }); word('كريستيانو', 0, 430, 28, W(k, 4).s, { kash: false, hero: false, css: 'left:24px;width:144px;text-align:center;color:#FF7A7A', from: 1.2 }); say(k, 0, 4, { y: 110, size: 25 }); lastOut(k, g);
 }
 endCard();

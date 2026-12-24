@@ -159,3 +159,5 @@ Reference: a story reel where every line has a picture or a diagram that SHOWS w
 - Keep some ORIGINAL SOUND (owner, 25 Nov 2026): `play(..., {until: <end time>, audio: 0.2-0.6})` mixes the clip's own audio under the voice (our music dips while it plays). Use ~0.5 for films/music, ~0.2 for interviews (speech fights the voice), 0 for silent use.
 - Owner's video route today: he downloads YouTube clips with a Telegram downloader bot and sends them in the chat; store them trimmed in `posts/<id>/vid/` (720p-1080p, keep audio). Dailymotion links work directly in the `fetch-videos` workflow.
 - Credit the footage owner on screen and in the caption.
+
+- **Never `tl.to(node, { filter: "brightness(...)" })` on a node without a brightness filter:** it starts from black and flickers. Use `tl.fromTo(node, { filter: "brightness(1)" }, …)` (found 25 Dec 2026).

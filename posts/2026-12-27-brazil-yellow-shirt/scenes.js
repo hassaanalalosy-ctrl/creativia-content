@@ -115,6 +115,8 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
 {
   const k = 7, g = group(T0(k) - 0.1, T1(k) + 0.1); tg(k);
   const n = year('1953', 140, T0(k) + 0.1, 64, { out: W(k, 5).s - 0.3 }); count(n, 1950, 1953, T0(k) + 0.2, 0.9);
+  tl.to(n, { scale: 1.12, y: 40, duration: W(k, 5).s - T0(k) - 1.2, ease: 'sine.inOut' }, T0(k) + 0.9);
+  const sh0 = svgBox(SHIRT('#FFFFFF', '#2A5DB0'), 145, 250, 70, 70, g, '0 0 40 40'); enter(sh0, T0(k) + 1.0, { scale: 0.3, opacity: 0 }, 0.5, 'back.out(1.6)'); tl.to(sh0, { rotation: 8, duration: 0.6, yoyo: true, repeat: 3, ease: 'sine.inOut' }, T0(k) + 1.5); tl.to(sh0, { opacity: 0, scale: 0.4, duration: 0.3 }, W(k, 5).s - 0.35);
   [[34, 214, -7], [190, 222, 6], [112, 262, -1]].forEach(([x, y, r], i) => { const p = svgBox(NEWS, x, y, 136, 100, g, '0 0 150 110'); const t = W(k, 5).s - 0.1 + i * 0.16; tl.fromTo(p, { y: -140, opacity: 0, rotation: r * 3 }, { y: 0, opacity: 1, rotation: r, duration: 0.5, ease: 'back.out(1.3)', immediateRender: true }, t); cue(t + 0.3, 'tick', 0.3); });
   const sh = svgBox(SHIRT('#FFFFFF', '#9BFFC2'), 150, 150, 60, 60, g, '0 0 40 40'); enter(sh, W(k, 8).s - 0.1, { scale: 0.2, opacity: 0, rotation: -30 }, 0.5, 'back.out(1.8)'); cue(W(k, 8).s, 'pop', 0.35);
   tag('Correio da Manhã', 0, 380, W(k, 5).s + 0.3, g, { ltr: true, css: 'left:0;right:0;margin:auto;width:max-content' });
@@ -177,7 +179,7 @@ const ARG = '<rect width="150" height="96" rx="4" fill="#FFFFFF"/><rect width="1
   iris(f, T0(k) - 0.25, 180, 300, 0.75);
   camTo(f, T0(k), { x: 0.4, y: 0.4, z: 1.3, shade: 0.5 }, T1(k) - T0(k), 'power1.inOut');
   plate(k, 0, 5, { y: 124, size: 26, hero: { 1: 32 } }, [2]);
-  plate(k, 6, 9, { y: 432, size: 27, hero: { 9: 34 } });
+  plate(k, 6, 9, { y: 432, size: 27, hero: { 9: 34 } }, [1]);
   cue(W(k, 9).s, 'impact', 0.45);
   cut(f, T1(k) - 0.1);
 }

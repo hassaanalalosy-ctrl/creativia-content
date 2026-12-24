@@ -17,7 +17,16 @@
   "https://www.designrush.com/best-designs/logo/toyota",
   "https://www.slashgear.com/1724249/toyota-name-meaning/"
  ],
- "images": {},
+ "images": {
+  "grille": "posts/2027-01-16-toyota-hidden-name/img/x_grille.jpg",
+  "loom": "posts/2027-01-16-toyota-hidden-name/img/x_loom.jpg",
+  "sakichi": "posts/2027-01-16-toyota-hidden-name/img/x_sakichi.jpg",
+  "aa": "posts/2027-01-16-toyota-hidden-name/img/x_aa.jpg",
+  "celsior": "posts/2027-01-16-toyota-hidden-name/img/x_celsior.jpg",
+  "hilux": "posts/2027-01-16-toyota-hidden-name/img/x_hilux.jpg",
+  "patrol": "posts/2027-01-16-toyota-hidden-name/img/x_patrol.jpg",
+  "logo": "posts/2027-01-16-toyota-hidden-name/img/x_logo.png"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {
@@ -76,7 +85,7 @@
    "voice": "ومُتَناظِر مِن الجِّهتَين، حَتّى تِقراه صَحّ بمرايَة السَّيّارة!"
   },
   {
-   "say": "والحروف المخفية؟ تويوتا ذكرت حرف واحد بس: حرف T!",
+   "say": "والحروف المخفية؟ تويوتا ذكرت حرف واحد بس: حرف T",
    "dur": 2,
    "voice": "والحُروف المَخفِيّة؟ تويوتا ذِكرَت حَرِف واحِد بَس: حَرف التّي!"
   },

@@ -7,6 +7,7 @@ const RED = '#FF5A5A', YEL = '#FFD84A';
 const div = (css, parent, html) => el('div', '', html || '', 'position:absolute;' + css, parent);
 const holder = p => el('div', 'holder', '', 'position:absolute;inset:0', p || TX);
 const big = (text, y, t, size, parent, o) => { o = o || {}; const n = el('div', 'solo' + (o.plain ? '' : ' hero'), '<span class="wi" dir="ltr">' + esc(text) + '</span>', 'left:0;right:0;text-align:center;top:' + y + 'px;font-size:' + (size || 58) + 'px;' + (o.css || ''), parent || TX); tl.fromTo(n, { scale: 1.6, opacity: 0, filter: 'blur(12px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.5)', immediateRender: true }, t); if (o.out != null) out(n, o.out); return n; };
+const pill = n => { const s = (n.querySelector('.wi') || n).style; s.display = 'inline-block'; s.background = 'rgba(6,16,11,0.86)'; s.borderRadius = '18px'; s.padding = '0 18px'; s.lineHeight = '1.25'; return n; };
 const svgBox = (inner, x, y, w, h, parent, vb) => div('left:' + x + 'px;top:' + y + 'px;width:' + w + 'px;height:' + h + 'px', parent, '<svg width="' + w + '" height="' + h + '" viewBox="' + (vb || ('0 0 ' + w + ' ' + h)) + '" style="overflow:visible;display:block">' + inner + '</svg>');
 const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); if (how === 'flash') flash(T1(k) - 0.1, color); else whip(T1(k) - 0.1); };
 const cut = (f, t) => { fadeOut(f.L, t, 0.3); whip(t); };
@@ -51,7 +52,7 @@ const FL = '<rect width="120" height="80" fill="#fff"/><rect y="40" width="120" 
 }
 // ===== 4 · Behind the Iron Curtain =====
 {
-  const k = 4; tg(k); const f = shot('spring', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.65 }, { z: 1.2 }, { how: 'fade' }); const g = GT(k); for (let i = 0; i < 9; i++) { const b = div('left:' + (i * 41 - 2) + 'px;top:0;width:39px;height:640px;background:linear-gradient(90deg,#1A1F22,#3A4449 45%,#14181A);opacity:0.9', g); tl.fromTo(b, { y: -660 }, { y: -430, duration: 0.6, ease: 'bounce.out', immediateRender: true }, W(k, 3).s - 0.1 + Math.abs(i - 4) * 0.04); } cue(W(k, 3).s + 0.2, 'impact', 0.5);
+  const k = 4; tg(k); const f = shot('spring', k, { x: 0.28, y: 0.5, z: 1.0, shade: 0.55 }, { x: 0.42, z: 1.12 }, { how: 'fade' }); const g = GT(k); for (let i = 0; i < 9; i++) { const b = div('left:' + (i * 41 - 2) + 'px;top:0;width:39px;height:640px;background:linear-gradient(90deg,#1A1F22,#3A4449 45%,#14181A);opacity:0.9', g); tl.fromTo(b, { y: -660 }, { y: -430, duration: 0.6, ease: 'bounce.out', immediateRender: true }, W(k, 3).s - 0.1 + Math.abs(i - 4) * 0.04); } cue(W(k, 3).s + 0.2, 'impact', 0.5); tag('براغ، 1968', 24, 560, T0(k) + 0.3, g, { out: T1(k) - 0.4 });
   plate(k, 0, 3, { y: 250, size: 26, hero: { 2: 30, 3: 32 } }, [1, 2]); plate(k, 4, 6, { y: 432, size: 26, hero: { 5: 32, 6: 32 } }); cut(f, T1(k) - 0.1);
 }
 // ===== 5 · The animators had never seen the cartoon =====

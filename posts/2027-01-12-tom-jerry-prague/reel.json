@@ -27,7 +27,9 @@
   "dicky": "posts/2027-01-12-tom-jerry-prague/img/x_dicky.jpg",
   "collect": "posts/2027-01-12-tom-jerry-prague/img/x_collect.jpg",
   "deitch": "posts/2027-01-12-tom-jerry-prague/img/x_deitch.jpg",
-  "car": "posts/2027-01-12-tom-jerry-prague/img/x_odd.jpg"
+  "car": "posts/2027-01-12-tom-jerry-prague/img/x_odd.jpg",
+  "prague": "posts/2027-01-12-tom-jerry-prague/img/x_prague.jpg",
+  "spring": "posts/2027-01-12-tom-jerry-prague/img/x_spring.jpg"
  },
  "scenesFile": "scenes.js",
  "scenes": [

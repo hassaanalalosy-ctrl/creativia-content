@@ -7,6 +7,7 @@ const RED = '#FF5A5A', YEL = '#FFD84A';
 const div = (css, parent, html) => el('div', '', html || '', 'position:absolute;' + css, parent);
 const holder = p => el('div', 'holder', '', 'position:absolute;inset:0', p || TX);
 const big = (text, y, t, size, parent, o) => { o = o || {}; const n = el('div', 'solo' + (o.plain ? '' : ' hero'), '<span class="wi" dir="ltr">' + esc(text) + '</span>', 'left:0;right:0;text-align:center;top:' + y + 'px;font-size:' + (size || 58) + 'px;' + (o.css || ''), parent || TX); tl.fromTo(n, { scale: 1.6, opacity: 0, filter: 'blur(12px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.5)', immediateRender: true }, t); if (o.out != null) out(n, o.out); return n; };
+const pill = n => { const s = (n.querySelector('.wi') || n).style; s.display = 'inline-block'; s.background = 'rgba(6,16,11,0.86)'; s.borderRadius = '18px'; s.padding = '0 18px'; s.lineHeight = '1.25'; return n; };
 const svgBox = (inner, x, y, w, h, parent, vb) => div('left:' + x + 'px;top:' + y + 'px;width:' + w + 'px;height:' + h + 'px', parent, '<svg width="' + w + '" height="' + h + '" viewBox="' + (vb || ('0 0 ' + w + ' ' + h)) + '" style="overflow:visible;display:block">' + inner + '</svg>');
 const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); if (how === 'flash') flash(T1(k) - 0.1, color); else whip(T1(k) - 0.1); };
 const cut = (f, t) => { fadeOut(f.L, t, 0.3); whip(t); };
@@ -44,8 +45,8 @@ const BLU = '#1B3F8B', GAR = '#A50044';
 }
 // ===== 1 · 107 years =====
 {
-  const k = 1, g = G(k); tg(k); ['old1', 'old2', 'old3', 'old4'].forEach((n, i) => { const p = pic(n, 34 + (i % 2) * 10, 214 + (i % 3) * 5, 280, g, { h: 184 }), t = i ? W(k, 1 + i).s : T0(k) + 0.05; tl.fromTo(p, { y: -240, rotation: i % 2 ? 10 : -10, opacity: 0 }, { y: 0, rotation: i % 2 ? 2 : -2.5, opacity: 1, duration: 0.5, ease: 'back.out(1.1)', immediateRender: true }, t); cue(t + 0.3, 'pop', 0.3); });
-  const n = div('left:0;right:0;top:250px;text-align:center;direction:ltr;font-weight:800;font-size:110px;line-height:120px;color:#2EE86B;text-shadow:0 4px 30px #000,0 0 6px #000', g, '0'); fade(n, W(k, 4).s - 0.1); count(n, 0, 107, W(k, 4).s - 0.1, 1.2); cue(W(k, 6).s, 'impact', 0.4);
+  const k = 1, g = G(k); tg(k); ['old1', 'old2', 'old3', 'old4'].forEach((n, i) => { const p = pic(n, 34 + (i % 2) * 10, 214 + (i % 3) * 5, 280, g, { h: 184 }), t = i ? W(k, 1 + i).s : T0(k) + 0.05; tl.fromTo(p, { x: i % 2 ? 340 : -340, rotation: i % 2 ? 10 : -10, opacity: 0 }, { x: 0, rotation: i % 2 ? 2 : -2.5, opacity: 1, duration: 0.5, ease: 'back.out(1.1)', immediateRender: true }, t); cue(t + 0.3, 'pop', 0.3); });
+  const n = div('left:0;right:0;top:246px;text-align:center;direction:ltr;font-weight:800;font-size:96px;line-height:120px;color:#2EE86B', g, '<span class="wi">0</span>'); pill(n); fade(n, W(k, 4).s - 0.1); count(n, 0, 107, W(k, 4).s - 0.1, 1.2); cue(W(k, 6).s, 'impact', 0.4);
   say(k, 0, 2, { y: 124, size: 32, hero: { 0: 40, 1: 40 } }); say(k, 3, 8, { y: 436, size: 26, hero: { 6: 33 } }); end(k, g, 'whip');
 }
 // ===== 2 · Real Madrid sold theirs in 1982 =====
@@ -55,7 +56,7 @@ const BLU = '#1B3F8B', GAR = '#A50044';
 }
 // ===== 3 · 2006: UNICEF =====
 {
-  const k = 3; tg(k); const f = shot('unicef', k, { x: 0.5, y: 0.35, z: 1.0, shade: 0.35 }, null); camTo(f, T0(k), { z: 1.1 }, W(k, 5).s - T0(k), 'none'); camTo(f, W(k, 5).s, { x: 0.5, y: 0.83, z: 1.75 }, 1.2, 'power3.inOut'); cue(W(k, 5).s, 'whoosh-soft', 0.4); const H = holder(), n = big('2006', 232, W(k, 1).s, 72, H, { out: W(k, 5).s - 0.1 }); count(n, 1990, 2006, W(k, 1).s, 0.9);
+  const k = 3; tg(k); const f = shot('unicef', k, { x: 0.5, y: 0.35, z: 1.0, shade: 0.35 }, null); camTo(f, T0(k), { z: 1.1 }, W(k, 5).s - T0(k), 'none'); camTo(f, W(k, 5).s, { x: 0.5, y: 0.83, z: 1.75 }, 1.2, 'power3.inOut'); cue(W(k, 5).s, 'whoosh-soft', 0.4); const H = holder(), n = big('2006', 326, W(k, 1).s, 72, H, { out: W(k, 5).s - 0.1 }); count(n, 1990, 2006, W(k, 1).s, 0.9); pill(n);
   plate(k, 3, 4, { y: 432, size: 28, out: W(k, 5).s - 0.05 }); plate(k, 5, 7, { y: 124, size: 28 }); plate(k, 8, 8, { y: 168 + 10, size: 40, hero: { 8: 46 } }); cue(W(k, 8).s, 'impact', 0.5); cut(f, T1(k) - 0.1);
 }
 // ===== 4 · UNICEF paid nothing =====
@@ -65,7 +66,7 @@ const BLU = '#1B3F8B', GAR = '#A50044';
 }
 // ===== 5 · Barcelona is the one paying: €1.5m a year =====
 {
-  const k = 5; tg(k); const f = shot('mes', k, { x: 0.5, y: 0.45, z: 1.0, shade: 0.55 }, { z: 1.2 }); const H = holder(), n = big('€0', 246, W(k, 4).s - 0.05, 46, H); count(n, 0, 1500000, W(k, 4).s, 1.4, v => '€' + Math.round(v).toLocaleString('en-US')); cue(W(k, 6).s, 'impact', 0.45);
+  const k = 5; tg(k); const f = shot('mes', k, { x: 0.5, y: 0.45, z: 1.0, shade: 0.55 }, { z: 1.2 }); const H = holder(), n = big('€0', 262, W(k, 4).s - 0.05, 46, H); count(n, 0, 1500000, W(k, 4).s, 1.4, v => '€' + Math.round(v).toLocaleString('en-US')); pill(n); cue(W(k, 6).s, 'impact', 0.45);
   plate(k, 0, 3, { y: 124, size: 29, hero: { 0: 38 } }, [0]); plate(k, 4, 9, { y: 424, size: 27, hero: { 9: 38 } }, [2]); cut(f, T1(k) - 0.1);
 }
 // ===== 6 · Everyone sells the shirt; Barcelona buys respect =====
@@ -76,7 +77,7 @@ const BLU = '#1B3F8B', GAR = '#A50044';
 }
 // ===== 7 · In this shirt Messi won everything =====
 {
-  const k = 7; tg(k); const f = shot('messi', k, { x: 0.35, y: 0.5, z: 1.0, shade: 0.35 }, { z: 1.2 }); cue(W(k, 3).s, 'applause', 0.4); plate(k, 0, 2, { y: 124, size: 28, hero: { 1: 40 } }); plate(k, 3, 5, { y: 432, size: 32, hero: { 4: 38, 5: 38 } }); cut(f, T1(k) - 0.1);
+  const k = 7; tg(k); const f = shot('messi', k, { x: 0.35, y: 0.5, z: 1.0, shade: 0.35 }, { z: 1.2 }); cue(W(k, 3).s, 'applause', 0.4); plate(k, 0, 2, { y: 124, size: 28, hero: { 1: 38 } }, [0]); plate(k, 3, 5, { y: 432, size: 32, hero: { 4: 38, 5: 38 } }); cut(f, T1(k) - 0.1);
 }
 // ===== 8 · Debts grew =====
 {
@@ -85,19 +86,19 @@ const BLU = '#1B3F8B', GAR = '#A50044';
 }
 // ===== 9 · Qatar Foundation: €150m =====
 {
-  const k = 9; tg(k); const f = shot('qatar', k, { x: 0.55, y: 0.45, z: 1.0, shade: 0.45 }, { x: 0.52, y: 0.5, z: 1.45 }); const H = holder(), n = big('€0M', 214, W(k, 3).s - 0.05, 72, H); count(n, 0, 150, W(k, 3).s, 1.3, v => '€' + Math.round(v) + 'M'); cue(W(k, 5).s, 'impact', 0.5); tag('خمس سنين', 24, 310, W(k, 6).s, H);
+  const k = 9; tg(k); const f = shot('qatar', k, { x: 0.55, y: 0.45, z: 1.0, shade: 0.45 }, { x: 0.52, y: 0.5, z: 1.45 }); const H = holder(), n = big('€0M', 326, W(k, 3).s - 0.05, 62, H); count(n, 0, 150, W(k, 3).s, 1.3, v => '€' + Math.round(v) + 'M'); pill(n); cue(W(k, 5).s, 'impact', 0.5);
   plate(k, 0, 2, { y: 124, size: 28, hero: { 0: 34, 1: 34 } }); plate(k, 3, 8, { y: 424, size: 26, hero: { 7: 34, 8: 34 } }, [3]); cut(f, T1(k) - 0.1);
 }
 // ===== 10 · UNICEF moves to the back =====
 {
-  const k = 10, g = G(k); tg(k); const a = shirt(80, 204, 200, g, BLU, GAR, 'unicef', { fs: 27, c: '#FFD84A' }), b = shirt(80, 204, 200, g, BLU, GAR, '', {}); div('left:0;right:0;top:22%;text-align:center;font-weight:800;font-size:64px;line-height:70px;direction:ltr;color:#FFD84A', b, '10'); div('left:0;right:0;top:64%;text-align:center;font-weight:800;font-size:22px;direction:ltr;color:#fff', b, 'unicef');
+  const k = 10, g = G(k); tg(k); const a = shirt(86, 220, 188, g, BLU, GAR, 'unicef', { fs: 26, c: '#FFD84A' }), b = shirt(86, 220, 188, g, BLU, GAR, '', {}); div('left:0;right:0;top:22%;text-align:center;font-weight:800;font-size:64px;line-height:70px;direction:ltr;color:#FFD84A', b, '10'); div('left:0;right:0;top:64%;text-align:center;font-weight:800;font-size:22px;direction:ltr;color:#fff', b, 'unicef');
   enter(a, T0(k) + 0.05, { y: 50, opacity: 0 }, 0.5); const t = W(k, 4).s - 0.3; tl.to(a, { scaleX: 0, duration: 0.25, ease: 'power2.in' }, t); tl.fromTo(b, { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: 'back.out(1.4)', immediateRender: true }, t + 0.25); cue(t + 0.1, 'whoosh', 0.45); cue(W(k, 5).s, 'impact', 0.4);
-  say(k, 0, 3, { y: 122, size: 28, hero: { 3: 36 } }); say(k, 4, 5, { y: 430, size: 32, hero: { 5: 42 } }); end(k, g, 'whip');
+  say(k, 0, 3, { y: 118, size: 27, hero: { 3: 33 } }); say(k, 4, 5, { y: 430, size: 32, hero: { 5: 42 } }); end(k, g, 'whip');
 }
 // ===== 11 · PAYOFF — same place, given then sold =====
 {
-  const k = 11, g = G(k); tg(k); cue(T0(k), 'riser', 0.3); const a = pic('unicefc', 190, 214, 146, g), b = pic('qatarc', 24, 214, 146, g); enter(a, W(k, 2).s - 0.15, { x: 60, opacity: 0 }, 0.5); enter(b, W(k, 5).s - 0.15, { x: -60, opacity: 0 }, 0.5); cue(W(k, 2).s, 'pop', 0.4); cue(W(k, 5).s, 'impact', 0.45); const m = (x, t, s, c) => { const n = div('left:' + x + 'px;width:146px;top:330px;text-align:center;direction:ltr;font-weight:800;font-size:34px;color:' + c + ';text-shadow:0 2px 12px #000,0 0 4px #000', g, s); fade(n, t); }; m(190, W(k, 3).s, '€0', '#FFD84A'); m(24, W(k, 6).s, '€150M', '#2EE86B');
-  say(k, 0, 1, { y: 124, size: 34, hero: { 1: 40 } }); say(k, 2, 7, { y: 424, size: 27, hero: { 4: 33, 7: 33 } }); end(k, g, 'flash');
+  const k = 11, g = G(k); tg(k); cue(T0(k), 'riser', 0.3); const a = pic('unicefc', 190, 208, 146, g), b = pic('qatarc', 24, 208, 146, g); enter(a, W(k, 2).s - 0.15, { x: 60, opacity: 0 }, 0.5); enter(b, W(k, 5).s - 0.15, { x: -60, opacity: 0 }, 0.5); cue(W(k, 2).s, 'pop', 0.4); cue(W(k, 5).s, 'impact', 0.45); const m = (x, t, s, c) => { const n = div('left:' + x + 'px;width:146px;top:366px;text-align:center;direction:ltr;font-weight:800;font-size:32px;color:' + c + ';text-shadow:0 2px 12px #000,0 0 4px #000', g, s); fade(n, t); }; m(190, W(k, 3).s, '€0', '#FFD84A'); m(24, W(k, 6).s, '€150M', '#2EE86B');
+  say(k, 0, 1, { y: 124, size: 34, hero: { 1: 40 } }); say(k, 2, 7, { y: 440, size: 27, hero: { 4: 33, 7: 33 } }); end(k, g, 'flash');
 }
 // ===== 12 · Sold its principle, or did the right thing? =====
 {

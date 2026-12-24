@@ -7,6 +7,7 @@ const RED = '#FF5A5A', YEL = '#FFD84A';
 const div = (css, parent, html) => el('div', '', html || '', 'position:absolute;' + css, parent);
 const holder = p => el('div', 'holder', '', 'position:absolute;inset:0', p || TX);
 const big = (text, y, t, size, parent, o) => { o = o || {}; const n = el('div', 'solo' + (o.plain ? '' : ' hero'), '<span class="wi" dir="ltr">' + esc(text) + '</span>', 'left:0;right:0;text-align:center;top:' + y + 'px;font-size:' + (size || 58) + 'px;' + (o.css || ''), parent || TX); tl.fromTo(n, { scale: 1.6, opacity: 0, filter: 'blur(12px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.5)', immediateRender: true }, t); if (o.out != null) out(n, o.out); return n; };
+const pill = n => { const s = (n.querySelector('.wi') || n).style; s.display = 'inline-block'; s.background = 'rgba(6,16,11,0.86)'; s.borderRadius = '18px'; s.padding = '0 18px'; s.lineHeight = '1.25'; return n; };
 const svgBox = (inner, x, y, w, h, parent, vb) => div('left:' + x + 'px;top:' + y + 'px;width:' + w + 'px;height:' + h + 'px', parent, '<svg width="' + w + '" height="' + h + '" viewBox="' + (vb || ('0 0 ' + w + ' ' + h)) + '" style="overflow:visible;display:block">' + inner + '</svg>');
 const end = (k, g, how, color) => { tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); if (how === 'flash') flash(T1(k) - 0.1, color); else whip(T1(k) - 0.1); };
 const cut = (f, t) => { fadeOut(f.L, t, 0.3); whip(t); };
@@ -37,7 +38,7 @@ const spark = (x, y, t, g) => { for (let i = 0; i < 9; i++) { const a = i * 0.7,
 const shots = (g, X, Y, t0, n, gap) => { for (let i = 0; i < n; i++) { const t = t0 + i * gap, dy = [-34, 18, -8, 34, -22][i % 5], b = svgBox(BUL, 380, Y + dy, 44, 18, g, '0 0 60 24'); tl.fromTo(b, { x: 0 }, { x: X - 380, duration: 0.24, ease: 'none', immediateRender: true }, t); tl.to(b, { x: X - 380 + 90, y: dy < 0 ? -130 : 120, rotation: 220, opacity: 0, duration: 0.45, ease: 'power1.out' }, t + 0.24); spark(X, Y + dy + 8, t + 0.24, g); } };
 // ===== 0 · HOOK =====
 {
-  const k = 0; tg(k, 0.0); const f = full('map', 0, T1(k) + 0.3, { x: 0.45, y: 0.45, z: 1.5, cx: 180, cy: 300, shade: 0.75 }); camTo(f, 0, { x: 0.55, z: 1.2 }, T1(k), 'none'); const g = GT(k), p = pan(56, 212, 142, g); tl.fromTo(p, { y: 120, rotation: -40, scale: 0.7 }, { y: 0, rotation: 0, scale: 1, duration: 0.6, ease: 'back.out(1.4)', immediateRender: true }, 0); shots(g, 190, 274, 0.75, 9, 0.42); tl.to(p, { x: -6, duration: 0.05, yoyo: true, repeat: 1 }, 0.99);
+  const k = 0; tg(k, 0.0); const f = full('map', 0, T1(k) + 0.3, { x: 0.45, y: 0.45, z: 1.5, cx: 180, cy: 300, shade: 0.75 }); camTo(f, 0, { x: 0.55, z: 1.2 }, T1(k), 'none'); const g = GT(k), p = pan(60, 238, 128, g); tl.fromTo(p, { y: 120, rotation: -40, scale: 0.7 }, { y: 0, rotation: 0, scale: 1, duration: 0.6, ease: 'back.out(1.4)', immediateRender: true }, 0); shots(g, 184, 292, 0.75, 9, 0.42); tl.to(p, { x: -6, duration: 0.05, yoyo: true, repeat: 1 }, 0.99);
   for (let i = 1; i < 9; i++) tl.to(p, { x: -6, duration: 0.05, yoyo: true, repeat: 1 }, 0.99 + i * 0.42);
   plate(k, 0, 4, { y: 124, size: 27, hero: { 2: 34, 4: 34 } }, [2]); plate(k, 5, 6, { y: 436, size: 32, hero: { 6: 42 } }); cue(W(k, 6).s, 'impact', 0.45); fadeOut(g, T1(k) - 0.25, 0.25); cut(f, T1(k) - 0.1);
 }

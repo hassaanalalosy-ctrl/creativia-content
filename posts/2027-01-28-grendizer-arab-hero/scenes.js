@@ -43,9 +43,9 @@ const CEDAR = '#2EE86B';
 // ===== 1 · In Japan it was part three; the star was Mazinger =====
 {
   const k = 1, g = G(k); tg(k);
-  const a = pic('mz', 196, 214, 134, g, { h: 190, pos: '50% 0%' }), b = pic('grman', 28, 214, 134, g, { h: 190, pos: '50% 0%' }); b.style.background = 'linear-gradient(180deg,#1B3A66,#0B1A33)'; enter(b, T0(k) + 0.05, { x: -60, opacity: 0 }, 0.5); enter(a, W(k, 7).s - 0.15, { x: 60, opacity: 0, scale: 1.2 }, 0.5); cue(W(k, 8).s, 'impact', 0.4); tl.to(b, { scale: 0.86, opacity: 0.6, duration: 0.4 }, W(k, 7).s); tl.to(a, { scale: 1.06, duration: 0.4, ease: 'back.out(2)' }, W(k, 8).s);
-  const n = div('left:28px;top:226px;width:134px;text-align:center;font-weight:800;font-size:92px;color:#FFD84A;text-shadow:0 4px 20px #000', g, '3'); enter(n, W(k, 3).s - 0.1, { scale: 2, opacity: 0 }, 0.45); cue(W(k, 3).s, 'pop', 0.35); fadeOut(n, W(k, 7).s - 0.2, 0.2);
-  say(k, 0, 4, { y: 124, size: 27, hero: { 3: 33 } }); say(k, 5, 8, { y: 436, size: 27, hero: { 8: 38 } }); end(k, g, 'whip');
+  const a = pic('mz', 196, 232, 134, g, { h: 180, pos: '50% 0%' }), b = pic('grman', 28, 232, 134, g, { h: 180, pos: '50% 0%' }); b.style.background = 'linear-gradient(180deg,#1B3A66,#0B1A33)'; enter(b, T0(k) + 0.05, { x: -60, opacity: 0 }, 0.5); enter(a, W(k, 7).s - 0.15, { x: 60, opacity: 0, scale: 1.2 }, 0.5); cue(W(k, 8).s, 'impact', 0.4); tl.to(b, { scale: 0.86, opacity: 0.6, duration: 0.4 }, W(k, 7).s); tl.to(a, { scale: 1.06, duration: 0.4, ease: 'back.out(2)' }, W(k, 8).s);
+  const n = div('left:28px;top:250px;width:134px;text-align:center;font-weight:800;font-size:92px;color:#FFD84A;text-shadow:0 4px 20px #000', g, '3'); enter(n, W(k, 3).s - 0.1, { scale: 2, opacity: 0 }, 0.45); cue(W(k, 3).s, 'pop', 0.35); fadeOut(n, W(k, 7).s - 0.2, 0.2);
+  say(k, 0, 4, { y: 120, size: 26, hero: { 3: 31 } }); say(k, 5, 8, { y: 436, size: 27, hero: { 8: 38 } }); end(k, g, 'whip');
 }
 // ===== 2 · 1979: Grendizer lands in Beirut =====
 {
@@ -55,7 +55,7 @@ const CEDAR = '#2EE86B';
 }
 // ===== 3 · Beirut is in the middle of a civil war =====
 {
-  const k = 3; tg(k); const f = shot('beirut2', k, { x: 0.3, y: 0.5, z: 1.0, shade: 0.6 }, { x: 0.6, z: 1.25 }, { how: 'fade' }); const H = holder(); tag('بيروت · صورة أرشيفية', 24, 380, T0(k) + 0.3, H); cue(W(k, 3).s, 'tension', 0.3);
+  const k = 3; tg(k); const f = shot('beirut2', k, { x: 0.3, y: 0.5, z: 1.0, shade: 1 }, { x: 0.6, z: 1.25 }, { how: 'fade' }); const H = holder(); const bp = pic('beirut2', 20, 206, 320, H); enter(bp, T0(k), { scale: 1.25, opacity: 0 }, 0.8); tl.to(bp, { scale: 1.06, duration: T1(k) - T0(k) - 0.8, ease: 'none' }, T0(k) + 0.8); tag('بيروت · صورة أرشيفية', 32, 374, T0(k) + 0.6, H); cue(W(k, 3).s, 'tension', 0.3);
   plate(k, 0, 1, { y: 124, size: 28 }); plate(k, 2, 4, { y: 428, size: 30, hero: { 3: 40 } }); cut(f, T1(k) - 0.1);
 }
 // ===== 4 · In the middle of it, Lebanese actors dub it into Arabic =====
@@ -68,7 +68,7 @@ const CEDAR = '#2EE86B';
 }
 // ===== 5 · Jihad Al-Atrash becomes Duke Fleed =====
 {
-  const k = 5; tg(k); const f = shot('duke', k, { x: 0.35, y: 0.45, z: 1.0, shade: 0.4 }, { x: 0.45, z: 1.2 }); const g = GT(k), bars = []; for (let i = 0; i < 17; i++) { const b = div('left:' + (40 + i * 16.8) + 'px;top:340px;width:8px;height:50px;border-radius:4px;background:#2EE86B;transform-origin:50% 50%', g); fade(b, W(k, 0).s, 0.2); tl.fromTo(b, { scaleY: 0.15 }, { scaleY: 0.35 + ((i * 7) % 9) / 11, duration: 0.18 + (i % 4) * 0.05, yoyo: true, repeat: 15, ease: 'sine.inOut', immediateRender: true }, W(k, 0).s); }
+  const k = 5; tg(k); const f = shot('duke', k, { x: 0.68, y: 0.45, z: 1.0, shade: 0.4 }, { x: 0.62, z: 1.12 }); const g = GT(k), bars = []; for (let i = 0; i < 17; i++) { const b = div('left:' + (40 + i * 16.8) + 'px;top:340px;width:8px;height:50px;border-radius:4px;background:#2EE86B;transform-origin:50% 50%', g); fade(b, W(k, 0).s, 0.2); tl.fromTo(b, { scaleY: 0.15 }, { scaleY: 0.35 + ((i * 7) % 9) / 11, duration: 0.18 + (i % 4) * 0.05, yoyo: true, repeat: 15, ease: 'sine.inOut', immediateRender: true }, W(k, 0).s); }
   plate(k, 0, 2, { y: 124, size: 28, hero: { 1: 36, 2: 36 } }); plate(k, 3, 6, { y: 432, size: 26, hero: { 5: 34, 6: 34 } }, []); cut(f, T1(k) - 0.1);
 }
 // ===== 6 · A prince whose planet was invaded flees to Earth and defends it =====
@@ -85,8 +85,8 @@ const CEDAR = '#2EE86B';
 }
 // ===== 8 · Go Nagai: the timing was not planned =====
 {
-  const k = 8, g = G(k); tg(k); setBG(T0(k) - 0.2, 1, 0.45); setBG(T1(k) - 0.2, 0, 0.3); const p = pic('manga', 110, 200, 140, g); enter(p, T0(k) + 0.05, { y: 60, rotation: -8, opacity: 0 }, 0.6, 'back.out(1.3)'); tl.to(p, { rotation: 3, duration: 2, ease: 'sine.inOut' }, T0(k) + 0.7);
-  say(k, 0, 4, { y: 120, size: 25, dark: true, hero: { 1: 30, 2: 30 } }); say(k, 5, 9, { y: 440, size: 26, dark: true, hero: { 9: 36 } }); cue(W(k, 9).s, 'pop', 0.4); tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1);
+  const k = 8, g = G(k); tg(k); setBG(T0(k) - 0.2, 1, 0.45); setBG(T1(k) - 0.2, 0, 0.3); const p = pic('manga', 114, 210, 132, g); enter(p, T0(k) + 0.05, { y: 60, rotation: -8, opacity: 0 }, 0.6, 'back.out(1.3)'); tl.to(p, { rotation: 3, duration: 2, ease: 'sine.inOut' }, T0(k) + 0.7);
+  say(k, 0, 4, { y: 116, size: 24, dark: true, hero: { 1: 30, 2: 30 } }); say(k, 5, 9, { y: 440, size: 26, dark: true, hero: { 9: 36 } }); cue(W(k, 9).s, 'pop', 0.4); tl.to(g, { opacity: 0, duration: 0.3 }, T1(k) - 0.15); flash(T1(k) - 0.1);
 }
 // ===== 9-10 · The statue in Riyadh: 33.7 m, Guinness =====
 {
@@ -94,9 +94,9 @@ const CEDAR = '#2EE86B';
   let c = ''; [[0, 50, 70], [44, 34, 110], [84, 44, 60], [246, 40, 84], [290, 26, 130], [320, 44, 70]].forEach(([x, w, h]) => { c += '<rect x="' + x + '" y="' + (200 - h) + '" width="' + w + '" height="' + h + '" fill="#120B1A"/>'; for (let i = 0; i < h / 16 - 1; i++) c += '<rect x="' + (x + 6) + '" y="' + (208 - h + i * 16) + '" width="5" height="6" fill="#FFD84A" opacity="' + (i % 3 ? 0.5 : 0.15) + '"/>'; }); const city = svgBox(c, 0, 268, 364, 200, g, '0 0 364 200'); fade(city, T0(9) + 0.1, 0.4);
   const st = flatPic('grman', 112, 206, 137, g); tl.fromTo(st, { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 1.3, ease: 'power3.out', immediateRender: true }, W(9, 5).s - 0.2); cue(W(9, 5).s, 'riser', 0.3); cue(W(9, 7).s, 'impact', 0.5);
   const base = div('left:96px;top:460px;width:168px;height:12px;border-radius:4px;background:#2A1A12', g); fade(base, T0(9) + 0.2);
-  const sv = marks(g); path(sv, 'M276 466V212M268 466H284M268 212H284', W(10, 0).s, 0.8, { width: 3 }); const m = div('left:284px;top:316px;width:70px;font-weight:800;font-size:22px;direction:ltr;color:#9BFFC2;text-shadow:0 2px 8px #000', g, '0 m'); fade(m, W(10, 0).s); count(m, 0, 33.7, W(10, 0).s, 1.4, v => v.toFixed(1) + ' m');
+  const sv = marks(g); path(sv, 'M276 466V212M268 466H284M268 212H284', W(10, 0).s, 0.8, { width: 3 }); const m = div('left:282px;top:318px;white-space:nowrap;font-weight:800;font-size:19px;direction:ltr;color:#9BFFC2;text-shadow:0 2px 8px #000', g, '0 m'); fade(m, W(10, 0).s); count(m, 0, 33.7, W(10, 0).s, 1.4, v => v.toFixed(1) + ' m');
   const md = svgBox('<path d="M20 0L34 40L46 40L60 0Z" fill="#D7263D"/><circle cx="40" cy="62" r="30" fill="#FFD84A" stroke="#B98A1A" stroke-width="4"/><path d="M40 44L45.5 56L58 57.5L48.5 66L51 79L40 72.5L29 79L31.5 66L22 57.5L34.5 56Z" fill="#B98A1A"/>', 26, 226, 72, 90, g, '0 0 80 96'); enter(md, W(10, 4).s - 0.1, { y: -80, opacity: 0, rotation: -20 }, 0.6, 'back.out(1.6)'); cue(W(10, 4).s, 'shimmer', 0.45);
-  tg(9); plate(9, 0, 4, { y: 124, size: 26, hero: { 3: 32 } }, [2]); plate(9, 5, 7, { y: 488, size: 27, hero: { 7: 36 } }); tg(10); plate(10, 0, 3, { y: 124, size: 27, hero: { 1: 33, 2: 33 } }); plate(10, 4, 5, { y: 488, size: 28, hero: { 5: 36 } }); end(10, g, 'flash');
+  tg(9); plate(9, 0, 4, { y: 118, size: 23, hero: { 3: 28 } }); plate(9, 5, 7, { y: 488, size: 24, hero: { 7: 32 } }); tg(10); plate(10, 0, 3, { y: 124, size: 27, hero: { 1: 33, 2: 33 } }); plate(10, 4, 5, { y: 488, size: 28, hero: { 5: 36 } }); end(10, g, 'flash');
 }
 // ===== 11 · Grendizer U: a Saudi company co-produced it =====
 {
@@ -108,7 +108,7 @@ const CEDAR = '#2EE86B';
 }
 // ===== 13 · Grendizer or Mazinger? =====
 {
-  const k = 13, g = G(k); tg(k); const a = pic('grman', 194, 206, 140, g, { h: 204, pos: '50% 0%' }), b = pic('mz', 26, 206, 140, g, { h: 204, pos: '50% 0%' }); a.style.background = 'linear-gradient(180deg,#5A1420,#1A0608)'; enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5); enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5); [[a, 1], [b, 3]].forEach(([n, i]) => { tl.to(n, { scale: 1.06, duration: 0.25, yoyo: true, repeat: 1 }, W(k, i).s); cue(W(k, i).s, 'pop', 0.35); });
-  say(k, 0, 0, { y: 124, size: 34 }); word('غرندايزر', 0, 436, 30, W(k, 1).s, { kash: false, hero: false, css: 'left:194px;width:140px;text-align:center;color:#FF6B6B', from: 1.4 }); word('مازنجر', 0, 436, 30, W(k, 3).s, { kash: false, hero: false, css: 'left:26px;width:140px;text-align:center;color:#5B9BFF', from: 1.4 }); lastOut(k, g);
+  const k = 13, g = G(k); tg(k); const a = pic('grman', 194, 206, 140, g, { h: 196, pos: '50% 0%' }), b = pic('mz', 26, 206, 140, g, { h: 196, pos: '50% 0%' }); a.style.background = 'linear-gradient(180deg,#5A1420,#1A0608)'; enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5); enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5); [[a, 1], [b, 3]].forEach(([n, i]) => { tl.to(n, { scale: 1.06, duration: 0.25, yoyo: true, repeat: 1 }, W(k, i).s); cue(W(k, i).s, 'pop', 0.35); });
+  say(k, 0, 0, { y: 124, size: 34 }); word('غرندايزر', 0, 440, 30, W(k, 1).s, { kash: false, hero: false, css: 'left:194px;width:140px;text-align:center;color:#FF6B6B', from: 1.4 }); word('مازنجر', 0, 440, 30, W(k, 3).s, { kash: false, hero: false, css: 'left:26px;width:140px;text-align:center;color:#5B9BFF', from: 1.4 }); lastOut(k, g);
 }
 endCard();

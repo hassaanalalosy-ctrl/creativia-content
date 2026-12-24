@@ -41,7 +41,7 @@ const FL = '<rect width="120" height="80" fill="#fff"/><rect y="40" width="120" 
 }
 // ===== 2 · Not from America: from Prague =====
 {
-  const k = 2; tg(k); const f = shot('prague', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.55 }, { x: 0.6, z: 1.25 }); const g = GT(k), fl = svgBox(FL, 110, 232, 140, 93, g, '0 0 120 80'); enter(fl, W(k, 6).s - 0.1, { scale: 0.3, opacity: 0, rotation: -12 }, 0.55, 'back.out(1.6)'); cue(W(k, 7).s, 'impact', 0.45);
+  const k = 2; tg(k); const f = shot('scare', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.55 }, { x: 0.6, z: 1.25 }); const g = GT(k), fl = svgBox(FL, 110, 232, 140, 93, g, '0 0 120 80'); enter(fl, W(k, 6).s - 0.1, { scale: 0.3, opacity: 0, rotation: -12 }, 0.55, 'back.out(1.6)'); cue(W(k, 7).s, 'impact', 0.45);
   plate(k, 0, 5, { y: 124, size: 26, hero: { 5: 33 } }, [2]); plate(k, 6, 8, { y: 432, size: 28, hero: { 8: 38 } }, []); cut(f, T1(k) - 0.1);
 }
 // ===== 3 · 1961: MGM hires Gene Deitch =====
@@ -51,7 +51,7 @@ const FL = '<rect width="120" height="80" fill="#fff"/><rect y="40" width="120" 
 }
 // ===== 4 · Behind the Iron Curtain =====
 {
-  const k = 4; tg(k); const f = shot('spring', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.65 }, { z: 1.2 }, { how: 'fade' }); const g = GT(k); for (let i = 0; i < 9; i++) { const b = div('left:' + (i * 41 - 2) + 'px;top:0;width:39px;height:640px;background:linear-gradient(90deg,#1A1F22,#3A4449 45%,#14181A);opacity:0.9', g); tl.fromTo(b, { y: -660 }, { y: -430, duration: 0.6, ease: 'bounce.out', immediateRender: true }, W(k, 3).s - 0.1 + Math.abs(i - 4) * 0.04); } cue(W(k, 3).s + 0.2, 'impact', 0.5);
+  const k = 4; tg(k); const f = shot('scare', k, { x: 0.5, y: 0.5, z: 1.0, shade: 0.65 }, { z: 1.2 }, { how: 'fade' }); const g = GT(k); for (let i = 0; i < 9; i++) { const b = div('left:' + (i * 41 - 2) + 'px;top:0;width:39px;height:640px;background:linear-gradient(90deg,#1A1F22,#3A4449 45%,#14181A);opacity:0.9', g); tl.fromTo(b, { y: -660 }, { y: -430, duration: 0.6, ease: 'bounce.out', immediateRender: true }, W(k, 3).s - 0.1 + Math.abs(i - 4) * 0.04); } cue(W(k, 3).s + 0.2, 'impact', 0.5);
   plate(k, 0, 3, { y: 250, size: 27, hero: { 2: 32, 3: 34 } }, [1]); plate(k, 4, 6, { y: 432, size: 29, hero: { 5: 36, 6: 36 } }); cut(f, T1(k) - 0.1);
 }
 // ===== 5 · The animators had never seen the cartoon =====

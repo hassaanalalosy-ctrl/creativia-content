@@ -1,11 +1,6 @@
 [
-{"name":"opinion","url":"https://cdn.ca9.uscourts.gov/datastore/opinions/2018/02/27/15-35509.pdf"},
-{"name":"jete","search":"grand jeté","site":"commons.wikimedia.org","n":8},
-{"name":"ballet","search":"ballet dancer leap jump","site":"commons.wikimedia.org","n":6},
-{"name":"aja","search":"Air Jordan 1","site":"commons.wikimedia.org","n":7},
-{"name":"ajb","search":"Air Jordan 3","site":"commons.wikimedia.org","n":5},
-{"name":"ajs","search":"Air Jordan sneakers","site":"commons.wikimedia.org","n":6},
-{"name":"psgj","search":"PSG Jordan","site":"commons.wikimedia.org","n":4},
-{"name":"mjst","search":"Michael Jordan statue","site":"commons.wikimedia.org","n":3},
-{"name":"nikel","search":"Nike logo","site":"commons.wikimedia.org","n":3}
+{"name":"jete","search":"grand jete","site":"commons.wikimedia.org","n":7},
+{"name":"danc","search":"ballet jump","site":"commons.wikimedia.org","n":6},
+{"name":"bal","wiki":"Grand_jeté"},
+{"name":"bal2","wiki":"Ballet_dancer"}
 ]

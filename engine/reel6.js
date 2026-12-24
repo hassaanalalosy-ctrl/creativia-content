@@ -73,7 +73,7 @@ function sfxPlan(cues) {
     const f = pick(role); if (!f) continue;
     const start = Math.max(0, t + 1 / FPS - (f.peak != null ? f.peak : f.onset || 0));   // the hit lands one frame after the picture
     if (out.length && start - out[out.length - 1].t < 0.12) continue;
-    out.push({ t: start, file: path.join(ROOT, f.dir, f.file), vol, max: Math.min(f.duration, role === 'riser' ? 4 : 2.2) });
+    out.push({ t: start, file: path.join(ROOT, f.dir, f.file), vol, max: f.long ? f.duration : Math.min(f.duration, role === 'riser' ? 4 : 2.2), long: !!f.long });
   }
   return out;
 }
@@ -206,7 +206,8 @@ function sfxPlan(cues) {
   }
   if (music) {
     args.push('-ss', String(spec.musicStart || 0), '-i', music);
-    const dip = clipParts.length ? ',volume=\'' + clipParts.map(c => `if(between(t,${c.a.toFixed(2)},${c.b.toFixed(2)}),0.35,1)`).reduce((x, y) => `min(${x},${y})`) + '\':eval=frame' : '';
+    const dips = clipParts.concat(cues.filter(c => c.long).map(c => ({ a: Math.max(0, c.t - 0.3), b: c.t + c.max, v: 0.06 })));   // music steps aside for clips and for melodies played as cues
+    const dip = dips.length ? ',volume=\'' + dips.map(c => `if(between(t,${c.a.toFixed(2)},${c.b.toFixed(2)}),${c.v || 0.35},1)`).reduce((x, y) => `min(${x},${y})`) + '\':eval=frame' : '';
     parts.push(`[${idx}:a]atrim=0:${total},asetpts=PTS-STARTPTS,volume=${spec.musicVolume || (voice.length ? 0.32 : 0.55)}${dip},afade=t=in:d=0.4,afade=t=out:st=${(total - 1.6).toFixed(2)}:d=1.6[m0]`);
     idx++;
     if (clipParts.length) { parts.push(`[m0]${clipParts.map(c => c.tag).join('')}amix=inputs=${clipParts.length + 1}:normalize=0,apad,atrim=0:${total}[m]`); }

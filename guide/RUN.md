@@ -14,6 +14,9 @@ Each run creates **at most one slot post (with its two stories) plus at most one
 - If there is no such slot, stop: reply in one Arabic line "الجدول مكتمل لحد <last filled date>، ما أكو شي جديد اليوم" and end the run without changes.
 - **Reel days (owner, 25 Nov 2026: 22 reels + 8 posts a month):** the slot is a POST day only if its day-of-month is 4, 8, 12, 16, 20, 24, 28, 30 or 31; **every other day is a reel day**: follow section 3R instead of 3, and in section 4 use the reel settings.
 
+### 2b. Missing stories of ready reels (do this FIRST in every run, before looking for an empty slot)
+Some slots of the next 4 days already have a scheduled reel but no stories (`posts/<id>/stories-rendered.json` is missing). In each run take the TWO earliest such slots and make their stories: write `stories.json` (section 3S), push without `[skip ci]`, wait for `stories-rendered.json`, check both images, and schedule both (fact 13:00, alert 21:15 on the slot date, section 4). This counts as neither the slot post nor the extra post, so continue afterwards with the normal slot, or, if there is no empty slot in the next 7 days, end the run and say which stories were made.
+
 ## 3. Make the post
 - Research and choose a topic exactly as the content guide says (web search + page fetches; verify facts in 2 sources).
 - Write `posts/<id>/spec.json` (id = `<slot date>-<short-slug>`), following the guide's structure, voice and credit rules. Default 6 to 7 slides.
@@ -76,7 +79,7 @@ Two or three lines in Arabic: the slot date, the topic, number of slides (or "ر
 ## Extra posts (breaking news, at most 3 per week)
 After the slot is handled, if a truly major creative story broke in the last 48 hours (major award results, a huge launch, a landmark opening) and fewer than 3 extra posts exist in the last 7 days of `log/schedule.json` (keys ending in `-extra`), make ONE extra post: usually a `single` or short story carousel, scheduled today at 15:00 (or tomorrow 15:00 if that time has passed). Log it with key `<date>-extra`. Skip if nothing is clearly big.
 
-Keys ending in `-bonus` in `log/schedule.json` are extra reels the owner asked for (at 15:00): they do NOT fill the 21:00 slot of that day (still make it as usual) and do NOT count in the 3-extras limit.
+Owner, 24 Dec 2026: the ten ready reels (formerly extra reels at 15:00) are the normal 21:00 slots of 28 Dec 2026 to 6 Jan 2027, already scheduled on Instagram, Facebook and TikTok. These days stay reels even if the day number is a POST day. Never make another slot post for them. The folder name of a post may carry another date: the key in `log/schedule.json` is the real slot date.
 
 ## Trend hunting (every run, before choosing the topic)
 Spend a few searches on what is trending RIGHT NOW on social media in our fields (creative, marketing, design, art, tech, games): trending posts and hashtags, viral campaigns, big launches, Reddit popular, X trends, news sites' "most read". If something is clearly big and fresh (last 48 h), it beats the planned topic: make it the slot post (reel or carousel) or the extra post. Strong news and trends > evergreen topics.

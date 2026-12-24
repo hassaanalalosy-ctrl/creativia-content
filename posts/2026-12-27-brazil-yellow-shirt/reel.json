@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-27-brazil-yellow-shirt",
+ "topic": "Why Brazil wears yellow: Brazil played in white with blue collars until the Maracanazo (16 July 1950, Uruguay 2-1, ~200,000 crowd, Brazil needed only a draw and scored first); the white kit was criticised as unpatriotic; Sept 1953 Correio da Manhã contest (with the CBD) required all four flag colours; ~300 entries; 19-year-old Pelotas illustrator Aldyr Garcia Schlee won (yellow shirt green trim, blue shorts, white socks); first worn March 1954 vs Chile; Schlee was a Uruguay fan; Brazil won 5 World Cups in the yellow era.",
+ "category": "كرة قدم · تصميم أزياء رياضية",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة قميص",
+ "music": "assets/music/sub_clair-upbeat-instrumental-588419.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.8,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)",
+  "https://www.si.com/soccer/2018/11/16/brazil-uniform-designer-dies-aldyr-schlee",
+  "https://www.foxnews.com/sports/world-cup-2014-the-man-who-invented-brazils-iconic-uniform-roots-for-uruguay.print",
+  "https://www.cnnbrasil.com.br/esporte/saiba-por-que-a-selecao-brasileira-e-chamada-de-canarinha/",
+  "https://the42.ie/1476253",
+  "https://globalvoices.org/2023/06/13/the-origins-of-brazils-national-jersey-and-its-changing-symbolism-70-years-later/"
+ ],
+ "images": {
+  "match": "posts/2026-12-27-brazil-yellow-shirt/img/shirt-4.jpg",
+  "shirt50": "posts/2026-12-27-brazil-yellow-shirt/img/maraca-1.jpg",
+  "maraca": "posts/2026-12-27-brazil-yellow-shirt/img/maraca-2.jpg",
+  "goal": "posts/2026-12-27-brazil-yellow-shirt/img/maraca-3.jpg",
+  "uru": "posts/2026-12-27-brazil-yellow-shirt/img/final50.jpg",
+  "shirt58": "posts/2026-12-27-brazil-yellow-shirt/img/bra58-1.jpg",
+  "flagbr": "posts/2026-12-27-brazil-yellow-shirt/img/flagbr.png",
+  "flaguy": "posts/2026-12-27-brazil-yellow-shirt/img/flaguy.png",
+  "cbf": "posts/2026-12-27-brazil-yellow-shirt/img/kitpage.png"
+ },
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "ليش البرازيل تلعب بالأصفر؟ زمان جان قميصها أبيض!",
+   "dur": 2,
+   "voice": "ليش البَرازيل تِلعَب بالأَصفَر؟ زَمان كان قَميصها أَبيَض!"
+  },
+  {
+   "say": "سنة ألف وتسعمية وخمسين، البرازيل استضافت كأس العالم.",
+   "dur": 2,
+   "voice": "سَنة أَلف وتِسعمِية وخَمسين، البَرازيل اِستَضافَت كَأس العالَم."
+  },
+  {
+   "say": "وبالمباراة الأخيرة، حوالي مئتين ألف واحد بملعب الماراكانا.",
+   "dur": 2,
+   "voice": "وبالمُباراة الأَخيرة، حَوالي مِيتَين أَلف واحِد بمَلعَب الماراكانا."
+  },
+  {
+   "say": "البرازيل تحتاج بس تعادل، وسجلت أول هدف!",
+   "dur": 2,
+   "voice": "البَرازيل تِحتاج بَس تَعادُل، وسَجّلَت أَوَّل هَدَف!"
+  },
+  {
+   "say": "بس الأوروغواي قلبتها، وفازت اثنين واحد!",
+   "dur": 2,
+   "voice": "بَس الأوروغواي قِلبَتها، وفازَت اِثنَين واحِد!"
+  },
+  {
+   "say": "الملعب كله سكت، وسموها الماراكانازو، أكبر صدمة بتاريخهم.",
+   "dur": 2,
+   "voice": "المَلعَب كُلَّه سِكَت، وسَمّوها الماراكانازو، أَكبَر صَدمة بتاريخهُم."
+  },
+  {
+   "say": "وانتقدوا القميص الأبيض: ما بيه ألوان العلم!",
+   "dur": 2,
+   "voice": "وانتِقدوا القَميص الأَبيَض: ما بيه أَلوان العَلَم!"
+  },
+  {
+   "say": "سنة ألف وتسعمية وثلاثة وخمسين، جريدة سوت مسابقة لقميص جديد.",
+   "dur": 2,
+   "voice": "سَنة أَلف وتِسعمِية وثَلاثة وخَمسين، جَريدة سَوَّت مُسابَقة لقَميص جِديد."
+  },
+  {
+   "say": "والشرط: لازم يستخدم ألوان العلم الأربعة.",
+   "dur": 2,
+   "voice": "والشَّرِط: لازِم يِستَخدِم أَلوان العَلَم الأَربعة."
+  },
+  {
+   "say": "وصلت حوالي ثلاثمية مشاركة، وفاز رسام شاب عمره تسعطعش سنة.",
+   "dur": 2,
+   "voice": "وُصلَت حَوالي ثلاثمِية مُشارَكة، وفاز رَسّام شاب عُمرَه تِسَعطَعَش سَنة."
+  },
+  {
+   "say": "اسمه ألدير شلي، وصمم قميص أصفر بحواف خضرة وشورت أزرق.",
+   "dur": 2,
+   "voice": "اِسمَه أَلدير شلي، وصَمَّم قَميص أَصفَر بحَواف خَضرة وشورت أَزرَق."
+  },
+  {
+   "say": "بس المفاجأة؟ ألدير يشجع الأوروغواي!",
+   "dur": 2,
+   "voice": "بَس المُفاجأة؟ أَلدير يشَجِّع الأوروغواي!"
+  },
+  {
+   "say": "يعني مشجع الفريق اللي كسر قلبهم، هو اللي صمم قميصهم!",
+   "dur": 2,
+   "voice": "يَعني مُشَجِّع الفَريق اللّي كِسَر قَلبهُم، هوَّ اللّي صَمَّم قَميصهُم!"
+  },
+  {
+   "say": "وويا هالقميص، البرازيل صارت بطلة العالم خمس مرات.",
+   "dur": 2,
+   "voice": "ووِيّا هالقَميص، البَرازيل صارَت بَطَلة العالَم خَمِس مَرّات."
+  },
+  {
+   "say": "يعني أشهر قميص كرة بالعالم، انولد من أكبر خسارة!",
+   "dur": 2,
+   "voice": "يَعني أَشهَر قَميص كُرة بالعالَم، اِنوِلَد مِن أَكبَر خَسارة!"
+  },
+  {
+   "say": "وانت مع البرازيل لو الأرجنتين؟",
+   "dur": 2,
+   "voice": "وإنتَ وِيّا البَرازيل لو الأَرجَنتين؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "ليش البرازيل تلعب بالأصفر؟ زمان جان قميصها أبيض! ✦\n\nسنة 1950 البرازيل استضافت كأس العالم. بالمباراة الأخيرة بملعب الماراكانا (حوالي 200 ألف متفرج) جانت تحتاج بس تعادل، وسجلت أول هدف… بس الأوروغواي قلبتها وفازت 2-1. الملعب سكت، وسموها «الماراكانازو»، أكبر صدمة بتاريخ الكرة البرازيلية.\n\nبعدها انتقدوا القميص الأبيض بالياقة الزرقة لأن ما بيه ألوان العلم. سنة 1953 جريدة Correio da Manhã سوّت مسابقة لقميص جديد، والشرط: يستخدم ألوان العلم الأربعة (أخضر، أصفر، أزرق، أبيض). وصلت حوالي 300 مشاركة، وفاز رسام عمره 19 سنة من مدينة بيلوتاس اسمه Aldyr Garcia Schlee: قميص أصفر بحواف خضرة، شورت أزرق، وجوارب بيض. البرازيل لبسته أول مرة بمارس 1954 ضد تشيلي.\n\nوالمفاجأة؟ ألدير نفسه، ابن مدينة جاغواراو على حدود الأوروغواي، كال بمقابلة إنه يشجع الأوروغواي! يعني مشجع الفريق اللي كسر قلبهم هو اللي صمم قميصهم.\n\nوويا هالقميص صارت البرازيل بطلة العالم 5 مرات (بنهائي 1958 لبسوا الأزرق لأن السويد جانت بالأصفر).\n\nالدرس: أشهر قميص كرة بالعالم انولد من أكبر خسارة.\n\nانت مع البرازيل لو الأرجنتين؟ 💛 لو 💙\n\n@cbf_futebol\nالصور: Agência Brasil (CC BY 3.0 BR) · Rjcastillo (Wikimedia Commons, CC BY-SA 4.0) · Governo do Estado de São Paulo / Museu do Futebol (CC BY 2.0) · أرشيف 1950 (Public domain)\nالمصادر: Wikipedia · Sports Illustrated · Fox Sports · CNN Brasil · Museu do Futebol\n\n#كريتيفيا #كرة_القدم #تصميم #البرازيل #قصة_تصميم #Brazil #FootballShirts #WorldCup"
+}

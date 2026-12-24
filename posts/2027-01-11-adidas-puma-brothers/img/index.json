@@ -1,0 +1,830 @@
+[
+  {
+    "name": "d-1",
+    "file": "d-1.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/3840px-Adidas_2022_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas 2022 logo.svg",
+    "bytes": 83395,
+    "meta": {
+      "Artist": "Adidas",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1990",
+      "ImageDescription": "The logo of Adidas, a German sport equipment manufacturing company."
+    }
+  },
+  {
+    "name": "d-2",
+    "file": "d-2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Puma-logo-%28text%29.svg/3840px-Puma-logo-%28text%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Puma-logo-(text).svg",
+    "bytes": 21685,
+    "meta": {
+      "Artist": "CarlosEduardoPA",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2023-01-16",
+      "ImageDescription": "Logo de Puma (texto)"
+    }
+  },
+  {
+    "name": "d-3",
+    "file": "d-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Rudolf-Dassler.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Rudolf-Dassler.jpg",
+    "bytes": 135769,
+    "meta": {
+      "Artist": "Jdassler",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2018-03-25 11:09:13",
+      "ImageDescription": "Tombstone of Rudolf Dassler, showing his real birthdate, 29th of April 1898"
+    }
+  },
+  {
+    "name": "d-4",
+    "file": "d-4.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/96/Symbol_category_class.svg/3840px-Symbol_category_class.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Symbol category class.svg",
+    "bytes": 271486,
+    "meta": {
+      "Artist": "PC78, based on work by Julian Herzog, Zscout370, Ed g2s and Erin Silversmith",
+      "LicenseShortName": "PD",
+      "DateTimeOriginal": "2016-06-18",
+      "ImageDescription": "Symbol for Category-Class on the English Wikipedia"
+    }
+  },
+  {
+    "name": "a-1",
+    "file": "a-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/2010_World_Cup_Autographed_by_the_entire_Spanish_National_Team_that_won_the_2010_World_Cup.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:2010 World Cup Autographed by the entire Spanish National Team that won the 2010 World Cup.JPG",
+    "bytes": 3649584,
+    "meta": {
+      "Artist": "David Adam Kess",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2014-07-10 08:37:49",
+      "ImageDescription": "Official Adidas 2010 FIFA World Cup Shirt with Championship FIFA Logo for the Spanish National Team, Champions of the 19th FIFA World Cup in South Africa"
+    }
+  },
+  {
+    "name": "a-2",
+    "file": "a-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Adi_dassler_young.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adi dassler young.jpg",
+    "bytes": 34935,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "pre-1915",
+      "ImageDescription": "Early Adi Dassler"
+    }
+  },
+  {
+    "name": "a-3",
+    "file": "a-3.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/3840px-Adidas_2022_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas 2022 logo.svg",
+    "bytes": 83395,
+    "meta": {
+      "Artist": "Adidas",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1990",
+      "ImageDescription": "The logo of Adidas, a German sport equipment manufacturing company."
+    }
+  },
+  {
+    "name": "a-4",
+    "file": "a-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Adidas_Astro_Turfs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas Astro Turfs.jpg",
+    "bytes": 4001793,
+    "meta": {
+      "Artist": "Goodreg3",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2017-12-23 23:48:27",
+      "ImageDescription": "A pair of boys Adidas astro turf trainers"
+    }
+  },
+  {
+    "name": "a-5",
+    "file": "a-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Adidas_Beau_Jeu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas Beau Jeu (cropped).jpg",
+    "bytes": 429383,
+    "meta": {
+      "Artist": "MÆBŒ",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2016-05-18",
+      "ImageDescription": "Adidas Beau Jeu\n2016"
+    }
+  },
+  {
+    "name": "a-6",
+    "file": "a-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Adidas_Finale_20.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas Finale 20.jpg",
+    "bytes": 317509,
+    "meta": {
+      "Artist": "Дмитрий Пукалик",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2020-10-28",
+      "ImageDescription": "Adidas Finale 20 football, used for the 2020-21 UEFA Champions League, pictured during a game between FC Krasnodar and Chelsea F.C."
+    }
+  },
+  {
+    "name": "a-7",
+    "file": "a-7.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Adidas_Logo.svg/3840px-Adidas_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas Logo.svg",
+    "bytes": 121080,
+    "meta": {
+      "Artist": "Adidas",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1991-02-01",
+      "ImageDescription": "The logo of Adidas, a German sport equipment manufacturing company."
+    }
+  },
+  {
+    "name": "a-8",
+    "file": "a-8.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Adidas_North_America_headquarters_round_-_Portland%2C_Oregon.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas North America headquarters round - Portland, Oregon.JPG",
+    "bytes": 1846770,
+    "meta": {
+      "Artist": "M.O. Stevens",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2010-04",
+      "ImageDescription": "Buildings on the campus of Adidas' North America headquarters in en:Portland, Oregon. Formerly was en:Bess Kaiser Hospital."
+    }
+  },
+  {
+    "name": "a-9",
+    "file": "a-9.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Adidas_Running_Shoe_Demo.jpg/3840px-Adidas_Running_Shoe_Demo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas Running Shoe Demo.jpg",
+    "bytes": 1405137,
+    "meta": {
+      "Artist": "Whoisjohngalt",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "20013-11-06",
+      "ImageDescription": "Adidas running shoe product demo for a running club in Boston"
+    }
+  },
+  {
+    "name": "a-10",
+    "file": "a-10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Adidas_Telstar_18_in_Russia_vs._Argentina.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas Telstar 18 in Russia vs. Argentina.jpg",
+    "bytes": 527230,
+    "meta": {
+      "Artist": "Дмитрий Садовников",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2017-11-18 10:22:23",
+      "ImageDescription": "Telstar 18"
+    }
+  },
+  {
+    "name": "a-11",
+    "file": "a-11.jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Adidas_in_King_of_Prussia_Mall.jpeg/3840px-Adidas_in_King_of_Prussia_Mall.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas in King of Prussia Mall.jpeg",
+    "bytes": 2226630,
+    "meta": {
+      "Artist": "Dough4872",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2026-06-05",
+      "ImageDescription": "Adidas in the King of Prussia Mall in King of Prussia, Pennsylvania"
+    }
+  },
+  {
+    "name": "a-12",
+    "file": "a-12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Adidas_shoe_factory_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas shoe factory 1928.jpg",
+    "bytes": 296400,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1928",
+      "ImageDescription": "Adidas shoe factory run by Adi Dassler"
+    }
+  },
+  {
+    "name": "p-1",
+    "file": "p-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/2024-08-25_Motorsport%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024%2C_F1_Academy_STP_3530_by_Stepro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:2024-08-25 Motorsport, Großer Preis der Niederlande 2024, F1 Academy STP 3530 by Stepro.jpg",
+    "bytes": 5032311,
+    "meta": {
+      "Artist": "Steffen Prößdorf",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2024-08-25",
+      "ImageDescription": "Motorsport, Großer Preis der Niederlande 2024, F1 Academy: Aurelia Nobels (BRA, ART Grand Prix)"
+    }
+  },
+  {
+    "name": "p-2",
+    "file": "p-2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/3840px-Commons-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Commons-logo.svg",
+    "bytes": 311904,
+    "meta": {
+      "LicenseShortName": "CC-BY-SA-3.0"
+    }
+  },
+  {
+    "name": "p-3",
+    "file": "p-3.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Decrease2.svg/3840px-Decrease2.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Decrease2.svg",
+    "bytes": 22735,
+    "meta": {
+      "Artist": "Sarang",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2010-01-13",
+      "ImageDescription": "Icon representing a decrease, consisting of a red-colored, down-pointing triangle."
+    }
+  },
+  {
+    "name": "p-4",
+    "file": "p-4.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Edit-clear.svg/3840px-Edit-clear.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Edit-clear.svg",
+    "bytes": 997245,
+    "meta": {
+      "Artist": "The people from the Tango! project. And according to the meta-data in the file, specifically: \"Andreas Nilsson, and Jakub Steiner (although minimally).\"",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "Originally uploaded to Commons on 1 December 2005.",
+      "ImageDescription": "Broom or brush icon from Wikimedia Commons with the same file name. Locally uploaded and protected here at the English Wikipedia, since high-risk, since will be used as default yellow \"type=style\" icon in the widely used {{ambox}} template.\nDescription from Wikimedia Commons: An icon from the Tango!"
+    }
+  },
+  {
+    "name": "p-5",
+    "file": "p-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Final_of_the_2011%E2%80%9312_Austrian_Cup_%28131%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Final of the 2011–12 Austrian Cup (131).jpg",
+    "bytes": 708672,
+    "meta": {
+      "Artist": "Steindy (talk) 21:45, 22 May 2012 (UTC)",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-05-20",
+      "ImageDescription": "Final of the 2011–12 Austrian Cup FC Red Bull Salzburg vs. SV Ried at 2012-05-20 in the Ernst-Happel-Stadion, Vienna 3:0 (2:0)."
+    }
+  },
+  {
+    "name": "p-6",
+    "file": "p-6.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/3840px-Flag_of_Germany.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Flag of Germany.svg",
+    "bytes": 4218,
+    "meta": {
+      "LicenseShortName": "PD"
+    }
+  },
+  {
+    "name": "p-7",
+    "file": "p-7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Guanti_da_portiere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Guanti da portiere.jpg",
+    "bytes": 360976,
+    "meta": {
+      "Artist": "Triple 8",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2011-03-18",
+      "ImageDescription": "Goalkeeper gloves."
+    }
+  },
+  {
+    "name": "p-8",
+    "file": "p-8.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Increase2.svg/3840px-Increase2.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Increase2.svg",
+    "bytes": 22918,
+    "meta": {
+      "Artist": "Sarang",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2010-01-11",
+      "ImageDescription": "Icon representing an increase, consisting of a green-colored, up-pointing triangle."
+    }
+  },
+  {
+    "name": "p-9",
+    "file": "p-9.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Industry5.svg/3840px-Industry5.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Industry5.svg",
+    "bytes": 57890,
+    "meta": {
+      "Artist": "Tsaoja",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "21st",
+      "ImageDescription": "icon of a factory"
+    }
+  },
+  {
+    "name": "p-10",
+    "file": "p-10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/John_Carlos%2C_Tommie_Smith%2C_Peter_Norman_1968cr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:John Carlos, Tommie Smith, Peter Norman 1968cr.jpg",
+    "bytes": 89291,
+    "meta": {
+      "Artist": "Angelo Cozzi (Mondadori Publishers)",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1968-10-16",
+      "ImageDescription": "American sprinters Tommie Smith and John Carlos, along with Australian Peter Norman, during the award ceremony of the 200 m race at the Mexican Olympic games. During the awards ceremony, Smith (center) and Carlos protested against racial discrimination: they went barefoot on the podium and listened "
+    }
+  },
+  {
+    "name": "p-11",
+    "file": "p-11.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/3840px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:OOjs UI icon edit-ltr-progressive.svg",
+    "bytes": 33633,
+    "meta": {
+      "Artist": "https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/AUTHORS.txt",
+      "LicenseShortName": "PD",
+      "ImageDescription": "English: An icon from the OOjs UI MediaWiki lib."
+    }
+  },
+  {
+    "name": "p-12",
+    "file": "p-12.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Orange_Puma_Street_Yaam.JPG/3840px-Orange_Puma_Street_Yaam.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Orange Puma Street Yaam.JPG",
+    "bytes": 1064458,
+    "meta": {
+      "Artist": "BrokenSphere",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2010-07-17",
+      "ImageDescription": "A Puma Street Yaam."
+    }
+  },
+  {
+    "name": "h-1",
+    "file": "h-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Airport_Herzogenaurach.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Airport Herzogenaurach.JPG",
+    "bytes": 679419,
+    "meta": {
+      "Artist": "The original uploader was Nachbarskatz at English Wikipedia.",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "24 June 2007 (original upload date)",
+      "ImageDescription": "Airport Herzogenaurach (Germany) 19.05.07"
+    }
+  },
+  {
+    "name": "h-2",
+    "file": "h-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Herzogenaurach_-_Adidas_-_2016.jpg/3840px-Herzogenaurach_-_Adidas_-_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Herzogenaurach - Adidas - 2016.jpg",
+    "bytes": 2320447,
+    "meta": {
+      "Artist": "Avda",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2016-07-08",
+      "ImageDescription": "Factory outlet of Adidas in Herzogenaurach, Germany."
+    }
+  },
+  {
+    "name": "h-3",
+    "file": "h-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Herzogenaurach_Hauptstra%C3%9Fe_Fehnturm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Herzogenaurach Hauptstraße Fehnturm.jpg",
+    "bytes": 764134,
+    "meta": {
+      "Artist": "Tilman AB",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2007-04-20",
+      "ImageDescription": "Der östliche Teil der Herzogenauracher Hauptstraße mit dem mittelalterlichen Fehnturm"
+    }
+  },
+  {
+    "name": "h-4",
+    "file": "h-4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Herzogenaurach_Luftaufnahme_%282020%29.jpg/3840px-Herzogenaurach_Luftaufnahme_%282020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Herzogenaurach Luftaufnahme (2020).jpg",
+    "bytes": 2963034,
+    "meta": {
+      "Artist": "HaSe",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2020-04-01 13:31:20",
+      "ImageDescription": "Herzogenaurach Luftaufnahme (2020)"
+    }
+  },
+  {
+    "name": "h-5",
+    "file": "h-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/PUMAVision_Headquarters_Herzogenaurach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:PUMAVision Headquarters Herzogenaurach.jpg",
+    "bytes": 126611,
+    "meta": {
+      "Artist": "Sunflower246246",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2010-12-10",
+      "ImageDescription": "PUMAVision Headquarters in Herzogenaurach, Germany, in winter"
+    }
+  },
+  {
+    "name": "h-6",
+    "file": "h-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Schaeffler_stammsitz_herzogenaurach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Schaeffler stammsitz herzogenaurach.jpg",
+    "bytes": 782183,
+    "meta": {
+      "Artist": "Schaeffler KG",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "31 August 2006 (original upload date)",
+      "ImageDescription": "Stammsitz der INA Holding Schaeffler KG"
+    }
+  },
+  {
+    "name": "ad-1",
+    "file": "ad-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Adi.dassler_Skulptur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adi.dassler Skulptur.jpg",
+    "bytes": 88908,
+    "meta": {
+      "Artist": "Maxim560",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2006-10-10 22:08:14",
+      "ImageDescription": "Skulptur von Adolf Dassler im Adi-Dassler-Stadion Herzogenaurach, Bildhauer Josef Tabachnyk, Bronze, 2006"
+    }
+  },
+  {
+    "name": "ad-2",
+    "file": "ad-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Adi_dassler_young.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adi dassler young.jpg",
+    "bytes": 34935,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "pre-1915",
+      "ImageDescription": "Early Adi Dassler"
+    }
+  },
+  {
+    "name": "ad-3",
+    "file": "ad-3.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/3840px-Adidas_2022_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas 2022 logo.svg",
+    "bytes": 83395,
+    "meta": {
+      "Artist": "Adidas",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1990",
+      "ImageDescription": "The logo of Adidas, a German sport equipment manufacturing company."
+    }
+  },
+  {
+    "name": "ad-4",
+    "file": "ad-4.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Adidas_Logo.svg/3840px-Adidas_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas Logo.svg",
+    "bytes": 121080,
+    "meta": {
+      "Artist": "Adidas",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1991-02-01",
+      "ImageDescription": "The logo of Adidas, a German sport equipment manufacturing company."
+    }
+  },
+  {
+    "name": "ad-5",
+    "file": "ad-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Adidas_shoe_factory_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas shoe factory 1928.jpg",
+    "bytes": 296400,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1928",
+      "ImageDescription": "Adidas shoe factory run by Adi Dassler"
+    }
+  },
+  {
+    "name": "ad-6",
+    "file": "ad-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bundesarchiv_Bild_183-R96374%2C_Berlin%2C_Olympiade%2C_Jesse_Owens_beim_Weitsprung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Bundesarchiv Bild 183-R96374, Berlin, Olympiade, Jesse Owens beim Weitsprung.jpg",
+    "bytes": 44090,
+    "meta": {
+      "Artist": "UnknownUnknown",
+      "LicenseShortName": "CC BY-SA 3.0 de",
+      "DateTimeOriginal": "August 1936date QS:P571,+1936-08-00T00:00:00Z/10",
+      "ImageDescription": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Berlin, Olympiade, Jesse Owens beim Weitsprung\nJesse Owens beim Weitsprung\n[Berlin.- Olympische Sommerspiele, Jesse Owens beim Weitsprung]\n"
+    }
+  },
+  {
+    "name": "rd-1",
+    "file": "rd-1.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/3840px-Adidas_2022_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Adidas 2022 logo.svg",
+    "bytes": 83395,
+    "meta": {
+      "Artist": "Adidas",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1990",
+      "ImageDescription": "The logo of Adidas, a German sport equipment manufacturing company."
+    }
+  },
+  {
+    "name": "rd-2",
+    "file": "rd-2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/3840px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:OOjs UI icon edit-ltr-progressive.svg",
+    "bytes": 33633,
+    "meta": {
+      "Artist": "https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/AUTHORS.txt",
+      "LicenseShortName": "PD",
+      "ImageDescription": "English: An icon from the OOjs UI MediaWiki lib."
+    }
+  },
+  {
+    "name": "rd-3",
+    "file": "rd-3.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Puma-logo-%28text%29.svg/3840px-Puma-logo-%28text%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Puma-logo-(text).svg",
+    "bytes": 21685,
+    "meta": {
+      "Artist": "CarlosEduardoPA",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2023-01-16",
+      "ImageDescription": "Logo de Puma (texto)"
+    }
+  },
+  {
+    "name": "rd-4",
+    "file": "rd-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Rudolf_Dassler.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Rudolf Dassler.jpg",
+    "bytes": 33908,
+    "meta": {
+      "Artist": "Unknown",
+      "LicenseShortName": "Fair use"
+    }
+  },
+  {
+    "name": "rd-5",
+    "file": "rd-5.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/96/Symbol_category_class.svg/3840px-Symbol_category_class.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Symbol category class.svg",
+    "bytes": 271486,
+    "meta": {
+      "Artist": "PC78, based on work by Julian Herzog, Zscout370, Ed g2s and Erin Silversmith",
+      "LicenseShortName": "PD",
+      "DateTimeOriginal": "2016-06-18",
+      "ImageDescription": "Symbol for Category-Class on the English Wikipedia"
+    }
+  },
+  {
+    "name": "pele-1",
+    "file": "pele-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/1958_VM-final_Sverige-Brasilien.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:1958 VM-final Sverige-Brasilien.jpg",
+    "bytes": 552851,
+    "meta": {
+      "Artist": "Aftonbladet",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1958-06-29",
+      "ImageDescription": "FIFA World Cup 1958. Final between Sweden and Brazil. The match ended 2-5. From the left Didi, Pelé and Gylmar."
+    }
+  },
+  {
+    "name": "pele-2",
+    "file": "pele-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Brazil_1970.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Brazil 1970.JPG",
+    "bytes": 275376,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1970-06-14",
+      "ImageDescription": "Brazilian team before the match against Peru at the 1970 World Cup (Brazil won 4-2). From left to right, (stading): Carlos Alberto Torres, Brito, Piazza, Félix, Clodoaldo, Marco Antônio; (seated): Jairzinho, Gérson, Tostão, Pelé and Rivelino."
+    }
+  },
+  {
+    "name": "pele-3",
+    "file": "pele-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Carlos_Alberto_comforts_Pel%C3%A9_at_his_final_game_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Carlos Alberto comforts Pelé at his final game 1977.jpg",
+    "bytes": 63101,
+    "meta": {
+      "Artist": "Richard Drew",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "Oct. 1, 1977",
+      "ImageDescription": "The great Pele covers his eyes as he cries during ceremonies on Saturday, Oct. 1, 1977 at Giants Stadium at East Rutherford, New Jersey where he played his last game. He is comforted by teammate Carlos Alberto, a former World Cup team captain."
+    }
+  },
+  {
+    "name": "pele-4",
+    "file": "pele-4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Inaugura%C3%A7%C3%A3o_da_est%C3%A1tua_.jpg/3840px-Inaugura%C3%A7%C3%A3o_da_est%C3%A1tua_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Inauguração da estátua .jpg",
+    "bytes": 1571031,
+    "meta": {
+      "Artist": "Marceloamontenegro",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2018-12-11",
+      "ImageDescription": "Inauguração da Estátua"
+    }
+  },
+  {
+    "name": "pele-5",
+    "file": "pele-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Italy_v_Brazil%2C_12_May_1963_-_Trapattoni_and_Pel%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Italy v Brazil, 12 May 1963 - Trapattoni and Pelé.jpg",
+    "bytes": 561254,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "Taken on 12 May 1963",
+      "ImageDescription": "Milan (Italy), San Siro, May 12, 1963. Italy – Brazil 3-0, friendly. From left to right: Italian defender Giovanni Trapattoni opposed to the Brazilian forward Pelé."
+    }
+  },
+  {
+    "name": "pele-6",
+    "file": "pele-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/PEL%C3%89_-_1963_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:PELÉ - 1963 (cropped).jpg",
+    "bytes": 183538,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1963-09",
+      "ImageDescription": "Pelé en sesion antes de la final contra Boca"
+    }
+  },
+  {
+    "name": "pele-7",
+    "file": "pele-7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Panini_pele_photo_only.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Panini pele photo only.jpg",
+    "bytes": 39724,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1970",
+      "ImageDescription": "Pele trading card by Panini, from the \"Mexico 70\" series. (\"Pele 1970 Panini Mexico 70 Bisvalida Back PELE BVG 4.5\")"
+    }
+  },
+  {
+    "name": "pele-8",
+    "file": "pele-8.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Pele_-_World_Economic_Forum_Annual_Meeting_Davos_2006.jpg/3840px-Pele_-_World_Economic_Forum_Annual_Meeting_Davos_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Pele - World Economic Forum Annual Meeting Davos 2006.jpg",
+    "bytes": 2112753,
+    "meta": {
+      "Artist": "World Economic Forum. Photo by E.T. Studhalter",
+      "LicenseShortName": "CC BY-SA 2.0",
+      "DateTimeOriginal": "2007-01-04 09:08:17",
+      "ImageDescription": "Edson Arantes do Nascimento (Pele), World Cup Soccer Champion and Director, Empresas Pele, Brazil captured during the session 'Can a Ball Change the World: The Role of Sports in Development' at the Annual Meeting 2006 of the World Economic Forum in Davos, Switzerland, January 26, 2006."
+    }
+  },
+  {
+    "name": "pele-9",
+    "file": "pele-9.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pele_Netherlands_1962_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Pele Netherlands 1962 (cropped).jpg",
+    "bytes": 1187234,
+    "meta": {
+      "Artist": "Joop van Bilsen for Anefo",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "1962-10-19",
+      "ImageDescription": "Pelé at Schiphol Airport, 19 Oct. 1962"
+    }
+  },
+  {
+    "name": "pele-10",
+    "file": "pele-10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pele_celebrating_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Pele celebrating 1970.jpg",
+    "bytes": 1960468,
+    "meta": {
+      "Artist": "Unknown - Distributed by the Associated Press",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1970-06-21",
+      "ImageDescription": "Pelé celebrating the World Cup"
+    }
+  },
+  {
+    "name": "pele-11",
+    "file": "pele-11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Pele con brasil (cropped).jpg",
+    "bytes": 102481,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1970",
+      "ImageDescription": "Pelé with Brazil."
+    }
+  },
+  {
+    "name": "pele-12",
+    "file": "pele-12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Pele_debut_v_tornado.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Pele debut v tornado.jpg",
+    "bytes": 64829,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1975-06-15",
+      "ImageDescription": "Pelé entering the field to play his first game."
+    }
+  },
+  {
+    "name": "k-1",
+    "file": "k-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/AB_Sportartiklar_Oy_1922.jpg/3840px-AB_Sportartiklar_Oy_1922.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:AB Sportartiklar Oy 1922.jpg",
+    "bytes": 3127191,
+    "meta": {
+      "Artist": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1922-10-01",
+      "ImageDescription": "Share of the AB Sportartiklar Oy, issued 1. October 1922"
+    }
+  },
+  {
+    "name": "k-2",
+    "file": "k-2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/3840px-Commons-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/File:Commons-logo.svg",
+    "bytes": 311904,
+    "meta": {
+      "LicenseShortName": "CC-BY-SA-3.0"
+    }
+  },
+  {
+    "name": "k-3",
+    "file": "k-3.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Karhu-logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Karhu-logo.png",
+    "bytes": 14263,
+    "meta": {
+      "LicenseShortName": "Fair use"
+    }
+  },
+  {
+    "name": "k-4",
+    "file": "k-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Karhu_Basketball_goal.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Karhu Basketball goal.JPG",
+    "bytes": 3693869,
+    "meta": {
+      "Artist": "Santeri Viinamäki",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "2015-03-21",
+      "ImageDescription": "Basketball goal manufactured by Karhu."
+    }
+  },
+  {
+    "name": "k-5",
+    "file": "k-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Karhu_Goldhammer_FG-970.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/File:Karhu Goldhammer FG-970.JPG",
+    "bytes": 9695751,
+    "meta": {
+      "Artist": "Santeri Viinamäki",
+      "LicenseShortName": "CC BY 4.0",
+      "DateTimeOriginal": "2014-09-20",
+      "ImageDescription": "Karhu Goldhammer FG-970 -pesäpallo bat."
+    }
+  },
+  {
+    "name": "sam-1",
+    "file": "sam-1.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Adidas_Samba_shoes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Adidas Samba shoes.png",
+    "bytes": 3523648,
+    "meta": {
+      "Artist": "Sroc",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2013-11-05",
+      "ImageDescription": "A pair of Adidas Samba shoes featuring the w:three stripes"
+    }
+  },
+  {
+    "name": "sam-2",
+    "file": "sam-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Adidas_Samba.jpg/3840px-Adidas_Samba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Adidas Samba.jpg",
+    "bytes": 1763029,
+    "meta": {
+      "Artist": "Pangalau",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2024-04-05 13:57:13",
+      "ImageDescription": "Adidas Samba at Adidas Orchard Road on 5 April 2024."
+    }
+  },
+  {
+    "name": "sam-3",
+    "file": "sam-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Blue_suede_samba.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue suede samba.JPG",
+    "bytes": 1409448,
+    "meta": {
+      "Artist": "Darksteel (talk)",
+      "LicenseShortName": "Public domain",
+      "ImageDescription": "new blue suede Adidas Samba trainers."
+    }
+  }
+]

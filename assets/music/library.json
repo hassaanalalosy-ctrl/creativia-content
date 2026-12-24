@@ -72,14 +72,6 @@
       "duration": 100.1
     },
     {
-      "file": "leberch-ambient-cinematic-628167.mp3",
-      "mood": "ambient",
-      "artist": "leberch",
-      "source": "Pixabay",
-      "pixabay_id": "628167",
-      "duration": 168.0
-    },
-    {
       "file": "the_mountain-lofi-lofi-music-496553.mp3",
       "mood": "lofi",
       "artist": "the_mountain",
@@ -142,6 +134,12 @@
       "source": "Pixabay",
       "pixabay_id": "627648",
       "duration": 220.1
+    }
+  ],
+  "blocked": [
+    {
+      "file": "leberch-ambient-cinematic-628167.mp3",
+      "why": "Facebook muted the Doctor Doom reel (18 Dec 2026) in some countries: the track matches Meta's rights database. Never use it."
     }
   ]
 }

@@ -73,6 +73,7 @@ Old engine-4 format (same scene format as engine 2; reference: posts/2026-11-20-
 - If the render fails to download a clip, replace that scene with an `image` scene of the same campaign and re-render.
 
 ## Music (own library — ACTIVE)
+**Never use a track listed under `blocked` in `library.json`** (Meta muted a reel because of it). If the owner reports another muted reel, move its track to `blocked` and change it in every scheduled reel.
 Music is mixed INTO the video from `assets/music/library.json`. Pick by mood: upbeat for tips, facts, marketing and events (owner's favourite); lofi for calm how-to; ambient for architecture and art; emotional for serious news. Never the same track as the previous reel (check the last reel.json in `log/schedule.json`). Do NOT send Instagram `audioConfiguration` for engine 2 reels.
 
 ## Voice reels (ACTIVE) — every reel

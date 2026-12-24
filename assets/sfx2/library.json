@@ -440,6 +440,36 @@
       "duration": 1.06,
       "onset": 0.053,
       "peak": 0.03
+    },
+    {
+      "file": "tarrega-gran-vals-phrase.mp3",
+      "role": "gran-vals",
+      "title": "played by Creativia (public-domain phrase, 1902)",
+      "source": "Creativia",
+      "duration": 5.2,
+      "onset": 0,
+      "peak": 0,
+      "long": true
+    },
+    {
+      "file": "mono-ring-gran-vals.mp3",
+      "role": "mono-ring",
+      "title": "played by Creativia (public-domain phrase, 1902)",
+      "source": "Creativia",
+      "duration": 2.5,
+      "onset": 0,
+      "peak": 0,
+      "long": true
+    },
+    {
+      "file": "morse-sms.mp3",
+      "role": "morse-sms",
+      "title": "Morse SMS",
+      "source": "Creativia",
+      "duration": 2.6,
+      "onset": 0,
+      "peak": 0,
+      "long": true
     }
   ]
 }

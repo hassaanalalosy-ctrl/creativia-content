@@ -76,6 +76,8 @@ Two or three lines in Arabic: the slot date, the topic, number of slides (or "ر
 ## Extra posts (breaking news, at most 3 per week)
 After the slot is handled, if a truly major creative story broke in the last 48 hours (major award results, a huge launch, a landmark opening) and fewer than 3 extra posts exist in the last 7 days of `log/schedule.json` (keys ending in `-extra`), make ONE extra post: usually a `single` or short story carousel, scheduled today at 15:00 (or tomorrow 15:00 if that time has passed). Log it with key `<date>-extra`. Skip if nothing is clearly big.
 
+Keys ending in `-bonus` in `log/schedule.json` are extra reels the owner asked for (at 15:00): they do NOT fill the 21:00 slot of that day (still make it as usual) and do NOT count in the 3-extras limit.
+
 ## Trend hunting (every run, before choosing the topic)
 Spend a few searches on what is trending RIGHT NOW on social media in our fields (creative, marketing, design, art, tech, games): trending posts and hashtags, viral campaigns, big launches, Reddit popular, X trends, news sites' "most read". If something is clearly big and fresh (last 48 h), it beats the planned topic: make it the slot post (reel or carousel) or the extra post. Strong news and trends > evergreen topics.
 

@@ -1,137 +1,114 @@
 [
   {
-    "name": "final50",
-    "file": "final50.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Urug1950.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final",
+    "name": "maraca-1",
+    "file": "maraca-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Camiseta_Brasil_1950_A74276520241123.jpg/3840px-Camiseta_Brasil_1950_A74276520241123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Camiseta Brasil 1950 A74276520241123.jpg",
+    "bytes": 1902635,
+    "meta": {
+      "Artist": "Rjcastillo",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2024-11-23 15:31:01",
+      "ImageDescription": "Brazil 1950 T-shirt, on the walk of fame, Maracaná Stadium, Rio de Janeiro."
+    }
+  },
+  {
+    "name": "maraca-2",
+    "file": "maraca-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jogo_no_Est%C3%A1dio_do_Maracan%C3%A3%2C_antes_da_Copa_do_Mundo_de_1950.tif/lossy-page1-1920px-Jogo_no_Est%C3%A1dio_do_Maracan%C3%A3%2C_antes_da_Copa_do_Mundo_de_1950.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Jogo no Estádio do Maracanã, antes da Copa do Mundo de 1950.tif",
+    "bytes": 652898,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "16 June 1950date QS:P571,+1950-06-16T00:00:00Z/11"
+    }
+  },
+  {
+    "name": "maraca-3",
+    "file": "maraca-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Gol_ghiggia_vs_brasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Gol ghiggia vs brasil.jpg",
+    "bytes": 170194,
+    "meta": {
+      "Artist": "Unknown authorUnknown author",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "1950-07-16",
+      "ImageDescription": "Alcides Ghiggia scoring the 2nd goal"
+    }
+  },
+  {
+    "name": "maraca-4",
+    "file": "maraca-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Est%C3%A1dio_do_Maracan%C3%A3_from_mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Estádio do Maracanã from mountain.jpg",
+    "bytes": 5985024,
+    "meta": {
+      "Artist": "Rodrigo Soldon from Rio de Janeiro, Brazil",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2008-05-21 17:13",
+      "ImageDescription": "Rio de Janeiro, Brasil.\nO Estádio Jornalista Mário Filho, mais conhecido como Maracanã, é um estádio de futebol localizado no Rio de Janeiro e inaugurado em 1950, tendo sido utilizado na Copa do Mundo de Futebol daquele ano. Desde então, o Maracanã foi palco de grandes momentos do futebol brasileiro"
+    }
+  },
+  {
+    "name": "maraca-5",
+    "file": "maraca-5.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/MARACAN%C3%83_2014_DSC06703.png/3840px-MARACAN%C3%83_2014_DSC06703.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:MARACANÃ 2014 DSC06703.png",
+    "bytes": 4537364,
+    "meta": {
+      "Artist": "GeisaMaria",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2014-06-01 01:05:58",
+      "ImageDescription": "MARACANÃ_2014,_Estádio_Jornalista_Mário_Filho,_Rio de Janeiro,_ inaugurado_em_1950,_em_fase_final_das_obras_para_a_Copa_do_Mundo_de_Futebol_2014,_a_ser_realizada_no_Brasil."
+    }
+  },
+  {
+    "name": "maraca-6",
+    "file": "maraca-6.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Maracan%C3%A3_%282025%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Maracanã (2025) logo.png",
+    "bytes": 41967,
+    "meta": {
+      "Artist": "Maracanã Stadium",
+      "LicenseShortName": "Public domain",
+      "DateTimeOriginal": "2025",
+      "ImageDescription": "The logo of Maracanã Stadium – stadium in Rio de Janeiro, Brazil"
+    }
+  },
+  {
+    "name": "maracanazo",
+    "file": "maracanazo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Gol_ghiggia_vs_brasil.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://es.wikipedia.org/wiki/Maracanazo",
+    "bytes": 170194
+  },
+  {
+    "name": "maracapt",
+    "file": "maracapt.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Urug1950.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://pt.wikipedia.org/wiki/Maracanaço",
     "bytes": 64937
   },
   {
-    "name": "bra58-1",
-    "file": "bra58-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Museu_do_Futebol_%28Camisa_sele%C3%A7%C3%A3o_brasileira%29_%281958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Museu do Futebol (Camisa seleção brasileira) (1958).jpg",
-    "bytes": 742874,
-    "meta": {
-      "Artist": "Governo do Estado de São Paulo",
-      "LicenseShortName": "CC BY 2.0",
-      "ImageDescription": "Torcedores assistem o jogo Brasil X Sérvia  no Museu do Futebol. O Museu vai transmitir os jogos na Sala Jogo de Corpo, em um espaço decorado especialmente para a competição.\n\nAlém dos jogos, o espaço terá opções de interatividade e programação especial de conteúdo. Local: São Paulo/SP Data: 27/06/2"
-    }
+    "name": "stadium",
+    "file": "stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Maracana_2022.jpg/3840px-Maracana_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/Maracanã_Stadium",
+    "bytes": 2811159
   },
   {
-    "name": "bra58-2",
-    "file": "bra58-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Werner_Haberkorn_-_Retrato_de_Gilmar_dos_Santos_Neves_-_Goleiro_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol_nas_copas_do_mundo_de_1954._1958._1962_e_1966_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Werner Haberkorn - Retrato de Gilmar dos Santos Neves - Goleiro da Seleção Brasileira de Futebol nas copas do mundo de 1954. 1958. 1962 e 1966 (cropped).jpg",
-    "bytes": 1665297,
-    "meta": {
-      "Artist": "Werner Haberkorn/Museu Paulista da USP",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Obra que integra o acervo do Museu Paulista da USP. Coleção Werner Haberkorn"
-    }
+    "name": "ghiggia",
+    "file": "ghiggia.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/AS_Roma_-_Alcides_Ghiggia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Alcides_Ghiggia",
+    "bytes": 162827
   },
   {
-    "name": "bra58-3",
-    "file": "bra58-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Werner_Haberkorn_-_Retrato_de_Gilmar_dos_Santos_Neves_-_Goleiro_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol_nas_copas_do_mundo_de_1954._1958._1962_e_1966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Werner Haberkorn - Retrato de Gilmar dos Santos Neves - Goleiro da Seleção Brasileira de Futebol nas copas do mundo de 1954. 1958. 1962 e 1966.jpg",
-    "bytes": 2109733,
-    "meta": {
-      "Artist": "Werner Haberkorn/Museu Paulista da USP",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Obra que integra o acervo do Museu Paulista da USP. Coleção Werner Haberkorn"
-    }
-  },
-  {
-    "name": "schleepg",
-    "file": "schleepg.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Aldyr_schlee_minc_2015.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "source": "https://pt.wikipedia.org/wiki/Aldyr_Garcia_Schlee",
-    "bytes": 558145
-  },
-  {
-    "name": "flagbr",
-    "file": "flagbr.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/3840px-Flag_of_Brazil.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Flag of Brazil.svg",
-    "bytes": 214908,
-    "meta": {
-      "Artist": "Raimundo Teixeira Mendes",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1992-05-11",
-      "ImageDescription": "Flag of Brazil"
-    }
-  },
-  {
-    "name": "flaguy",
-    "file": "flaguy.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/3840px-Flag_of_Uruguay.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Flag of Uruguay.svg",
-    "bytes": 166931,
-    "meta": {
-      "Artist": "See File history below for details.",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "1830-present",
-      "ImageDescription": "Flag of Uruguay"
-    }
-  },
-  {
-    "name": "shirt-1",
-    "file": "shirt-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Nike_Brazil_national_football_team_home_jersey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Nike Brazil national football team home jersey.JPG",
-    "bytes": 1026564,
-    "meta": {
-      "Artist": "BrokenSphere",
-      "LicenseShortName": "CC BY-SA 3.0",
-      "DateTimeOriginal": "2010-06-19",
-      "ImageDescription": "A Nike Brazil national football team home jersey."
-    }
-  },
-  {
-    "name": "shirt-2",
-    "file": "shirt-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Brazil_Jersey_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Brazil Jersey 2010.jpg",
-    "bytes": 588077,
-    "meta": {
-      "Artist": "nahweeyang",
-      "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2010-07-05 14:30:42",
-      "ImageDescription": "This is the Brazillian jersey by Nike for the WC 2010. 5 stars embroiled - 5 times WC winners."
-    }
-  },
-  {
-    "name": "shirt-3",
-    "file": "shirt-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Brazil_WC_2010_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Brazil WC 2010 Jersey.jpg",
-    "bytes": 485272,
-    "meta": {
-      "Artist": "nahweeyang",
-      "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2010-07-05 14:28:06",
-      "ImageDescription": "The most recognized jersey in the world. The yellow shirt, blue shorts, white socks can be seen in every WC since 1930."
-    }
-  },
-  {
-    "name": "shirt-4",
-    "file": "shirt-4.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Brazil_and_Croatia_match_at_the_FIFA_World_Cup_2014-06-12_%2801%29.jpg/3840px-Brazil_and_Croatia_match_at_the_FIFA_World_Cup_2014-06-12_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Brazil and Croatia match at the FIFA World Cup 2014-06-12 (01).jpg",
-    "bytes": 3083165,
-    "meta": {
-      "Artist": "Agência Brasil",
-      "LicenseShortName": "CC BY 3.0 br",
-      "DateTimeOriginal": "2014-06-13 02:48:01",
-      "ImageDescription": "Brazil and Croatia match at the FIFA World Cup 2014-06-12"
-    }
-  },
-  {
-    "name": "kitpage",
-    "file": "kitpage.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Confedera%C3%A7%C3%A3o_Brasileira_de_Futebol_logo_%282020%29.svg/3840px-Confedera%C3%A7%C3%A3o_Brasileira_de_Futebol_logo_%282020%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team",
-    "bytes": 506356
+    "name": "telstar",
+    "file": "telstar.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Telstar_Durlast.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Adidas_Telstar",
+    "bytes": 98291
   }
 ]

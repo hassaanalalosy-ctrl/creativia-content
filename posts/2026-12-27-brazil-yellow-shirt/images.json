@@ -1,15 +1,12 @@
 [
- {"name": "final50", "wiki": "1950_FIFA_World_Cup_final"},
- {"name": "maraca", "search": "Maracanã 1950 Uruguay", "site": "commons.wikimedia.org", "n": 4},
- {"name": "bra50", "search": "Seleção Brasileira 1950", "site": "commons.wikimedia.org", "n": 4},
- {"name": "bra58", "search": "Seleção Brasileira 1958", "site": "commons.wikimedia.org", "n": 3},
- {"name": "bra70", "search": "Brazil 1970 World Cup team Pelé", "site": "commons.wikimedia.org", "n": 4},
- {"name": "schlee", "search": "Aldyr Garcia Schlee", "site": "commons.wikimedia.org", "n": 3},
- {"name": "schleepg", "wiki": "Aldyr_Garcia_Schlee", "site": "pt.wikipedia.org"},
- {"name": "flagbr", "file": "File:Flag of Brazil.svg", "site": "commons.wikimedia.org"},
- {"name": "flaguy", "file": "File:Flag of Uruguay.svg", "site": "commons.wikimedia.org"},
- {"name": "ghiggia", "search": "Ghiggia 1950", "site": "commons.wikimedia.org", "n": 2},
- {"name": "shirt", "search": "Brazil national football team shirt yellow", "site": "commons.wikimedia.org", "n": 4},
- {"name": "correio", "search": "Correio da Manhã jornal 1953", "site": "commons.wikimedia.org", "n": 2},
- {"name": "kitpage", "wiki": "Brazil_national_football_team"}
+ {"name": "maraca", "search": "Maracanã 1950", "site": "commons.wikimedia.org", "n": 6},
+ {"name": "maracanazo", "wiki": "Maracanazo", "site": "es.wikipedia.org"},
+ {"name": "maracapt", "wiki": "Maracanaço", "site": "pt.wikipedia.org"},
+ {"name": "stadium", "wiki": "Maracanã_Stadium"},
+ {"name": "bra50", "search": "Brasil 1950 seleção", "site": "commons.wikimedia.org", "n": 5},
+ {"name": "pele70", "search": "Pelé 1970", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "ghiggia", "wiki": "Alcides_Ghiggia"},
+ {"name": "schleeen", "search": "Schlee", "site": "commons.wikimedia.org", "n": 4},
+ {"name": "telstar", "wiki": "Adidas_Telstar"},
+ {"name": "uy50", "search": "Uruguay 1950 campeón", "site": "commons.wikimedia.org", "n": 3}
 ]

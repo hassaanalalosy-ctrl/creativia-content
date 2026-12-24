@@ -45,8 +45,8 @@ const rings = (g, x, y, t, n, gap) => { for (let i = 0; i < n; i++) { const r = 
 }
 // ===== 2 · Francisco Tarrega, "Gran Vals" =====
 {
-  const k = 2, g = G(k); tg(k); const a = pic('tarrega', 184, 206, 152, g), b = pic('cover', 26, 206, 140, g); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, W(k, 4).s - 0.05, { x: -80, opacity: 0, rotation: -8 }, 0.5); cue(W(k, 4).s, 'pop', 0.45);
-  say(k, 0, 3, { y: 114, size: 26, hero: { 2: 31, 3: 31 } }); say(k, 4, 6, { y: 432, size: 31, hero: { 5: 39, 6: 39 } }); end(k, g, 'flash');
+  const k = 2, g = G(k); tg(k); const a = pic('tarrega', 188, 216, 146, g), b = pic('cover', 28, 216, 134, g); enter(a, T0(k) + 0.05, { x: 80, opacity: 0 }, 0.5); enter(b, W(k, 4).s - 0.05, { x: -80, opacity: 0, rotation: -8 }, 0.5); cue(W(k, 4).s, 'pop', 0.45);
+  say(k, 0, 3, { y: 110, size: 25, hero: { 2: 29, 3: 29 } }); say(k, 4, 6, { y: 440, size: 28, hero: { 5: 34, 6: 34 } }); end(k, g, 'flash');
 }
 // ===== 3 · Listen: the phrase on a staff =====
 {
@@ -54,18 +54,18 @@ const rings = (g, x, y, t, n, gap) => { for (let i = 0; i < n; i++) { const r = 
   const N = [['E', 10, 0.5], ['D', 9, 0.5], ['F', 4, 1], ['G', 5, 1], ['C', 8, 0.5], ['B', 7, 0.5], ['D', 2, 1], ['E', 3, 1], ['B', 7, 0.5], ['A', 6, 0.5], ['C', 1, 1], ['E', 3, 1], ['A', 6, 3]], t0 = W(k, 4).e + 0.25; let b = 0; cue(t0, 'gran-vals', 0.95);
   const bar = div('left:26px;top:36px;width:3px;height:132px;border-radius:2px;background:#1FAF55', card); fade(bar, t0 - 0.1, 0.1); tl.fromTo(bar, { x: 0 }, { x: 262, duration: 3.0, ease: 'none', immediateRender: true }, t0);
   N.forEach(([c, s, d], i) => { const x = 26 + b * (262 / 10), y = 146 - s * 8, t = t0 + b * 0.3, h = div('left:' + (x - 8) + 'px;top:' + (y - 6) + 'px;width:17px;height:13px;border-radius:50%;background:#2B1D10;transform:rotate(-18deg)', card), st = div('left:' + (x + (s > 5 ? -7 : 6)) + 'px;top:' + (s > 5 ? y : y - 40) + 'px;width:2px;height:40px;background:#2B1D10', card); [h, st].forEach(q => tl.fromTo(q, { opacity: 0.18 }, { opacity: 1, duration: 0.08, immediateRender: true }, t)); tl.to(h, { backgroundColor: '#1FAF55', scale: 1.5, duration: 0.08 }, t); tl.to(h, { backgroundColor: '#2B1D10', scale: 1, duration: 0.3 }, t + 0.16); b += d; });
-  say(k, 0, 2, { y: 122, size: 31, hero: { 1: 37, 2: 37 } }); say(k, 3, 4, { y: 440, size: 34, hero: { 3: 46 } }); end(k, g, 'whip');
+  say(k, 0, 2, { y: 122, size: 28, hero: { 1: 33, 2: 33 } }); say(k, 3, 4, { y: 440, size: 34, hero: { 3: 46 } }); end(k, g, 'whip');
 }
 // ===== 4 · 1992: Nokia wants calm music for an ad =====
 {
-  const k = 4, g = G(k); tg(k); const p = pic('n1011', 130, 200, 112, g); enter(p, T0(k) + 0.05, { y: 70, opacity: 0 }, 0.5); const l = im('logo', 28, 0, 0, g); l.remove(); const n = div('left:18px;top:270px;width:104px;text-align:center;direction:ltr;font-weight:800;font-size:40px;line-height:46px;color:' + YEL, g, '1992'); enter(n, W(k, 1).s, { scale: 1.8, opacity: 0 }, 0.4, 'back.out(1.6)'); cue(W(k, 1).s, 'impact', 0.4);
+  const k = 4, g = G(k); tg(k); const p = pic('n1011', 130, 210, 106, g); enter(p, T0(k) + 0.05, { y: 70, opacity: 0 }, 0.5); const l = im('logo', 28, 0, 0, g); l.remove(); const n = div('left:18px;top:270px;width:104px;text-align:center;direction:ltr;font-weight:800;font-size:40px;line-height:46px;color:' + YEL, g, '1992'); enter(n, W(k, 1).s, { scale: 1.8, opacity: 0 }, 0.4, 'back.out(1.6)'); cue(W(k, 1).s, 'impact', 0.4);
   ['♪', '♫', '♪'].forEach((c, i) => { const q = div('left:' + (262 + i * 22) + 'px;top:' + (330 - i * 38) + 'px;font-size:' + (34 + i * 6) + 'px;line-height:44px;color:#9BFFC2', g, c); enter(q, W(k, 5).s + i * 0.18, { y: 40, opacity: 0, rotation: -20 }, 0.5); });
-  say(k, 0, 3, { y: 118, size: 28, hero: { 1: 34, 3: 36 } }); say(k, 4, 7, { y: 438, size: 28, hero: { 5: 35, 6: 35 } }); end(k, g, 'flash');
+  say(k, 0, 3, { y: 118, size: 25, hero: { 1: 29, 3: 31 } }); say(k, 4, 7, { y: 438, size: 28, hero: { 5: 35, 6: 35 } }); end(k, g, 'flash');
 }
 // ===== 5 · Public domain =====
 {
-  const k = 5, g = G(k); tg(k); const p = pic('cover', 106, 204, 148, g); enter(p, T0(k) + 0.02, { rotation: -10, scale: 0.8, opacity: 0 }, 0.5); const s = div('left:62px;top:270px;width:236px;height:64px;border:6px solid #1FAF55;border-radius:14px;color:#0E7A38;background:rgba(247,241,227,0.94);font-weight:800;font-size:36px;line-height:50px;text-align:center', g, 'حقوق مفتوحة'); tl.fromTo(s, { scale: 2.4, opacity: 0, rotation: -18 }, { scale: 1, opacity: 1, rotation: -7, duration: 0.32, ease: 'power4.in', immediateRender: true }, W(k, 2).s - 0.15); cue(W(k, 2).s + 0.15, 'impact', 0.6);
-  say(k, 0, 2, { y: 120, size: 27, hero: { 2: 33 } }); say(k, 3, 7, { y: 440, size: 28, hero: { 5: 35 } }); end(k, g, 'whip');
+  const k = 5, g = G(k); tg(k); const p = pic('cover', 110, 218, 140, g); enter(p, T0(k) + 0.02, { rotation: -10, scale: 0.8, opacity: 0 }, 0.5); const s = div('left:62px;top:282px;width:236px;height:64px;border:6px solid #1FAF55;border-radius:14px;color:#0E7A38;background:rgba(247,241,227,0.94);font-weight:800;font-size:36px;line-height:50px;text-align:center', g, 'حقوق مفتوحة'); tl.fromTo(s, { scale: 2.4, opacity: 0, rotation: -18 }, { scale: 1, opacity: 1, rotation: -7, duration: 0.32, ease: 'power4.in', immediateRender: true }, W(k, 2).s - 0.15); cue(W(k, 2).s + 0.15, 'impact', 0.6);
+  say(k, 0, 2, { y: 118, size: 25, hero: { 2: 30 } }); say(k, 3, 7, { y: 440, size: 28, hero: { 5: 35 } }); end(k, g, 'whip');
 }
 // ===== 6 · 1994: "Type 7" in the menu =====
 {
@@ -87,9 +87,9 @@ const rings = (g, x, y, t, n, gap) => { for (let i = 0; i < n; i++) { const r = 
 // ===== 9-10 · The SMS tone is Morse =====
 const mor = [[0, 1], [2, 1], [4, 1], [8, 3], [12, 3], [18, 1], [20, 1], [22, 1]];
 {
-  const k = 9, g = G(k); tg(k); const p = im('phone', 128, 204, 96, g); enter(p, T0(k) + 0.05, { y: 60, opacity: 0 }, 0.5); const e = div('left:234px;top:210px;width:66px;height:46px;border-radius:8px;background:#EFF7F1', g, '<svg width="66" height="46" viewBox="0 0 66 46"><path d="M4 5L33 27L62 5" fill="none" stroke="#1B6B41" stroke-width="5" stroke-linejoin="round"/></svg>'); enter(e, W(k, 4).s - 0.05, { scale: 0, opacity: 0 }, 0.45, 'back.out(1.9)');
+  const k = 9, g = G(k); tg(k); const p = im('phone', 136, 200, 86, g); enter(p, T0(k) + 0.05, { y: 60, opacity: 0 }, 0.5); const e = div('left:234px;top:210px;width:66px;height:46px;border-radius:8px;background:#EFF7F1', g, '<svg width="66" height="46" viewBox="0 0 66 46"><path d="M4 5L33 27L62 5" fill="none" stroke="#1B6B41" stroke-width="5" stroke-linejoin="round"/></svg>'); enter(e, W(k, 4).s - 0.05, { scale: 0, opacity: 0 }, 0.45, 'back.out(1.9)');
   const t0 = W(k, 5).e + 0.3; cue(t0, 'morse-sms', 0.6); mor.forEach(([a, d]) => { tl.to(e, { scale: 1.22, backgroundColor: '#FFD84A', duration: 0.04 }, t0 + a * 0.1); tl.to(e, { scale: 1, backgroundColor: '#EFF7F1', duration: 0.05 }, t0 + (a + d) * 0.1); }); buzz(p, t0, 2.4);
-  mor.forEach(([a, d], i) => { const x = 62 + a * 10.6, q = div('left:' + x + 'px;top:424px;width:' + d * 10.6 + 'px;height:10.6px;border-radius:6px;background:#FFD84A', g); fade(q, t0 + a * 0.1, 0.05); });
+  mor.forEach(([a, d], i) => { const x = 62 + a * 10.6, q = div('left:' + x + 'px;top:418px;width:' + d * 10.6 + 'px;height:10.6px;border-radius:6px;background:#FFD84A', g); fade(q, t0 + a * 0.1, 0.05); });
   say(k, 0, 2, { y: 122, size: 32, hero: { 1: 40 } }); say(k, 3, 5, { y: 458, size: 31, hero: { 5: 42 } }); end(k, g, 'whip');
 }
 {
@@ -98,11 +98,11 @@ const mor = [[0, 1], [2, 1], [4, 1], [8, 3], [12, 3], [18, 1], [20, 1], [22, 1]]
 }
 // ===== 11 · PAYOFF =====
 {
-  const k = 11; tg(k); cue(T0(k), 'riser', 0.3); const f = shot('tarrega', k, { x: 0.45, y: 0.4, z: 1.0, shade: 0.45 }, { x: 0.42, y: 0.28, z: 1.3 }); plate(k, 0, 4, { y: 116, size: 26, hero: { 1: 32, 2: 32 } }, [2]); plate(k, 5, 8, { y: 434, size: 29, hero: { 7: 35, 8: 37 } }, [1]); cue(W(k, 8).s, 'impact', 0.45); cut(f, T1(k) - 0.1);
+  const k = 11; tg(k); cue(T0(k), 'riser', 0.3); const f = shot('tarrega', k, { x: 0.47, y: 0.21, z: 2.3, shade: 0.4 }, { z: 2.05 }); plate(k, 0, 4, { y: 98, size: 23, hero: { 1: 27, 2: 27 } }, [2]); plate(k, 5, 8, { y: 434, size: 29, hero: { 7: 35, 8: 37 } }, [1]); cue(W(k, 8).s, 'impact', 0.45); cut(f, T1(k) - 0.1);
 }
 // ===== 12 · Nokia or Sony Ericsson? =====
 {
   const k = 12, g = G(k); tg(k); const bx = (x, c) => div('left:' + x + 'px;top:206px;width:142px;height:200px;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,' + c + ');box-shadow:0 20px 40px rgba(0,0,0,0.45)', g), a = bx(192, '#1C4FA0,#0B2450'), b = pic('se', 26, 206, 142, g, { h: 200 }); im('phone', 31, 10, 80, a); enter(a, T0(k) + 0.05, { x: 60, opacity: 0 }, 0.5); enter(b, T0(k) + 0.15, { x: -60, opacity: 0 }, 0.5); [[a, 3], [b, 5]].forEach(([n, i]) => { tl.to(n, { scale: 1.04, duration: 0.25, yoyo: true, repeat: 1 }, W(k, i).s); cue(W(k, i).s, 'pop', 0.35); });
-  word('نوكيا', 0, 422, 32, W(k, 3).s, { kash: false, hero: false, css: 'left:192px;width:142px;text-align:center;color:#7FB2FF', from: 1.3 }); word('سوني إريكسون', 0, 426, 24, W(k, 5).s, { kash: false, hero: false, css: 'left:16px;width:162px;text-align:center;color:#FF9A4A', from: 1.2 }); say(k, 0, 6, { y: 112, size: 25 }); lastOut(k, g);
+  word('نوكيا', 0, 422, 32, W(k, 3).s, { kash: false, hero: false, css: 'left:192px;width:142px;text-align:center;color:#7FB2FF', from: 1.3 }); word('سوني إريكسون', 0, 428, 23, W(k, 5).s, { kash: false, hero: false, css: 'left:12px;width:166px;text-align:center;color:#FF9A4A', from: 1.05 }); say(k, 0, 6, { y: 112, size: 25 }); lastOut(k, g);
 }
 endCard();

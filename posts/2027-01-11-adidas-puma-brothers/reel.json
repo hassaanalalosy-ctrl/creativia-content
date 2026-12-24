@@ -17,7 +17,22 @@
   "https://global.chinadaily.com.cn/english/doc/2005-11/08/content_492382.htm",
   "https://www.mentalfloss.com/history/family-feud-behind-adidas-puma"
  ],
- "images": {},
+ "images": {
+  "adi": "posts/2027-01-11-adidas-puma-brothers/img/x_adi.jpg",
+  "adihq": "posts/2027-01-11-adidas-puma-brothers/img/x_adihq.jpg",
+  "factory": "posts/2027-01-11-adidas-puma-brothers/img/x_factory.jpg",
+  "grave": "posts/2027-01-11-adidas-puma-brothers/img/x_grave.jpg",
+  "ladi": "posts/2027-01-11-adidas-puma-brothers/img/x_ladi.png",
+  "lpuma": "posts/2027-01-11-adidas-puma-brothers/img/x_lpuma.png",
+  "pele": "posts/2027-01-11-adidas-puma-brothers/img/x_pele.jpg",
+  "pele70": "posts/2027-01-11-adidas-puma-brothers/img/x_pele70.jpg",
+  "pshoe": "posts/2027-01-11-adidas-puma-brothers/img/x_pshoe.jpg",
+  "pumahq": "posts/2027-01-11-adidas-puma-brothers/img/x_pumahq.jpg",
+  "rudi": "posts/2027-01-11-adidas-puma-brothers/img/x_rudi.jpg",
+  "samba": "posts/2027-01-11-adidas-puma-brothers/img/x_samba.jpg",
+  "street": "posts/2027-01-11-adidas-puma-brothers/img/x_street.jpg",
+  "town": "posts/2027-01-11-adidas-puma-brothers/img/x_town.jpg"
+ },
  "scenesFile": "scenes.js",
  "scenes": [
   {

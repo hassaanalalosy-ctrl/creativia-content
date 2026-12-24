@@ -1,0 +1,99 @@
+{
+ "id": "2027-01-20-pubg-frying-pan",
+ "topic": "Why PUBG's frying pan is bulletproof: two mistakes. Greene misremembered a pan in Battle Royale (it was a pot lid); programmer Marek Krasowski gave the pan collision to swat grenades as a test and it shipped by accident; players found it stops bullets, even on your back.",
+ "category": "ألعاب · تصميم ألعاب",
+ "format": "reel",
+ "engine": 6,
+ "mode": "dark",
+ "badge": "قصة لعبة",
+ "music": "assets/music/viacheslavstarostin-upbeat-upbeat-music-627648.mp3",
+ "musicStart": 0,
+ "voice": true,
+ "coverAt": 1.8,
+ "sources": [
+  "https://kotaku.com/pubgs-bulletproof-frying-pan-was-a-happy-accident-1819856933",
+  "https://gamedeveloper.com/game-platforms/-i-battlegrounds-i-beloved-butt-protecting-frying-pan-was-an-accidental-addition",
+  "https://www.pcgamer.com/uk/making-pubgs-desert-map",
+  "https://attackofthefanboy.com/news/pubg-creator-explains-the-origin-of-the-games-most-notorious-item-the-pan/",
+  "https://www.middleeasteye.net/news/last-gamer-standing-iraqi-youth-vow-keep-playing-popular-pubg-game"
+ ],
+ "images": {},
+ "scenesFile": "scenes.js",
+ "scenes": [
+  {
+   "say": "لاحظت شلون الطاوة بلعبة ببجي تصد الرصاص؟",
+   "dur": 2,
+   "voice": "لاحِظِت شلون الطّاوة بلُعبة بَبجي تصِدّ الرُّصاص؟"
+  },
+  {
+   "say": "مو فكرة عبقرية… هاي غلطتين ورا بعض!",
+   "dur": 2,
+   "voice": "مو فِكرة عَبقَرِيّة… هاي غَلطتَين وَرا بَعَض!"
+  },
+  {
+   "say": "الأولى: صانع اللعبة، بريندان غرين، يعشق فيلم ياباني.",
+   "dur": 2,
+   "voice": "الأولى: صانِع اللُّعبة، بريندان غرين، يِعشَق فيلم ياباني."
+  },
+  {
+   "say": "وتذكر بالفيلم سلاح طاوة، فحطها باللعبة.",
+   "dur": 2,
+   "voice": "وتذَكَّر بالفيلم سِلاح طاوة، فَحَطّها باللُّعبة."
+  },
+  {
+   "say": "بس بالفيلم ماكو طاوة أصلاً، جان غطا جدر!",
+   "dur": 2,
+   "voice": "بَس بالفيلم ماكو طاوة أَصلاً، كان غَطا جِدِر!"
+  },
+  {
+   "say": "الثانية: أرادوا الطاوة تضرب الرمانات وترجعها.",
+   "dur": 2,
+   "voice": "الثّانية: أَرادوا الطّاوة تِضرُب الرُّمّانات وترَجِّعها."
+  },
+  {
+   "say": "فالمبرمج خلاها جسم صلب، مجرد تجربة، وراحوا ناموا.",
+   "dur": 2,
+   "voice": "فَالمُبَرمِج خَلّاها جِسم صُلُب، مُجَرَّد تَجرُبة، وراحوا ناموا."
+  },
+  {
+   "say": "والتجربة نزلت بالتحديث، بالغلط!",
+   "dur": 2,
+   "voice": "والتَّجرُبة نِزلَت بالتَّحديث، بالغَلَط!"
+  },
+  {
+   "say": "واللاعبين اكتشفوا: تصد الرصاص، حتى وهي معلقة ورا ظهرك!",
+   "dur": 2,
+   "voice": "واللّاعبين اِكتِشفوا: تصِدّ الرُّصاص، حَتّى وهِيَّ مُعَلَّقة وَرا ظَهرَك!"
+  },
+  {
+   "say": "غرين انصدم، بس عجبته، وخلاها باللعبة!",
+   "dur": 2,
+   "voice": "غرين اِنصِدَم، بَس عِجبَتَه، وخَلّاها باللُّعبة!"
+  },
+  {
+   "say": "ومن يومها، الطاوة صارت رمز ببجي.",
+   "dur": 2,
+   "voice": "ومِن يومها، الطّاوة صارَت رَمِز بَبجي."
+  },
+  {
+   "say": "وبالعراق؟ البرلمان صوت على حظرها، والشباب ظلوا يلعبون!",
+   "dur": 2,
+   "voice": "وبالعِراق؟ البَرلَمان صَوَّت عَلى حَظرها، والشَّباب ظَلّوا يِلعَبون!"
+  },
+  {
+   "say": "يعني أحلى فكرة باللعبة، جت من غلطة!",
+   "dur": 2,
+   "voice": "يَعني أَحلى فِكرة باللُّعبة، جَت مِن غَلطة!"
+  },
+  {
+   "say": "وانت، فريق ببجي لو فريق فورتنايت؟",
+   "dur": 2,
+   "voice": "وإنتَ، فَريق بَبجي لو فَريق فورتنايت؟"
+  },
+  {
+   "type": "end",
+   "dur": 3
+  }
+ ],
+ "caption": "أقوى درع بببجي مو درع… طاوة مطبخ! بس تدري إنها موجودة بسبب غلطتين؟ ✦\n\nالغلطة الأولى: صانع اللعبة Brendan Greene يحب الفيلم الياباني Battle Royale، وحط الطاوة لأنه تذكرها سلاح بالفيلم. بعدين طلع بالفيلم غطا جدر، مو طاوة!\n\nالغلطة الثانية: أراد اللاعب يكدر يضرب الرمانة بالطاوة ويرجعها، فالمبرمج Marek Krasowski خلاها جسم صلب كتجربة. التجربة نزلت بالتحديث بالغلط، واللاعبين اكتشفوا إنها تصد الرصاص، حتى وهي معلقة ورا ظهرهم. غرين عجبته الفكرة، وظلت.\n\nوبالعراق؟ بأبريل 2019 البرلمان صوت على حظر ببجي وفورتنايت، وهواي شباب ظلوا يلعبون.\n\nالدرس: مو كل غلطة لازم تنمسح. بعضها يصير أشهر شي بشغلك.\n\nانت فريق ببجي لو فورتنايت؟ 🍳 لو 🏗️\n\n@pubg\nالصور: KRAFTON (PUBG) · Wikimedia Commons · رسوم الطاوة توضيحية من كريتيفيا\nالمصادر: Kotaku · Game Developer · PC Gamer · Attack of the Fanboy · Middle East Eye\n\n#كريتيفيا #ببجي #ألعاب #تصميم_ألعاب #PUBG #PUBGMobile #GameDesign #فورتنايت"
+}

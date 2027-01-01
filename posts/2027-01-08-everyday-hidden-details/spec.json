@@ -16,29 +16,97 @@
   "https://www.rd.com/article/hole-in-pen-cap/"
  ],
  "slides": [
-  {"type": "coverImage", "badge": "تفاصيل مخفية", "image": "posts/2027-01-08-everyday-hidden-details/img/cover.jpg",
-   "title": "لاحظت الخط البارز على حرف F؟",
+  {
+   "type": "coverImage",
+   "badge": "تفاصيل مخفية",
+   "image": "posts/2027-01-08-everyday-hidden-details/img/cover.jpg",
+   "title": "ليش حرف F عليه خط بارز؟",
    "credit": "تصوير: Jonymamilou · Wikimedia Commons",
-   "chips": [{"icon": "box", "label": "تصميم منتجات"}], "kreti": false},
-  {"type": "inner", "image": "posts/2027-01-08-everyday-hidden-details/img/k3.jpg", "title": "حتى تكتب بلا ما تباوع",
+   "chips": [
+    {
+     "icon": "box",
+     "label": "تصميم منتجات"
+    }
+   ],
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2027-01-08-everyday-hidden-details/img/k3.jpg",
+   "title": "حتى تكتب بلا ما تباوع",
    "body": "أصابعك السبابة تلكى F و J باللمس، وباقي الأصابع تصف على نفس السطر. نفس الفكرة برقم 5 بالحاسبة.",
-   "credit": "تصوير: Brion Testaccount · Wikimedia Commons", "chip": {"icon": "type", "label": "1 · الكيبورد"}, "kreti": false},
-  {"type": "inner", "image": "posts/2027-01-08-everyday-hidden-details/img/f4.jpg", "title": "السهم يكلك وين فتحة البانزين",
+   "credit": "تصوير: Brion Testaccount",
+   "chip": {
+    "icon": "type",
+    "label": "الكيبورد"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2027-01-08-everyday-hidden-details/img/fuel.jpg",
+   "title": "السهم يكلك وين فتحة البانزين",
    "body": "السهم الصغير جنب علامة المضخة يأشّر على جهة الفتحة بسيارتك: يمين لو يسار. ما تحتاج تطلع تشوف.",
-   "credit": "تصوير: Thomas Doerfer · Wikimedia Commons", "chip": {"icon": "spark", "label": "2 · السيارة"}, "kreti": false},
-  {"type": "inner", "image": "posts/2027-01-08-everyday-hidden-details/img/pocket-2.jpg", "title": "الجيب الصغير جان للساعة",
+   "credit": "تصوير: Thomas Doerfer",
+   "chip": {
+    "icon": "spark",
+    "label": "السيارة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2027-01-08-everyday-hidden-details/img/pocket-2.jpg",
+   "title": "الجيب الصغير جان للساعة",
    "body": "بأول جينز من ليفايز سنة 1873 انحط هالجيب لساعة الجيب، لأن الساعات وقتها ما جانت بالإيد. وبقى لليوم.",
-   "credit": "تصوير: halfrain · Wikimedia Commons", "chip": {"icon": "clock", "label": "3 · الجينز"}, "kreti": false},
-  {"type": "inner", "image": "posts/2027-01-08-everyday-hidden-details/img/w-3.jpg", "title": "الثقب الصغير بشباك الطيارة",
+   "credit": "تصوير: halfrain",
+   "chip": {
+    "icon": "clock",
+    "label": "الجينز"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2027-01-08-everyday-hidden-details/img/w-3.jpg",
+   "title": "الثقب الصغير بشباك الطيارة",
    "body": "الشباك 3 طبقات، والثقب بالطبقة الوسطى يوازن الضغط حتى تتحمله الخارجية، ويمنع الضباب بين الطبقات.",
-   "credit": "تصوير: Didier Duforest · Wikimedia Commons", "chip": {"icon": "star", "label": "4 · الطيارة"}, "kreti": false},
-  {"type": "inner", "image": "posts/2027-01-08-everyday-hidden-details/img/c-6.jpg", "title": "الثقب براس غطاء القلم",
+   "credit": "تصوير: Didier Duforest",
+   "chip": {
+    "icon": "star",
+    "label": "الطيارة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "posts/2027-01-08-everyday-hidden-details/img/c-6.jpg",
+   "title": "الثقب براس غطاء القلم",
    "body": "إذا طفل بلع الغطاء بالغلط، الثقب يخلي الهوا يعبر. بيك تكول أغطيتها تتبع معيار الأمان ISO 11540.",
-   "credit": "تصوير: Carlos Delgado · Wikimedia Commons", "chip": {"icon": "pen", "label": "5 · القلم"}, "kreti": false},
-  {"type": "text", "tag": "الخلاصة", "tagIcon": "spark", "title": "5 تفاصيل و5 أسباب",
-   "points": ["F و J: مكان أصابعك باللمس", "سهم البانزين: جهة الفتحة", "جيب الجينز الصغير: للساعة", "ثقب الشباك: يوازن الضغط", "ثقب الغطاء: أمان للأطفال"],
-   "note": "احفظها!"},
-  {"type": "end"}
+   "credit": "تصوير: Carlos Delgado",
+   "chip": {
+    "icon": "pen",
+    "label": "القلم"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "الخلاصة",
+   "tagIcon": "spark",
+   "title": "5 تفاصيل و5 أسباب",
+   "points": [
+    "F و J: مكان أصابعك باللمس",
+    "سهم البانزين: جهة الفتحة",
+    "جيب الجينز الصغير: للساعة",
+    "ثقب الشباك: يوازن الضغط",
+    "ثقب الغطاء: أمان للأطفال"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
  ],
  "caption": "لاحظت الخط البارز على حرف F بالكيبورد؟ مو غلطة مصنع ✦\n\nاكو تفاصيل صغيرة نشوفها كل يوم وما نفكر بيها، بس كل وحدة وراها سبب تصميم:\n\nالخطين على F و J حتى ترجع أصابعك السبابة لمكانها بلا ما تباوع. والسهم جنب علامة البانزين يكلك فتحة التانكي يا جهة. والجيب الصغير بالجينز انحط بأول جينز من ليفايز سنة 1873 لساعة الجيب.\n\nوبشباك الطيارة اكو ثقب صغير بالطبقة الوسطى يوازن الضغط ويمنع الضباب. وثقب غطاء القلم حتى لو طفل بلعه يضل الهوا يعبر، حسب معيار الأمان ISO 11540 اللي تتبعه بيك.\n\nالدرس: التصميم الزين يحل مشكلة بصمت، حتى ما تنتبه إله.\n\nاحفظ البوست ودزّه لواحد يحب هالتفاصيل 📌\n\nيا وحدة جنت تعرفها؟ 1 لو 2 لو 3 لو 4 لو 5؟\n\nالصور: Jonymamilou · Brion Testaccount · Thomas Doerfer · halfrain · Didier Duforest · Carlos Delgado (Wikimedia Commons)\nالمصادر: Levi Strauss & Co. · BIC · Mental Floss · PCWorld · Motor1 · Snopes · AFAR · TIME\n\n#كريتيفيا #تصميم #تصميم_منتجات #تفاصيل_مخفية #معلومات #ProductDesign #DesignDetails #EverydayDesign"
 }

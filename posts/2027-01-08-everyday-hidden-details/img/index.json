@@ -1,178 +1,422 @@
 [
   {
-    "name": "keys-1",
-    "file": "keys-1.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Buddy_ballads%3B_songs_of_the_A._E._F._%28IA_buddyballadssong00bral%29.pdf/page1-500px-Buddy_ballads%3B_songs_of_the_A._E._F._%28IA_buddyballadssong00bral%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Buddy ballads; songs of the A. E. F. (IA buddyballadssong00bral).pdf",
-    "bytes": 129390,
+    "name": "k1",
+    "file": "k1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Keyboard_Close_Up.jpg/3840px-Keyboard_Close_Up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Keyboard_Close_Up.jpg",
+    "bytes": 914962,
     "meta": {
-      "Artist": "Braley, Berton, b. 1882",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Subjects: World War, 1914-1918"
-    }
-  },
-  {
-    "name": "keys-2",
-    "file": "keys-2.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suggested_minimum_performance_specifications_for_underground_coal_mine_environmental_monitoring_systems_%28IA_suggestedminimum00wels%29.pdf/page1-960px-Suggested_minimum_performance_specifications_for_underground_coal_mine_environmental_monitoring_systems_%28IA_suggestedminimum00wels%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Suggested minimum performance specifications for underground coal mine environmental monitoring systems (IA suggestedminimum00wels).pdf",
-    "bytes": 26732,
-    "meta": {
-      "Artist": "Welsh, Jeffrey H\nCohen, A. F\nChilton, J. E",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Bibliography: p. 27-28\n\nSubjects: Coal mines and mining; Environmental monitoring"
-    }
-  },
-  {
-    "name": "keys-3",
-    "file": "keys-3.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Complete_Caligraph_instructor%3B_%28IA_completecaligrap00barn%29.pdf/page1-500px-Complete_Caligraph_instructor%3B_%28IA_completecaligrap00barn%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Complete Caligraph instructor; (IA completecaligrap00barn).pdf",
-    "bytes": 33291,
-    "meta": {
-      "Artist": "Barnes, Lovisa Ellen, \"Mrs. A. J. Barnes.\" [from old catalog]",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Subjects: Typewriting; Commercial correspondence"
-    }
-  },
-  {
-    "name": "keys-4",
-    "file": "keys-4.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Portsmouth_fastener_manufacturing_workstation-_P.N.S._user%27s_manual_%28IA_portsmouthfasten5507leev%29.pdf/page1-1280px-Portsmouth_fastener_manufacturing_workstation-_P.N.S._user%27s_manual_%28IA_portsmouthfasten5507leev%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Portsmouth fastener manufacturing workstation- P.N.S. user's manual (IA portsmouthfasten5507leev).pdf",
-    "bytes": 118118,
-    "meta": {
-      "Artist": "Lee, Vincent J.\nFronczek, Lisa Jean\nGavin, Robert J.\nLee, Kang B.",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Subjects:"
-    }
-  },
-  {
-    "name": "keys-5",
-    "file": "keys-5.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Vocabulary_of_the_double_words_in_the_International_dictionary_for_the_use_of_copy_editors%2C_proof_readers%2C_compositors%2C_copyists%2C_typewriters%2C_etc._%28IA_vocabularyofdoub00russ%29.pdf/page1-960px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Vocabulary of the double words in the International dictionary for the use of copy editors, proof readers, compositors, copyists, typewriters, etc. (IA vocabularyofdoub00russ).pdf",
-    "bytes": 104280,
-    "meta": {
-      "Artist": "Russell, Edwin J., [from old catalog] comp",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "&lt;colgroup width=\"85\"&gt;&lt;/colgroup&gt;&lt;tbody&gt;&lt;/tbody&gt;31 p. 17 cm\n\t\nSubjects: English language -- Compound words"
-    }
-  },
-  {
-    "name": "keys2-1",
-    "file": "keys2-1.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Computer_Entertainer_2-5.pdf/page1-960px-Computer_Entertainer_2-5.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Computer Entertainer 2-5.pdf",
-    "bytes": 364661,
-    "meta": {
-      "Artist": "Computer Entertainer (Marylou Badeaux and Celeste Dolan)",
-      "LicenseShortName": "CC BY 4.0",
-      "DateTimeOriginal": "August 1983",
-      "ImageDescription": "An issue of Video Game Update"
-    }
-  },
-  {
-    "name": "fuel2-1",
-    "file": "fuel2-1.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/ISO_7000_-_Ref-No_0641.svg/3840px-ISO_7000_-_Ref-No_0641.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:ISO 7000 - Ref-No 0641.svg",
-    "bytes": 81152,
-    "meta": {
-      "Artist": "Clemenspool",
+      "Artist": "Alexander-design",
       "LicenseShortName": "CC0",
-      "DateTimeOriginal": "2024-06-27",
-      "ImageDescription": "ISO 7000 - Ref-No 0641 Fuel economy; To indicate fuel economy status ranging from low to high fuel efficiency. To identify the fuel economy gauge."
+      "DateTimeOriginal": "2016-07-17 09:59:53",
+      "ImageDescription": "Close up image of keyboard buttons and design."
     }
   },
   {
-    "name": "fuel2-2",
-    "file": "fuel2-2.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/ISO_7000_-_Ref-No_0245.svg/3840px-ISO_7000_-_Ref-No_0245.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:ISO 7000 - Ref-No 0245.svg",
-    "bytes": 75664,
+    "name": "k2",
+    "file": "k2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Keyboard_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Keyboard_closeup.jpg",
+    "bytes": 153354,
     "meta": {
-      "Artist": "Vectorization:  Mrmw",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "2004-01-15",
-      "ImageDescription": "Symbol 0245 from ISO 7000 - Title/Meaning: Fuel \nFunction/description: To indicate low fuel. To identify the fuel gauge. To identify the fuel filler cap or fill point. May also be used instead of ISO 7000-1551 to indicate fuel level.\n\nApplication referenced in: ISO 17840-4, ISO 2575, ISO 6405-1"
+      "LicenseShortName": "CC BY-SA 3.0"
     }
   },
   {
-    "name": "fuel2-3",
-    "file": "fuel2-3.png",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/ISO_7000_-_Ref-No_0237.svg/3840px-ISO_7000_-_Ref-No_0237.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:ISO 7000 - Ref-No 0237.svg",
-    "bytes": 111701,
+    "name": "k3",
+    "file": "k3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Close-up_keyboard_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Close-up_keyboard_view.jpg",
+    "bytes": 976342,
     "meta": {
-      "Artist": "Vectorization:  Mrmw",
-      "LicenseShortName": "Public domain",
-      "DateTimeOriginal": "2004-01-15",
-      "ImageDescription": "Symbol 0237 from ISO 7000 - Title/Meaning: Unleaded fuel \nFunction/description: To indicate low unleaded fuel. To identify the unleaded fuel gauge. To identify the unleaded fuel filler cap or fill point.\n\nApplication referenced in: ISO 2575, ISO 6727"
-    }
-  },
-  {
-    "name": "pocket-1",
-    "file": "pocket-1.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Jeans-pocket-watch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Jeans-pocket-watch.jpg",
-    "bytes": 3154082,
-    "meta": {
-      "Artist": "Vanroc",
-      "LicenseShortName": "CC BY 4.0",
-      "DateTimeOriginal": "2004-01-01 00:24:46",
-      "ImageDescription": "The Jeans-Pocket Watch. The first of a dozen timepiece designs to carry the 'Ulli' brand."
-    }
-  },
-  {
-    "name": "pocket-2",
-    "file": "pocket-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Peace_%2815607444764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Peace (15607444764).jpg",
-    "bytes": 4768611,
-    "meta": {
-      "Artist": "halfrain",
-      "LicenseShortName": "CC BY-SA 2.0",
-      "DateTimeOriginal": "2015-01-08 14:26",
-      "ImageDescription": "Marvin Peace.\n\nSD15 with 50/1.4a ISO100 f/2.0 1/6sec"
-    }
-  },
-  {
-    "name": "pocket-3",
-    "file": "pocket-3.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Levi%27s_506_front_pocket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source": "https://commons.wikimedia.org/wiki/File:Levi's 506 front pocket.jpg",
-    "bytes": 257181,
-    "meta": {
-      "Artist": "M62",
+      "Artist": "Brion Testaccount",
       "LicenseShortName": "CC BY-SA 3.0",
-      "DateTimeOriginal": "2007-07-16",
-      "ImageDescription": "Levi's 506 jeans, front pocket with watch pocket."
+      "DateTimeOriginal": "2011-12-14 14:19:28",
+      "ImageDescription": "close-up view of Dell Inspiron Duo keyboard"
     }
   },
   {
-    "name": "pocket-4",
-    "file": "pocket-4.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E9%A0%AD%E4%B8%8A%E6%B3%A8%E6%84%8F_%E5%8D%88%E5%BE%8C%E3%81%AE%E7%B4%85%E8%8C%B6_%2827532777319%29.jpg/1920px-%E9%A0%AD%E4%B8%8A%E6%B3%A8%E6%84%8F_%E5%8D%88%E5%BE%8C%E3%81%AE%E7%B4%85%E8%8C%B6_%2827532777319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:頭上注意 午後の紅茶 (27532777319).jpg",
-    "bytes": 1179001,
+    "name": "k4",
+    "file": "k4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%22F%22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:\"F\".JPG",
+    "bytes": 1744903,
     "meta": {
-      "Artist": "John Seb Barber from Leeds, UK",
+      "Artist": "Jonymamilou",
+      "LicenseShortName": "CC BY 2.5",
+      "DateTimeOriginal": "Taken on 7 March 2007",
+      "ImageDescription": "La lettre \"F\" sur un clavier d'ordinateur."
+    }
+  },
+  {
+    "name": "k5",
+    "file": "k5.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Closeup_of_pc_keyboard_buttons._%2849736318492%29.jpg/3840px-Closeup_of_pc_keyboard_buttons._%2849736318492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_pc_keyboard_buttons._(49736318492).jpg",
+    "bytes": 1496011,
+    "meta": {
+      "Artist": "Nenad Stojkovic",
       "LicenseShortName": "CC BY 2.0",
-      "DateTimeOriginal": "2015-03-31 12:49",
-      "ImageDescription": "DSCN1307"
+      "DateTimeOriginal": "2020-04-04 12:08",
+      "ImageDescription": "Closeup of pc keyboard buttons."
     }
   },
   {
-    "name": "pocket-5",
-    "file": "pocket-5.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Life_of_Abraham_Lincoln_-_Bowers_-_1922.djvu/page1-1280px-Life_of_Abraham_Lincoln_-_Bowers_-_1922.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "source": "https://commons.wikimedia.org/wiki/File:Life of Abraham Lincoln - Bowers - 1922.djvu",
-    "bytes": 223493,
+    "name": "f1",
+    "file": "f1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Auto_fuel_gauge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Auto_fuel_gauge.jpg",
+    "bytes": 178340,
     "meta": {
-      "Artist": "John Hugh Bowers",
-      "LicenseShortName": "Public domain",
-      "ImageDescription": "Book, colored wrapper"
+      "LicenseShortName": "CC BY-SA 2.0"
+    }
+  },
+  {
+    "name": "f2",
+    "file": "f2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fuel_gauge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuel_gauge.jpg",
+    "bytes": 6023,
+    "meta": {
+      "LicenseShortName": "GPL"
+    }
+  },
+  {
+    "name": "f3",
+    "file": "f3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mazda_3_Fuel_Gauge.jpg/3840px-Mazda_3_Fuel_Gauge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_3_Fuel_Gauge.jpg",
+    "bytes": 1016304,
+    "meta": {
+      "Artist": "Deloreanman14",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2018-07-03",
+      "ImageDescription": "A digital fuel gauge on a 2018 Mazda 3, showing a full tank along with a distance to empty estimate."
+    }
+  },
+  {
+    "name": "f4",
+    "file": "f4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Tankanzeige.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Tankanzeige.jpg",
+    "bytes": 38066,
+    "meta": {
+      "Artist": "Thomas doerfer",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2007-01-27",
+      "ImageDescription": "Fuel gauge"
+    }
+  },
+  {
+    "name": "f5",
+    "file": "f5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/2003_Honda_Civic_fuel_gauge_empty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Honda_Civic_fuel_gauge_empty.JPG",
+    "bytes": 1528636,
+    "meta": {
+      "Artist": "BrokenSphere",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "Taken on 22 March 2008",
+      "ImageDescription": "The empty fuel indicator displaying on the fuel gauge for a 2003 Honda Civic."
+    }
+  },
+  {
+    "name": "f6",
+    "file": "f6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mazda_3_Fuel_Gauge_Showing_Empty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_3_Fuel_Gauge_Showing_Empty.jpg",
+    "bytes": 1151339,
+    "meta": {
+      "Artist": "Deloreanman14",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2018-07-10",
+      "ImageDescription": "The digital fuel gauge on a 2018 Mazda 3, showing a nearly-empty tank with the low fuel level warning light illuminated."
+    }
+  },
+  {
+    "name": "w1",
+    "file": "w1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/ANA_Boeing_787-8_JA801A_window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-8_JA801A_window.jpg",
+    "bytes": 2399323,
+    "meta": {
+      "Artist": "Spaceaero2",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2011-12-16",
+      "ImageDescription": "ANA Boeing 787-8 JA801A window electrochromism tinting system"
+    }
+  },
+  {
+    "name": "w-1",
+    "file": "w-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2016-09-21_Am_Flughafen_Sch%C3%B6nefeld_04.jpg/960px-2016-09-21_Am_Flughafen_Sch%C3%B6nefeld_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-09-21 Am Flughafen Schönefeld 04.jpg",
+    "bytes": 154937,
+    "meta": {
+      "Artist": "Geoprofi Lars",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2016-09-21 08:44:38",
+      "ImageDescription": "Fenster einer Boeing 737-800"
+    }
+  },
+  {
+    "name": "w-2",
+    "file": "w-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/747_nose_%289452736992%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:747 nose (9452736992).jpg",
+    "bytes": 545480,
+    "meta": {
+      "Artist": "Angelo DeSantis from Berkeley, US",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2012-10-01 06:39",
+      "ImageDescription": "Lufthansa 747-400 at Frankfurt\n\nNote the couple of patches"
+    }
+  },
+  {
+    "name": "w-3",
+    "file": "w-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Air_France_Boeing_777-300ER_Los_Angeles_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Air France Boeing 777-300ER Los Angeles 2022.jpg",
+    "bytes": 1074554,
+    "meta": {
+      "Artist": "Didier Duforest",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2022-06-22",
+      "ImageDescription": "Vue de Los Angeles depuis un Boeing 777-300ER de Air France le 22 juin 2022."
+    }
+  },
+  {
+    "name": "w-4",
+    "file": "w-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Air_plane_window_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Air plane window (Unsplash).jpg",
+    "bytes": 710600,
+    "meta": {
+      "Artist": "Suhyeon Choi choisyeon",
+      "LicenseShortName": "CC0",
+      "DateTimeOriginal": "2017-06-03",
+      "ImageDescription": "Suhyeon Choi 2017-06-03"
+    }
+  },
+  {
+    "name": "w-5",
+    "file": "w-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Air-France-Boeing-777-300ER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Air-France-Boeing-777-300ER.jpg",
+    "bytes": 906522,
+    "meta": {
+      "Artist": "Didier Duforest",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2010-03-01",
+      "ImageDescription": "Vue depuis un hublot d'un Boeing 777-300ER de Air France en vol au dessus de l'Atlantique le 01/03/2010."
+    }
+  },
+  {
+    "name": "w-6",
+    "file": "w-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Aircraft_cabin_insulation_in_a_B747-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Aircraft cabin insulation in a B747-8.jpg",
+    "bytes": 1961498,
+    "meta": {
+      "Artist": "Olivier Cleynen",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2011-06-21",
+      "ImageDescription": "Insulation can be seen around the cabin windows inside the (uncompleted) cabin of the Boeing 747-8I prototype"
+    }
+  },
+  {
+    "name": "w-7",
+    "file": "w-7.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Aircraft_cabin_windows_2026-10-10_1.jpg/3840px-Aircraft_cabin_windows_2026-10-10_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Aircraft cabin windows 2026-10-10 1.jpg",
+    "bytes": 1625861,
+    "meta": {
+      "Artist": "Yelderberry (talk)",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2026-10-10 17:23:15",
+      "ImageDescription": "Aircraft cabin windows"
+    }
+  },
+  {
+    "name": "w-8",
+    "file": "w-8.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aircraft_window_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Aircraft window interior.jpg",
+    "bytes": 395458,
+    "meta": {
+      "Artist": "Kuranosuke Oishi from Milan, Italy",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2005-04-19 16:26:27",
+      "ImageDescription": "Looking out of Aircraft window.NOWHERE LAND"
+    }
+  },
+  {
+    "name": "w-9",
+    "file": "w-9.jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/AirEuropa_MAD-MUC_Oct_2020_18_07_49_835000.jpeg/1920px-AirEuropa_MAD-MUC_Oct_2020_18_07_49_835000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:AirEuropa MAD-MUC Oct 2020 18 07 49 835000.jpeg",
+    "bytes": 903477,
+    "meta": {
+      "Artist": "Robot8A",
+      "LicenseShortName": "CC BY-SA 4.0",
+      "DateTimeOriginal": "2020-10-15 07:39:26",
+      "ImageDescription": "AirEuropa flight Madrid-Munich, October 2020"
+    }
+  },
+  {
+    "name": "w-10",
+    "file": "w-10.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Airliner_cabin_window_%2845202328374%29.jpg/3840px-Airliner_cabin_window_%2845202328374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Airliner cabin window (45202328374).jpg",
+    "bytes": 498389,
+    "meta": {
+      "Artist": "Andrey Filippov 安德烈 from Moscow, Russia",
+      "LicenseShortName": "CC BY 2.0",
+      "DateTimeOriginal": "2018-11-01 12:21",
+      "ImageDescription": "Aircraft cabin windows"
+    }
+  },
+  {
+    "name": "c1",
+    "file": "c1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/4_Bic_Cristal_pens_and_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:4_Bic_Cristal_pens_and_caps.jpg",
+    "bytes": 3833915,
+    "meta": {
+      "Artist": "Carlos Delgado",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-06-03",
+      "ImageDescription": "Four blue, red, black and green BIC pens and four pen caps."
+    }
+  },
+  {
+    "name": "c2",
+    "file": "c2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/04-BICcristal2008-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:04-BICcristal2008-03-26.jpg",
+    "bytes": 395708,
+    "meta": {
+      "Artist": "Trounce",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2008-03-26",
+      "ImageDescription": "BIC cristal pen"
+    }
+  },
+  {
+    "name": "c3",
+    "file": "c3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/03-BICcristal2008-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:03-BICcristal2008-03-26.jpg",
+    "bytes": 349396,
+    "meta": {
+      "Artist": "Trounce",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2008-03-26",
+      "ImageDescription": "BIC cristal pen"
+    }
+  },
+  {
+    "name": "c-1",
+    "file": "c-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/02-BICcristal2008-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:02-BICcristal2008-03-26.jpg",
+    "bytes": 317219,
+    "meta": {
+      "Artist": "Trounce",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2008-03-26",
+      "ImageDescription": "BIC cristal pen"
+    }
+  },
+  {
+    "name": "c-2",
+    "file": "c-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/04-BICcristal2008-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:04-BICcristal2008-03-26.jpg",
+    "bytes": 395708,
+    "meta": {
+      "Artist": "Trounce",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2008-03-26",
+      "ImageDescription": "BIC cristal pen"
+    }
+  },
+  {
+    "name": "c-3",
+    "file": "c-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/05-BICcristal2008-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:05-BICcristal2008-03-26.jpg",
+    "bytes": 426200,
+    "meta": {
+      "Artist": "Trounce",
+      "LicenseShortName": "CC BY 3.0",
+      "DateTimeOriginal": "2008-03-26",
+      "ImageDescription": "BIC cristal pen"
+    }
+  },
+  {
+    "name": "c-4",
+    "file": "c-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/4_BIC_Cristal_pen_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:4 BIC Cristal pen caps.jpg",
+    "bytes": 3399262,
+    "meta": {
+      "Artist": "Carlos Delgado",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-06-03",
+      "ImageDescription": "Four BIC pen caps: black, blue, red and green."
+    }
+  },
+  {
+    "name": "c-5",
+    "file": "c-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/4_Bic_Cristal_pens_and_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:4 Bic Cristal pens and caps.jpg",
+    "bytes": 3833915,
+    "meta": {
+      "Artist": "Carlos Delgado",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-06-03",
+      "ImageDescription": "Four blue, red, black and green BIC pens and four pen caps."
+    }
+  },
+  {
+    "name": "c-6",
+    "file": "c-6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/4_BIC_pen_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:4 BIC pen caps.jpg",
+    "bytes": 3581393,
+    "meta": {
+      "Artist": "Carlos Delgado",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-06-03",
+      "ImageDescription": "Four BIC pen caps: black, blue, red and green."
+    }
+  },
+  {
+    "name": "c-7",
+    "file": "c-7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/BIC_blue_pen_cap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:BIC blue pen cap.jpg",
+    "bytes": 3137074,
+    "meta": {
+      "Artist": "Carlos Delgado",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-06-03",
+      "ImageDescription": "Blue Bic Cristal pen cap."
+    }
+  },
+  {
+    "name": "c-8",
+    "file": "c-8.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Blue_and_red_BIC_Cristal_pen_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue and red BIC Cristal pen caps.jpg",
+    "bytes": 2693868,
+    "meta": {
+      "Artist": "Carlos Delgado",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "DateTimeOriginal": "2012-06-03",
+      "ImageDescription": "Blue and red BIC Cristal pen caps."
     }
   }
 ]
